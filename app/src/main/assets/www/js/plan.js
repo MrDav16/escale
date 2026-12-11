@@ -60,16 +60,17 @@ const Plan = {
        sont connus (Plan.lieux). */
     ['fonctionnel', /(^| )(bibliotheques?|mediatheques?|archives|hotels? de ville|mairies?|maisons? de la culture|maisons? de la musique|maisons? des arts|centres? culturels?|centres? des arts|palais de la culture|salles? de concerts?|salles? de spectacles?|auditoriums?|bureaux? de poste|libraries|library|city halls?|town halls?|cultural cent(er|re)s?|concert halls?|performing arts cent(er|re)s?|post offices?)(?= |$)/],
     ['loisir', /(^| )(stades?|arenas?|salles? omnisports|salles? de sport|patinoires?|hippodromes?|velodromes?|circuits? (automobile|de course)s?|golf|terrains? de golf|parcours de golf|domaines? skiables?|stations? de ski|remontees? mecaniques?|telesieges?|piscines?|centres? aquatiques?|parcs? aquatiques?|parcs? d attractions|parcs? de loisirs|parcs? a theme|fetes? foraines?|palais (omnisports|des sports)|salles? de concerts? et de sports?|karting|bowling|parcs? des expositions|centres? des congres|centres? de conventions|centres? d exposition|palais des congres|palais des expositions|salles? polyvalentes?|stadium|golf course|ski resort|ski area|amusement park|theme park|water park|convention cent(er|re)|exhibition cent(er|re)|racecourse|sports venue)(?= |$)/],
-    ['notion', /(^| )(types? de|formes? de|styles?|techniques?|methodes?|processus|activites?|sports?|disciplines?|metiers?|professions?|ensemble des|notions?|concepts?|personnes?|familles?|dynasties?|films?|romans?|livres?|albums?|chansons?|oeuvres?|objets?|artefacts?|sculptures?|tableaux?|peintures?|fresques?|journal|journaux|revues?|magazines?|chaines? de television|radio|langues?|peuples?|ethnies?|especes?|races?|plats?|recettes?|liste|listes|page d homonymie|homonymie|patronymes?|personnages?|ecrivains?|peintres?|architectes?|homme politique|femme politique|rois?|reines?|empereurs?|papes?|eveques?|jeux? video|logiciels?|sites? web|type of|style of|list of|paintings?|novels?|songs?|species|dish|person|family|video game|software|website|mouvement artistique|art movement|civilisations?|religions?|epoques?|periodes?)(?= |$)/],
+    ['notion', /(^| )(types? de|projets?|project|creatures?|monstres?|cryptides?|mythologiques?|legendary creature|formes? de|styles?|techniques?|methodes?|processus|activites?|sports?|disciplines?|metiers?|professions?|ensemble des|notions?|concepts?|personnes?|familles?|dynasties?|films?|romans?|livres?|albums?|chansons?|oeuvres?|objets?|artefacts?|sculptures?|tableaux?|peintures?|fresques?|journal|journaux|revues?|magazines?|chaines? de television|radio|langues?|peuples?|ethnies?|especes?|races?|plats?|recettes?|liste|listes|page d homonymie|homonymie|patronymes?|personnages?|ecrivains?|peintres?|architectes?|homme politique|femme politique|rois?|reines?|empereurs?|papes?|eveques?|jeux? video|logiciels?|sites? web|type of|style of|list of|paintings?|novels?|songs?|species|dish|person|family|video game|software|website|mouvement artistique|art movement|civilisations?|religions?|epoques?|periodes?)(?= |$)/],
     /* Une rivière entière (« Paglia », « Chiani ») n'est pas une visite ; un pont, un quai ou une promenade le long
        de l'eau, si (ils sont nommés avant). */
     ['riviere', /(^| )(rivieres?|fleuves?|cours d eau|affluents?|torrents?|rivers?|streams?|tributary|fiume|fluss)(?= |$)/],
     ['rue', /(^| )(rues?|ruelles?|avenues?|boulevards?|allees?|chaussees?|voies?|venelles?|impasses?|streets?|roads?|lanes?|calle|via|rua|strasse|gasse|prospekt|perspective)(?= |$)/],
     ['cimetiere', /(^| )(cimetieres?|cemetery|cemeteries|friedhof|cementerio|cimitero|cemiterio|columbarium|ossuaires?)(?= |$)/],
     ['sommet', /(^| )(sommets?|pics?|montagnes?|monts?|aiguilles?|cols?|refuges? (de montagne|alpins?)|bivouacs?|massifs?|mountain huts?|alpine huts?|chaines? de montagnes|mountains?|peaks?|summits?|mount|monte|berg|horn|pizzo|cerro|volcans?|volcano)(?= |$)/],
-    ['exterieur', /(^| )(residences? officielles?|residences? presidentielles?|palais presidentiels?|siege du gouvernement|sieges? sociaux|siege social|quartiers? generaux|quartier general|batiments? (gouvernementa(l|ux)|administratifs?|officiels?)|immeubles? de bureaux|bureaux|official residence|government building|office building|headquarters|palais de justice|hotel de prefecture)(?= |$)/],
+    /* (« Siège du Parlement » : un bâtiment officiel, pas un siège militaire.) */
+    ['exterieur', /(^| )(sieges? (du |de la |de l |des )?(parlements?|gouvernements?|senat|assemblees?|conseils?|pouvoir|presidence)|residences? officielles?|residences? presidentielles?|palais presidentiels?|siege du gouvernement|sieges? sociaux|siege social|quartiers? generaux|quartier general|batiments? (gouvernementa(l|ux)|administratifs?|officiels?)|immeubles? de bureaux|bureaux|official residence|government building|office building|headquarters|palais de justice|hotel de prefecture)(?= |$)/],
     ['quartier', /(^| )(quartiers?|vieille ville|centre historique|centre ville|medina|souks?|kasbah|ghetto|chinatown|neighbou?rhoods?|historic district|old town|old city|districts? historiques?)(?= |$)/],
-    ['lieu', /(^| )(monuments?|memorial|memoriaux|eglises?|chapelles?|cathedrales?|basiliques?|collegiales?|abbatiales?|abbayes?|monasteres?|couvents?|prieures?|chartreuses?|temples?|sanctuaires?|mosquees?|synagogues?|pagodes?|stupas?|shrines?|jinja|edifices?|batiments?|immeubles?|maisons?|demeures?|manoirs?|villas?|hotels? (particulier|de ville|dieu)s?|mairies?|beffrois?|palais|chateaux?|forts?|forteresses?|fortifications?|citadelles?|bastions?|remparts?|enceintes?|murailles?|portes?|arcs?|obelisques?|colonnes?|statues?|fontaines?|places?|squares?|esplanades?|parvis|jardins?|parcs?|bois|forets?|lacs?|etangs?|canal|canaux|quais?|promenades?|plages?|criques?|calanques?|baies?|iles?|ilots?|presqu iles?|caps?|pointes?|falaises?|grottes?|caves?|cascades?|chutes?|gorges?|vallees?|canyons?|belvederes?|points? de vue|panoramas?|collines?|musees?|museums?|galeries?|pinacotheques?|centres? d art|aquariums?|zoos?|jardins? botaniques?|planetariums?|observatoires?|theatres?|amphitheatres?|operas?|marches?|halles?|bazars?|sites?|ruines?|vestiges?|necropoles?|tombeaux?|tombes?|mausolees?|catacombes?|thermes?|aqueducs?|ponts?|phares?|moulins?|gratte ciels?|tours?|donjons?|campaniles?|clochers?|minarets?|patrimoine|lieux? de culte|lieux? historiques?|attractions? touristiques?|sites? touristiques?|curiosites?|forum|agora|acropole|hypogees?|carrieres?|casa|palazzo|castello|chiesa|duomo|basilica|cattedrale|torre|porta|teatro|anfiteatro|piazza|fontana|museo|iglesia|catedral|palacio|castillo|alcazar|alcazaba|plaza|banos|igreja|mosteiro|praca|castelo|church|cathedral|chapel|abbey|monastery|priory|mosque|castle|palace|fortress|fortifications?|towers?|gates?|walls|squares?|parks?|gardens?|museum|gallery|theat(re|er)s?|amphitheat(re|er)|opera house|concert hall|markets?|bridges?|lighthouses?|beach|beaches|lakes?|islands?|waterfalls?|viewpoints?|hills?|ruins|archaeological site|historic site|mansions?|houses?|buildings?|landmarks?|memorials?|fountains?|tombs?|mausoleums?|skyscrapers?|kirche|schloss|burg|dom|munster|platz|rathaus)(?= |$)/]
+    ['lieu', /(^| )(monuments?|memorial|memoriaux|eglises?|chapelles?|cathedrales?|basiliques?|collegiales?|abbatiales?|abbayes?|monasteres?|couvents?|prieures?|chartreuses?|temples?|sanctuaires?|mosquees?|synagogues?|pagodes?|stupas?|shrines?|jinja|edifices?|batiments?|immeubles?|maisons?|demeures?|manoirs?|villas?|hotels? (particulier|de ville|dieu)s?|mairies?|beffrois?|palais|chateaux?|forts?|forteresses?|fortifications?|citadelles?|bastions?|remparts?|enceintes?|murailles?|portes?|arcs?|obelisques?|colonnes?|statues?|fontaines?|places?|squares?|esplanades?|parvis|jardins?|parcs?|bois|forets?|lacs?|etangs?|canal|canaux|quais?|promenades?|plages?|criques?|calanques?|baies?|iles?|ilots?|presqu iles?|caps?|pointes?|falaises?|grottes?|caves?|cascades?|chutes?|gorges?|vallees?|canyons?|belvederes?|points? de vue|panoramas?|collines?|musees?|museums?|galeries?|pinacotheques?|centres? d art|aquariums?|zoos?|jardins? botaniques?|planetariums?|observatoires?|theatres?|amphitheatres?|operas?|marches?|halles?|bazars?|sites?|ruines?|vestiges?|necropoles?|tombeaux?|tombes?|mausolees?|catacombes?|thermes?|aqueducs?|ponts?|phares?|moulins?|gratte ciels?|tours?|donjons?|campaniles?|clochers?|minarets?|patrimoine|lieux? de culte|lieux? historiques?|attractions? touristiques?|sites? touristiques?|curiosites?|forum|agora|acropole|hypogees?|carrieres?|casa|palazzo|castello|chiesa|duomo|basilica|cattedrale|torre|porta|teatro|anfiteatro|piazza|fontana|museo|iglesia|catedral|palacio|castillo|alcazar|alcazaba|plaza|banos|puertas?|puentes?|capillas?|convento|monasterio|mezquita|templo|ermita|palau|kapelle|kloster|brucke|kerk|igreja|mosteiro|praca|castelo|church|cathedral|chapel|abbey|monastery|priory|mosque|castle|palace|fortress|fortifications?|towers?|gates?|walls|squares?|parks?|gardens?|museum|gallery|theat(re|er)s?|amphitheat(re|er)|opera house|concert hall|markets?|bridges?|lighthouses?|beach|beaches|lakes?|islands?|waterfalls?|viewpoints?|hills?|ruins|archaeological site|historic site|mansions?|houses?|buildings?|landmarks?|memorials?|fountains?|tombs?|mausoleums?|skyscrapers?|kirche|schloss|burg|dom|munster|platz|rathaus)(?= |$)/]
   ],
   natureLieu(txt){
     const d = norm(txt);
@@ -97,6 +98,9 @@ const Plan = {
     /* Un stade se visite rarement : seulement s'il est mondialement connu. */
     if(t.has('loisir') && (sites || 0) < 60 && !/(^| )(romains?|antiques?|grecs?|archeologiques?|roman|ancient|greek|archaeological)( |$)/.test(norm(types || ''))) return true;
     if((sites || 0) >= 20) return false;
+    /* Une autre nature dit déjà un lieu (« théâtre grec », « parc archéologique ») : seules celles qui disent ce qu'on
+       vend, un transport ou un organisme l'écartent ; une nature mal nommée (« objet du musée… ») ne compte pas. */
+    if(t.has('lieu')) return ['commerce', 'transport', 'institution', 'admin'].some(n => t.has(n));
     return Plan.NON_LIEU.some(n => t.has(n));
   },
   /* Bibliothèque, mairie, maison de la culture, salle de concert : une visite seulement si le lieu est connu. */
@@ -212,6 +216,9 @@ const Plan = {
     if(m && M[m[2].toLowerCase()] && propre(m[1])) return M[m[2].toLowerCase()] + (Plan.DE_EN.test(M[m[2].toLowerCase()]) ? ' ' + de(m[1]) : ' ' + m[1]);
     m = /^(?:(Eastern|Western|Northern|Southern)\s+)?([A-Za-z]+)\s+of\s+(?:the\s+)?(.+)$/i.exec(n);
     if(m && M[m[2].toLowerCase()] && propre(m[3])) return M[m[2].toLowerCase()] + (m[1] ? ' ' + Plan.POINTS_EN[m[1].toLowerCase()] : '') + ' ' + de(m[3]);
+    /* « Museum Jorge Rando » : le mot anglais devant un nom propre. */
+    m = /^([A-Za-z]+)\s+(.+)$/.exec(n);
+    if(m && /^(Museum|Gallery|Cathedral|Basilica|Mosque|Monastery|Abbey|Castle|Palace)$/.test(m[1]) && /\s/.test(m[2]) && propre(m[2]) &&!Plan.natureLieu(m[2]) && !Plan.catDe(m[2])) return M[m[1].toLowerCase()] + ' ' + m[2];
     return n;
   },
   /* Deux mots qui ne diffèrent que d'une lettre (changée, en plus ou en moins). */
@@ -227,7 +234,9 @@ const Plan = {
   nomGuide(l, ville){
     const brut = Plan.nomPropre(l.nom, ville);
     const fr = l.nomFr && l.qidCherche !== 'approx' ? Plan.nomPropre(l.nomFr.replace(/\s*\(.*\)$/, ''), ville) : '';
-    if(!fr || norm(fr) === norm(brut)) return brut;
+    /* (Sans nom français : le mot anglais qui dit ce qu'est le lieu est traduit, « Museum Jorge Rando ».) */
+    if(!fr) return /^(Museum|Gallery|Cathedral|Basilica|Mosque|Monastery|Abbey|Castle|Palace)\s/.test(brut) ? Plan.franciser(brut) : brut;
+    if(norm(fr) === norm(brut)) return brut;
     const generique = /^(?:(?:le|la|les|the)\s+|l['’]\s*)[a-zà-ÿ]/.test(l.nom.trim().replace(/^./, c => c.toLowerCase())) || !/\s/.test(norm(l.nom)) && !/^[A-ZÀ-Ý]/.test(l.nom.trim());
     const mots = s => norm(s).split(' ').filter(w => w.length >= 3 && !Plan.MOTS_VIDES.has(w));
     const commun = mots(brut).some(w => mots(fr).includes(w));
@@ -236,6 +245,16 @@ const Plan = {
     const type = w => !!Plan.catDe(w) || !!Plan.natureLieu(w);
     const vide = new Set(norm(ville || '').split(' '));
     const precise = mots(brut).length && mots(brut).every(w => mots(fr).includes(w)) && mots(fr).some(w => !mots(brut).includes(w) && !type(w) && !vide.has(w));
+    /* Nom local ou anglais du même lieu (« Puerta de Elvira », « St Paul's Cathedral ») : le nom français de Wikidata
+       commence par le mot qui dit ce qu'est le lieu (« Porte d'Elvira », « Cathédrale Saint-Paul ») et pas le guide. */
+    /* (« … de Londres » en fin de nom français : la ville visitée, retirée.) */
+    const premier = s => norm(s).split(' ')[0] || '';
+    const frCourt = fr.replace(/\s+(?:de |d['’]|du )\s*([^\s]+)$/i, (m, v) => norm(v) === norm(ville || '') ? '' : m);
+    /* (Seulement si le guide aussi dit ce qu'est le lieu, dans une autre langue, au début ou à la fin du nom :
+       « Santa Maria della Vittoria » reste tel quel.) */
+    const dernier = s => norm(s).split(' ').pop() || '';
+    const enFr = type(premier(frCourt)) && premier(frCourt) !== premier(brut) && (type(premier(brut)) || type(dernier(brut))) && !norm(frCourt).split(' ').includes(premier(brut)) && frCourt.length <= brut.length + 12;
+    if(enFr && !generique && commun && !precise) return frCourt;
     return generique || !commun || precise ? fr : brut;
   },
 
@@ -261,6 +280,7 @@ const Plan = {
       if(!g.desc && x.desc) g.desc = x.desc;
       if(!g.types && x.types) g.types = x.types;
       if(!g.parents && x.parents) g.parents = x.parents;
+      if(!g.surf && x.surf) g.surf = x.surf;
       if(!g.wpTitle && x.wpTitle) g.wpTitle = x.wpTitle;
       if((x.sites || 0) > (g.sites || 0) && !g.exterieur){ g.rang += Plan.fame(x.sites) - Plan.fame(g.sites); g.sites = x.sites; }
     };
@@ -282,7 +302,8 @@ const Plan = {
         /* Institution (Cour européenne des droits de l'homme, Parlement) : un bâtiment à voir de l'extérieur ;
            la notoriété de l'institution n'est pas celle du lieu. */
         const exterieur = natWd === 'institution' || natWd === 'exterieur' || natNom === 'exterieur' || natNom === 'institution';
-        if(exterieur) sites = 0;
+        /* (Un bâtiment officiel, lui, garde sa notoriété : la fiche est celle du bâtiment, Buckingham ou Westminster.) */
+        if(natWd === 'institution' || (exterieur && natWd !== 'exterieur')) sites = 0;
         const ancien = /romain|antique|grec|ancien|medieval|historique|thermal|roman|ancient|greek/.test(norm(l.nom));
         /* Restaurant, agence de safari, salon, billetterie : pas une visite (gardé dans la liste, pas au programme). */
         /* (Un stade, un parc des expositions : le nom ou la fiche Wikidata le disent.) */
@@ -298,7 +319,7 @@ const Plan = {
           || (l.notion && !natNom && /^[A-ZÀ-Ý][^A-ZÀ-Ý\d]*$/.test(l.nom.trim()));
         const img = l.image ? commons(l.image, 500) : Plan.photoGuide(guide, l.nom, l.alt);
         const d = deja([nom, l.nom, l.wp], l.lat, l.lon, qid);
-        if(d){ completer(d, { lat: l.lat, lon: l.lon, qid, img, desc: l.desc, types: l.types, parents: l.parents, sites }); return; }
+        if(d){ completer(d, { lat: l.lat, lon: l.lon, qid, img, desc: l.desc, types: l.types, parents: l.parents, surf: l.surf, sites }); return; }
         /* Un lieu peu connu de Wikidata dont une nature dit hôtel, magasin, entreprise (« Belmond Palacio Nazarenas »,
            « 4711 ») : pas une visite (gardé dans la liste). */
         /* (Le guide l'a choisi : une gare aux azulejos reste ; seul ce qui se vend ou s'achète est écarté.) */
@@ -312,7 +333,7 @@ const Plan = {
           id: 'v' + norm(l.nom).replace(/ /g, '-').slice(0, 40), src: 'guide', type: l.type, nom, nomGuide: nom !== l.nom ? l.nom : undefined, desc: l.desc, lat: l.lat, lon: l.lon, regionale: l.regionale || undefined,
           qid, adresse: l.adresse, horaire: l.horaire, prix: l.prix, url: l.url, tel: l.tel, quartier: Plan.quartierDe(l),
           cat: catWd || catNom || Plan.catDe(l.types) || Plan.categorie(nom, l.desc, l.path), activite: activite || nonLieuWd || undefined, wp: l.wp, img,
-          types: l.types || undefined, parents: l.parents || undefined, exterieur: exterieur || undefined, fonctionnel: fonc || undefined,
+          types: l.types || undefined, parents: l.parents || undefined, surf: l.surf || undefined, exterieur: exterieur || undefined, fonctionnel: fonc || undefined,
           wdDesc: qid && l.wdDesc ? l.wdDesc : undefined,
           rang: 100 - (l.ordre != null ? l.ordre : i) * 0.4 + (l.desc || l.marqueur ? 10 : 0) + (l.marqueur ? 8 : 0) + (l.lat != null ? 8 : -30) + Plan.fame(sites) - (fonc ? 45 : 0), sites
         });
@@ -355,7 +376,7 @@ const Plan = {
          ses nombreux liens Wikipédia viennent des articles créés pour chaque commune, pas de son intérêt. */
       if(localite && (sites < 25 || (centre && distKm(centre.lat, centre.lon, p.lat, p.lon) > 3))) return;
       const g = deja([p.title, p.nomFr], p.lat, p.lon, p.qid);
-      if(g){ completer(g, { lat: p.lat, lon: p.lon, qid: p.qid, img: p.img, types: p.types, parents: p.parents, sites, wpTitle: p.title }); return; }
+      if(g){ completer(g, { lat: p.lat, lon: p.lon, qid: p.qid, img: p.img, types: p.types, parents: p.parents, surf: p.surf, sites, wpTitle: p.title }); return; }
       const d = centre ? distKm(centre.lat, centre.lon, p.lat, p.lon) : 0;
       let nom = Plan.nomPropre(p.nomFr ? p.nomFr.replace(/\s*\(.*\)$/, '') : titre, ville);
       if(!p.nomFr && p.lang === 'en') nom = Plan.franciser(nom);
@@ -366,7 +387,7 @@ const Plan = {
         desc: p.desc && p.lang !== 'en' ? Plan.maj(p.desc) : '',
         lat: p.lat, lon: p.lon, img: p.img,
         cat: localite ? 'quartier' : nat === 'sommet' ? 'nature' : nat === 'rue' || nat === 'quartier' ? 'quartier' : (Plan.catDe(p.desc) || Plan.catDe(p.types) || Plan.catDe(nom) || Plan.categorie(p.nomFr || p.title, p.desc, [])),
-        types: p.types || undefined, parents: p.parents || undefined, exterieur: exterieur || undefined, sommet: nat === 'sommet' || undefined,
+        types: p.types || undefined, parents: p.parents || undefined, surf: p.surf || undefined, exterieur: exterieur || undefined, sommet: nat === 'sommet' || undefined,
         rang: 55 - d * 2 - Math.max(0, d - 6) * 4 + (p.img ? 10 : 0) + (p.taille ? Math.max(-10, Math.min(15, (Math.log10(p.taille) - 3.8) * 10)) : 0) + Plan.fame(sites)
           /* Un lieu mondialement connu (Big Ben, Buckingham) que le guide ne cite pas vaut un lieu du guide. */
           + Math.min(60, Math.max(0, sites - 30) * 0.8), sites
@@ -379,7 +400,8 @@ const Plan = {
       if(m) o.img = m.img;
     });
     /* Lieux secondaires (cimetières, stades, gares…) : seulement si rien de mieux. */
-    out.forEach(o => { if(Plan.SECONDAIRE.test(o.nom)) o.rang -= 20; if(o.wp) o.rang += 5; if(o.exterieur) o.rang -= 25; });
+    /* (Un bâtiment officiel mondialement connu, Buckingham, se voit quand même de l'extérieur : petit recul seulement.) */
+    out.forEach(o => { if(Plan.SECONDAIRE.test(o.nom)) o.rang -= 20; if(o.wp) o.rang += 5; if(o.exterieur) o.rang -= (o.sites || 0) >= 60 ? 10 : 25; });
     /* Un même lieu sous deux noms (« Mosteiro dos Jerónimos » et « Monastère des Hiéronymites ») : on n'en garde qu'un. */
     const genre = Plan.genre;
     const tri = out.sort((a, b) => b.rang - a.rang), garde = [];
@@ -410,7 +432,8 @@ const Plan = {
           garde[garde.indexOf(dbl)] = o; continue;
         }
         if(dbl.wpLang === 'en' && o.wpLang !== 'en'){ dbl.nom = o.nom; if(o.desc) dbl.desc = o.desc; if(o.cat) dbl.cat = o.cat; }
-        if(!dbl.img && o.img) dbl.img = o.img; if(!dbl.desc && o.desc) dbl.desc = o.desc; continue;
+        if(!dbl.img && o.img) dbl.img = o.img; if(!dbl.desc && o.desc) dbl.desc = o.desc;
+        if(!dbl.surf && o.surf) dbl.surf = o.surf; if(!dbl.parents && o.parents) dbl.parents = o.parents; continue;
       }
       garde.push(o);
     }
@@ -447,13 +470,20 @@ const Plan = {
       p.sites = Math.max(p.sites || 0, ...l.map(x => x.sites || 0));
     });
     const retires = new Set();
-    enfants.forEach((l, p) => {
-      if(l.length > 6 || retires.has(p)) return;
+    enfants.forEach((l0, p) => {
+      if(retires.has(p)) return;
+      /* Un grand ensemble aux nombreuses parties (l'Alhambra : palais nasrides, Alcazaba, cour des Lions…) : seulement
+         celles bien moins connues que lui (deux fois moins de Wikipédia) et tout près (800 m), s'il est un monument ou
+         un musée (pas un territoire ni une zone classée qui couvre la moitié de la ville). */
+      const l = l0.length <= 6 ? l0 : ['monument', 'musee'].includes(p.cat) && (p.sites || 0) >= 20
+        ? l0.filter(x => (x.sites || 0) * 2 <= (p.sites || 0) && distKm(x.lat, x.lon, p.lat, p.lon) <= 0.8) : [];
       l.forEach(x => { if(enfants.has(x)) return; retires.add(x); });
       const vus = l.filter(x => retires.has(x));
       if(!vus.length) return;
       p.inclus = (p.inclus || []).concat(vus.map(x => x.nom));
-      const sur = 'Sur place : ' + vus.map(x => x.nom).join(', ') + '.';
+      /* (Les 6 plus connues sont nommées.) */
+      const noms = vus.slice().sort((a, b) => (b.sites || 0) - (a.sites || 0)).map(x => x.nom);
+      const sur = 'Sur place : ' + noms.slice(0, 6).join(', ') + (noms.length > 6 ? '…' : '') + '.';
       p.desc = p.desc ? p.desc.replace(/\s*$/, '') + ' ' + sur : sur;
       p.rang = Math.max(p.rang, ...vus.map(x => x.rang));
       if(!p.img) p.img = (vus.find(x => x.img) || {}).img || null;
@@ -488,7 +518,9 @@ const Plan = {
     const unEdifice = /^(edifices?|eglises?|basiliques?|chapelles?|cathedrales?|temples?|mosquees?|synagogues?|batiments?|tours?|statues?|fontaines?|arcs?|portes?|colonnes?|obelisques?|ponts?|maisons?|villas?|tombeaux?|mausolees?|portiques?|colonnades?|portails?)( |$)/.test(quoi);
     const grand = !unEdifice && (Plan.GRAND_SITE.test(norm((l.types || '') + ' ' + (l.desc || '').slice(0, 80))) || /ruines|site arch|parc arch|acropole|forum|vestiges/.test(n));
     /* Sa taille se lit dans sa notoriété : Pompéi (plus de 60 Wikipédia) une demi-journée, un petit site inca 45 min. */
-    if(grand && l.cat !== 'quartier' && (l.cat !== 'nature' || Plan.GRAND_SITE.test(norm(l.types || '')))) return (s >= 60 ? 150 : s > 25 ? 90 : s >= 10 ? 60 : 45) + plus;
+    /* Sa surface (Wikidata, en m²) aussi : un site de plus de 50 ha se parcourt en une demi-journée, même peu connu. */
+    const ha = (l.surf || 0) / 1e4;
+    if(grand && l.cat !== 'quartier' && (l.cat !== 'nature' || Plan.GRAND_SITE.test(norm(l.types || '')))) return Math.max(s >= 60 ? 150 : s > 25 ? 90 : s >= 10 ? 60 : 45, ha >= 50 ? 150 : ha >= 10 ? 90 : 0) + plus;
     if(l.cat === 'monument'){
       const x = s > 30 ? 1.5 : 1;
       /* Palais ou forteresse célèbre (Alhambra, Topkapi) : une demi-journée. */
@@ -501,6 +533,8 @@ const Plan = {
       if(/plage|praia|spiaggia|playa/.test(n)) return 120;
       if(/volcan|vesuve|mont\b|monte\b|sommet|randonn|sentier|gorge/.test(n)) return 150;
       if(/grotte/.test(n)) return 60;
+      /* Grand parc ou jardin (Hyde Park : 140 ha) : une vraie promenade. */
+      if(ha >= 50 && ha < 5000) return 90;
       return 45;
     }
     return { vue: 25, quartier: 60, marche: 45 }[l.cat] || 30;
@@ -738,12 +772,25 @@ const Plan = {
     const pool2 = pool.filter(p => !isole(p, pool));
     const candidats = (pool2.length >= parJour ? pool2 : pool).slice(0, Math.ceil(joursVille * maxN * 1.8));
     /* Les incontournables (meilleur rang, quelles que soient les envies) sont toujours dans le choix. */
-    pool.slice().sort((a, b) => b.rang - a.rang).slice(0, Math.min(8, joursVille * 3)).forEach(p => {
+    /* (Les mieux classés, et aussi les plus connus : nombre de Wikipédia, Big Ben.) */
+    const nInc = Math.min(8, joursVille * 3);
+    const incontournables = new Set(pool.slice().sort((a, b) => b.rang - a.rang).slice(0, nInc)
+      .concat(pool.filter(p => (p.sites || 0) >= 20 && !p.exterieur && !p.fonctionnel).sort((a, b) => b.sites - a.sites).slice(0, nInc)));
+    incontournables.forEach(p => {
       if(!candidats.includes(p)){ candidats.push(p); } p.s *= 1.25;
     });
     /* Les zones trop pauvres (moins de 2 bons lieux) sont abandonnées : on reconstruit ces jours plus bas
        autour des meilleurs lieux restants, plutôt que de remplir avec des lieux secondaires. */
-    const zones = Plan.kmeans(candidats, joursVille, rnd, true).filter(z => z.length >= Math.min(2, candidats.length));
+    /* Les zones se forment autour des lieux les plus connus (nombre de Wikipédia), à 1,8 km l'un de l'autre au moins :
+       Westminster, la Tour et le British Museum font trois journées, au lieu d'une journée de Big Ben à la Tour qui
+       laisse l'abbaye dehors. */
+    /* (Une graine a au moins 3 autres lieux à 1,5 km : un incontournable isolé au bord de la ville, Fushimi Inari, ne
+       fait pas à lui seul une journée maigre.) */
+    const graines = [];
+    candidats.filter(p => (p.sites || 0) >= 20 && !p.exterieur && !p.fonctionnel && candidats.filter(q => q !== p && distKm(p.lat, p.lon, q.lat, q.lon) < 1.5).length >= 3).sort((a, b) => (b.sites || 0) - (a.sites || 0) || b.rang - a.rang).forEach(p => {
+      if(graines.length < joursVille && graines.every(q => distKm(p.lat, p.lon, q.lat, q.lon) >= 1.8)) graines.push(p);
+    });
+    const zones = Plan.kmeans(candidats, joursVille, rnd, true, graines).filter(z => z.length >= Math.min(2, candidats.length));
     const reserve = pool.slice(0, Math.ceil(joursVille * maxN * 3.5));
     const maxMusees = profil.rythme === 'cool' ? 1 : 2;
     const utilises = new Set();
@@ -881,8 +928,47 @@ const Plan = {
     /* Les lieux de la ville partis à l'écart d'abord (le Doi Suthep de Chiang Mai), puis les plus connus. Une excursion
        vaut la notoriété de son site et du plus connu de ce qu'on voit aussi sur place (le Sphinx et les pyramides). */
     /* (Lieu à l'écart : seulement s'il compte autant que les 5 lieux les plus connus de la ville, « fort ».) */
-    const ecartFort = x => x.ecart && x.fort !== false;
+    /* Ce que vaut une excursion pour un voyageur, sans priorité : l'attrait (Wikipédia et surtout guides Wikivoyage),
+       le fait que le guide de la ville la cite ; une banlieue à moins de 10 km recule, une destination à plus de 60 km
+       aussi. (Pour une ville voisine, le nombre de Wikipédia dit surtout sa taille : il compte moitié moins, les guides
+       Wikivoyage comptent plein ; Albertville ne passe pas devant ce qui se visite vraiment.) */
+    const villeVoisine = x => {
+      const nat = Plan.natureLieu(String(x.texte || '').split(/[.,;:(]/)[0]);
+      return nat === 'localite' || (!nat && !x.site && !x.cite && (x.nwv || 0) >= 3) || /^stations? /.test(norm(x.texte || ''));
+    };
+    const valeurBase = x => {
+      let a = Plan.attrait(x);
+      const d = centre && x.lat != null ? distKm(centre.lat, centre.lon, x.lat, x.lon) : null;
+      if(a != null && villeVoisine(x)) a -= Plan.fame(x.sl) * 0.5;
+      /* (Sans notoriété ni position, une page citée par le guide peut être un département : « Seine-et-Marne ».) */
+      return (a != null ? a : x.cite ? (x.lat != null ? 60 : 45) : 40) + (x.cite ? 25 : 0) + (x.site ? 10 : 0)
+        /* (Une banlieue recule ; pas une vraie destination voisine que 4 guides Wikivoyage présentent : Tignes.) */
+        - (d != null && d < 10 && !x.site && !((x.nwv || 0) >= 4) ? 15 : 0) - (d != null && d > 60 ? (d - 60) * 0.4 : 0);
+    };
+    /* Un lieu de la ville parti à l'écart ne passe en tête que s'il soutient la comparaison avec la meilleure des autres
+       excursions (l'île de Cézembre, peu connue, ne passe pas devant le Mont-Saint-Michel ; le village du père Noël, si). */
+    const meilleureAutre = Math.max(0, ...environs.filter(x => !x.ecart && !x.coeur && Plan.attrait(x) != null).map(valeurBase));
+    const ecartFort = x => x.ecart && x.fort !== false && valeurBase(x) >= meilleureAutre * 0.6;
+    /* Région ou île : ses villes et ses sites sont déjà classés ensemble par intérêt (Plan.sources) ; un site ne passe
+       devant que s'il est classé avant toutes les villes (Castel del Monte ne prend pas la place d'Alberobello). */
+    const enRegion = environs.some(x => x.region);
+    const premiereVille = environs.findIndex(x => !x.site && !x.coeur);
+    /* Ville : un site ne prend pas d'office une journée s'il vaut nettement moins qu'une excursion connue que le guide
+       cite (les îles Chausey ne passent pas devant le Mont-Saint-Michel). */
+    /* … elle lui laisse alors sa place (Gizeh, citée par le guide du Caire, plutôt que la seule pyramide de Khéphren ;
+       le loch Ness plutôt qu'un parc national deux fois plus loin et moins connu). */
+    const citees = environs.filter(x => !x.site && !x.coeur && x.sl != null).sort((a, b) => valeurBase(b) - valeurBase(a));
+    const phareOk = x => enRegion ? premiereVille < 0 || environs.indexOf(x) < premiereVille
+      : ecartFort(x) || !citees.length || valeurBase(x) >= valeurBase(citees[0]) * 0.9;
+    /* (Le remplaçant garde le poids du site qu'il remplace pour prendre une journée en ville : une ville voisine très
+       connue, Civitavecchia depuis Rome, ne vole pas une journée que le site lui-même n'aurait pas prise.) */
+    const candidatsPhares = [], poidsPhare = new Map();
     environs.filter(x => x.site && !x.coeur && (x.sl || 0) >= (ecartFort(x) ? 12 : 25)).sort((a, b) => (ecartFort(b) ? 1 : 0) - (ecartFort(a) ? 1 : 0) || b.sl - a.sl).forEach(x => {
+      /* (Une seule fois : deux grandes villes citées ne prennent pas deux journées à Kyoto.) */
+      const y = phareOk(x) ? x : enRegion || candidatsPhares.some(c => !c.site) ? null : citees[0];
+      if(y && !candidatsPhares.includes(y)){ candidatsPhares.push(y); poidsPhare.set(y, y === x ? x.sl + (x.slAussi || 0) : Math.min(y.sl, x.sl + (x.slAussi || 0))); }
+    });
+    candidatsPhares.forEach(x => {
       if(phares.length + dejaForcees >= pleinsDispo - 1) return;
       /* Journées en ville gardées (les demi-journées en prennent une de plus). */
       const garde = pleinsDispo + (nbDemi ? 1 : 0) - dejaForcees - phares.length;
@@ -891,7 +977,7 @@ const Plan = {
          lieux les plus connus, ou si c'est un des 3 lieux les plus connus de la ville parti à l'écart. */
       let k = -1, kv = Infinity;
       for(let i = 1; i < garde; i++){ const v = topJour(ville[i], 2); if(v < kv){ kv = v; k = i; } }
-      if(k > 0 && ((x.ecart && x.sl >= ref3) || kv < x.sl + (x.slAussi || 0))){ ville.push(ville.splice(k, 1)[0]); phares.push(x); }
+      if(k > 0 && ((x.ecart && x.sl >= ref3) || kv < poidsPhare.get(x))){ ville.push(ville.splice(k, 1)[0]); phares.push(x); }
     });
     const forcees = coeur.concat((opts.forcees || []).concat(phares).filter((x, i, t) => !coeur.some(c => norm(c.nom) === norm(x.nom)) && t.findIndex(y => norm(y.nom) === norm(x.nom)) === i))
       .slice(0, Math.min(Math.max(0, jours - nbDemi), Math.max(0, jours - nbDemi - 1) + (coeur.length ? 1 : 0)));
@@ -932,11 +1018,7 @@ const Plan = {
        les plus proches. Ce qui compte : l'attrait (Wikipédia et surtout guides Wikivoyage), le fait que le guide de la
        ville la cite ; une banlieue à moins de 10 km recule, une destination à plus de 60 km aussi. */
     if(centre && !autres.some(x => x.region)){
-      const valeurExc = x => {
-        const a = Plan.attrait(x), d = x.lat != null ? distKm(centre.lat, centre.lon, x.lat, x.lon) : null;
-        return (x.coeur ? 1000 : 0) + (ecartFort(x) ? 100 : 0) + (a != null ? a : x.cite ? 60 : 40) + (x.cite ? 25 : 0) + (x.site ? 10 : 0)
-          - (d != null && d < 10 ? 15 : 0) - (d != null && d > 60 ? (d - 60) * 0.4 : 0);
-      };
+      const valeurExc = x => (x.coeur ? 1000 : 0) + (ecartFort(x) ? 100 : 0) + valeurBase(x);
       const v = new Map(autres.map(x => [x, valeurExc(x)]));
       autres.sort((a, b) => v.get(b) - v.get(a));
     }
@@ -1029,7 +1111,25 @@ const Plan = {
           /* On garde ce qui tient dans le temps libre, les lieux les plus connus d'abord (le Louvre avant le musée
              d'à côté, même si la marche commence par celui-ci)… */
           const garde = []; let tot = 0;
-          (g ? g.matin.concat(g.aprem).sort((a, b) => (b.s || 0) - (a.s || 0)) : []).forEach(p => { if(garde.length < maxN + 3 && !tropLong(garde.length, p, garde) && tot + Plan.temps(p) <= ds.total + 20){ garde.push(p); tot += Plan.temps(p); } else utilises.delete(p.id); });
+          const liste = g ? g.matin.concat(g.aprem).sort((a, b) => (b.s || 0) - (a.s || 0)) : [];
+          /* Le meilleur choix qui tient dans le temps libre : chaque lieu vaut e^(score/20), multiplié par sa notoriété
+             (1 + Wikipédia/20) et par la racine de sa durée (un grand site, les Invalides, vaut plus qu'un square) : un
+             lieu nettement mieux classé et plus connu vaut plusieurs lieux moyens (le British Museum seul plutôt que 4 lieux secondaires ; mais l'abbaye, Big Ben,
+             le London Eye et Trafalgar plutôt que la National Gallery et l'abbaye). Au plus 12 lieux essayés. */
+          let choix = null;
+          if(liste.length >= 2 && liste.length <= 12){
+            let best = -1;
+            for(let m = 1; m < (1 << liste.length); m++){
+              const sel = liste.filter((p, k) => m & (1 << k));
+              if(sel.length > maxN + 3) continue;
+              const t = sel.reduce((s, p) => s + Plan.temps(p), 0);
+              if(t > ds.total + 20) continue;
+              if(sel.some((p, k) => tropLong(k, p, sel.slice(0, k)))) continue;
+              const v = sel.reduce((s, p) => s + Math.exp((p.s || 0) / 20) * (1 + (p.sites || 0) / 20) * Math.sqrt(Plan.duree(p) / 45), 0);
+              if(v > best){ best = v; choix = sel; }
+            }
+          }
+          liste.forEach(p => { const ok = choix ? choix.includes(p) : garde.length < maxN + 3 && !tropLong(garde.length, p, garde) && tot + Plan.temps(p) <= ds.total + 20; if(ok){ garde.push(p); tot += Plan.temps(p); } else utilises.delete(p.id); });
           /* … puis on complète avec les meilleurs lieux libres autour, pour ne pas laisser d'après-midi vide. */
           const completer = (ref, rayon) => {
             const libres = pool.filter(p => !utilises.has(p.id) && distKm(p.lat, p.lon, ref.lat, ref.lon) < rayon)
@@ -1168,9 +1268,23 @@ const Plan = {
     return top ? (top.cat === 'quartier' ? top.nom : 'Autour de : ' + top.nom) : 'Balade';
   },
 
-  kmeans(pts, k, rnd, sansEquilibre){
+  /* Milieu d'une zone, ramené à `km` au plus de sa graine. */
+  versGraine(gr, g, km){
+    if(!gr.length) return { lat: g.lat, lon: g.lon };
+    const m = { lat: gr.reduce((s, p) => s + p.lat, 0) / gr.length, lon: gr.reduce((s, p) => s + p.lon, 0) / gr.length };
+    const d = distKm(g.lat, g.lon, m.lat, m.lon);
+    if(d <= km) return m;
+    const t = km / d;
+    return { lat: g.lat + (m.lat - g.lat) * t, lon: g.lon + (m.lon - g.lon) * t };
+  },
+  kmeans(pts, k, rnd, sansEquilibre, graines){
     if(pts.length <= k) return pts.map(p => [p]).concat(Array.from({ length: Math.max(0, k - pts.length) }, () => [])).filter(g => g.length);
-    let c = [pts[0]];
+    /* Graines données (les lieux les plus connus, assez loin l'un de l'autre) : chaque zone se forme autour d'un
+       incontournable, au lieu de partir des bords de la ville. */
+    let c = graines && graines.length >= 2 ? graines.slice(0, k) : [pts[0]];
+    /* (Les zones des graines restent près de leur incontournable, à 1,2 km au plus : elles se recentrent un peu sur
+       leurs lieux, mais ne glissent pas vers les bords de la ville.) */
+    const fixes = graines && graines.length >= 2 ? c.length : 0;
     while(c.length < k){
       /* Centre suivant : le lieu le plus loin des centres déjà choisis, pour couvrir toute la ville. */
       let best = null, bd = -1;
@@ -1182,7 +1296,7 @@ const Plan = {
     for(let it = 0; it < 12; it++){
       g = c.map(() => []);
       pts.forEach(p => { let bi = 0, bd = 1e9; c.forEach((x, i) => { const d = distKm(p.lat, p.lon, x.lat, x.lon); if(d < bd){ bd = d; bi = i; } }); g[bi].push(p); });
-      c = g.map((gr, i) => gr.length ? { lat: gr.reduce((s, p) => s + p.lat, 0) / gr.length, lon: gr.reduce((s, p) => s + p.lon, 0) / gr.length } : c[i]);
+      c = g.map((gr, i) => i < fixes ? Plan.versGraine(gr, graines[i], 1.2) : gr.length ? { lat: gr.reduce((s, p) => s + p.lat, 0) / gr.length, lon: gr.reduce((s, p) => s + p.lon, 0) / gr.length } : c[i]);
     }
     if(sansEquilibre) return g.filter(x => x.length);
     /* Équilibrer : pas un jour à 9 lieux et un autre à 1. */
@@ -1283,6 +1397,45 @@ const Plan = {
     return out.slice(0, opts.etendu ? 20 : 12);
   },
 
+  /* Un lieu qu'on peut aller voir à la journée ? Pas un événement (« Jeux olympiques d'hiver de 1924 »), un accord,
+     une bataille, une division administrative ; pas une simple commune de banlieue (« Villa de Otura », qui ne dit
+     rien de ce qu'on y voit) ; pas un sommet ou un massif (le mont Blanc, le Mulhacén), sauf un volcan (l'Etna). Ce
+     que dit le lieu décide : sa description, puis ses natures Wikidata (types), puis son nom. Un lieu qui ne dit rien
+     reste (on ne sait pas). o = { nom, desc, wdDesc, texte, types } ; villeOk : une ville ou un village compte (les
+     villes voisines des guides, oui ; un lieu de la ville parti à l'écart, non). */
+  visiteExcursion(o, villeOk = true){
+    if(!o) return false;
+    const desc = String(o.wdDesc || o.desc || o.texte || '').split(/[.,;:(]/)[0].slice(0, 80);
+    const tout = norm([o.wdDesc, o.desc, o.texte, o.types].filter(Boolean).join(' '));
+    const volcan = /(^| )(volcans?|volcano|volcanique|stratovolcan|caldeira|crateres?)( |$)/.test(tout);
+    const nat = Plan.natureLieu(desc);
+    const juge = n => {
+      if(!n) return null;
+      /* (Un parc d'attractions, une station de ski : une vraie sortie à la journée.) */
+      if((Plan.NON_LIEU.includes(n) && n !== 'loisir') || n === 'admin') return false;
+      if(n === 'sommet') return volcan;
+      if(n === 'localite') return villeOk;
+      return true;
+    };
+    const t = Plan.typesDisent(o.types);
+    /* (« village du Père Noël » : la description dit village, la fiche dit parc d'attractions : une vraie sortie.) */
+    if(nat === 'localite' && !villeOk && (t.has('lieu') || t.has('loisir'))) return true;
+    const parDesc = juge(nat);
+    if(parDesc != null) return parDesc;
+    /* Sans description : les natures Wikidata. Une commune qui n'est rien d'autre (pas aussi une île, un site) n'est
+       pas une excursion à elle seule. */
+    if(t.size){
+      if(t.has('lieu') || t.has('quartier')) return !(t.has('sommet') && !volcan);
+      if(t.has('admin') || Plan.NON_LIEU.some(n => n !== 'loisir' && t.has(n))) return false;
+      if(t.has('localite')) return villeOk;
+      if(t.has('sommet')) return volcan;
+    }
+    /* (Le nom seul ne dit pas qu'un lieu n'est qu'une commune : « Village du père Noël ».) */
+    const nn = Plan.natureLieu(String(o.nom || '').replace(/\s*\(.*\)$/, ''));
+    const parNom = nn === 'localite' ? null : juge(nn);
+    return parNom == null ? true : parNom;
+  },
+
   /* Pages qui ne sont pas des lieux (« Gastronomie du Nord-Pas-de-Calais », « Itinéraire… »). */
   PAGE_THEME: /^(gastronomie|cuisine|vins?|vignobles?|itin[ée]raires?|histoire|guide (linguistique|de conversation)|langue|randonn[ée]es?|plong[ée]e|ski|f[êe]tes?|festivals?|patrimoine|top \d|liste|sur les traces|route des?|chemin de|circuit|voyager|transports?|parcs? nationaux)\b/i,
   /* Rubriques d'une page de région ou d'île qui présentent ses villes et ses lieux. */
@@ -1366,7 +1519,11 @@ const Plan = {
       : c !== P ? Object.assign({}, D, { lat: c.lat, lon: c.lon }) : D;
     const etendu = !!base || Plan.etendue(o.guide);
     const exclure = [D.name, base && base.nom, base && base.page];
-    const env = Plan.environs(o.guide, { etendu, centre: c, exclure, dests: o.dests });
+    /* Jamais la destination elle-même (même fiche Wikidata), ni une partie du pays sans description (« Italie
+       nord-occidentale » : une région statistique, pas une sortie). */
+    const pays = norm(D.country || '');
+    const pasExc = v => (D.qid && v.qid === D.qid) || (!v.desc && pays.length >= 4 && (' ' + norm(v.nom) + ' ').includes(' ' + pays + ' '));
+    const env = Plan.environs(o.guide, { etendu, centre: c, exclure, dests: o.dests }).filter(e => !(D.qid && e.qid === D.qid));
     /* Lieux du guide de la région loin de la ville d'appui (Tartane à 25 km de Fort-de-France) : une excursion, pas une visite en ville. */
     if(base){
       const loin = lieux.filter(l => l.regionale && l.lat != null && distKm(c.lat, c.lon, l.lat, l.lon) > 12);
@@ -1387,6 +1544,8 @@ const Plan = {
         const d = distKm(c.lat, c.lon, l.lat, l.lon);
         if(d <= 5 || d > 150 || l.exterieur || l.fonctionnel) return false;
         if((l.sites || 0) < ref5 * 0.5) return false;
+        /* (Le texte libre d'un guide ne dit pas la nature du lieu : seulement la description Wikidata.) */
+        if(!Plan.visiteExcursion({ nom: l.nom, desc: l.wdDesc || (l.src === 'guide' ? '' : l.desc), types: l.types }, false)) return false;
         if(!((l.sites || 0) >= 12 || (l.src === 'guide' && !l.regionale && (l.desc || (l.sites || 0) >= 5)))) return false;
         /* Isolé : moins de 2 lieux à 2 km qui comptent (au moins le quart de sa notoriété ; une petite pagode voisine
            ne fait pas une journée, le Ryōan-ji à côté du Kinkaku-ji si). */
@@ -1406,7 +1565,11 @@ const Plan = {
     }
     /* Site naturel (gorges, lac, massif, parc…) visité depuis une ville d'appui : le site lui-même est LA journée
        à ne pas manquer (coeur : toujours au programme). Une île ou une région, elle, se visite par ses villes. */
-    if(base && D.lat != null && c.lat != null && Plan.natureSite(D) && distKm(c.lat, c.lon, D.lat, D.lon) >= 4
+    /* Un lac, une baie, une côte dont le guide présente les villes (Bellagio, Varenna pour le lac de Côme) se visite,
+       comme une île, par ses villes : « excursion lac de Côme » depuis le lac de Côme ne voudrait rien dire. */
+    const eau = /(^| )(lacs?|lake|loch|lough|lago|laguna|see|mer|baie|golfe|cote|riviera|fjord)( |$)/.test(norm(D.name + ' ' + (D.desc || '')))
+      && env.filter(e => e.region && e.ville).length >= 2;
+    if(base && D.lat != null && c.lat != null && Plan.natureSite(D) && !eau && distKm(c.lat, c.lon, D.lat, D.lon) >= 4
       && !env.some(e => norm(e.nom) === norm(D.name))){
       env.unshift({ nom: D.name, page: D.wv || null, lat: D.lat, lon: D.lon, qid: D.qid || undefined, texte: D.desc ? Plan.maj(D.desc) : '', img: D.img || null, region: true, coeur: true });
     }
@@ -1426,6 +1589,7 @@ const Plan = {
     (base && o.voisB ? o.voisB.concat(o.vois || []) : (o.vois || [])).forEach(v => {
       if(!v.wv && !(v.nwv >= 3)) return;
       if(Plan.natureLieu(v.desc) === 'admin') return;
+      if(!Plan.visiteExcursion({ nom: v.nom, desc: v.desc }) || pasExc(v)) return;
       const d = c.lat != null ? distKm(c.lat, c.lon, v.lat, v.lon) : v.d;
       if(!(d < 60) || d < 4 || exclure.filter(Boolean).some(n => norm(n) === norm(v.nom) || (v.wv && n === v.wv)) || Plan.PAGE_THEME.test(v.nom)) return;
       /* L'île sur laquelle on est déjà (Tahiti depuis Papeete) : son milieu est à quelques km, mais elle nous entoure
@@ -1440,6 +1604,7 @@ const Plan = {
     ((base ? o.sitesB : o.sites) || []).forEach(v => {
       const d = c.lat != null ? distKm(c.lat, c.lon, v.lat, v.lon) : v.d;
       if(!(d < 60) || d < 4 || Plan.PAGE_THEME.test(v.nom) || exclure.filter(Boolean).some(n => norm(n) === norm(v.nom))) return;
+      if(!Plan.visiteExcursion({ nom: v.nom, desc: v.desc }) || pasExc(v)) return;
       if(env.some(e => norm(e.nom) === norm(v.nom) || (e.qid && e.qid === v.qid))) return;
       if(lieux.some(l => (l.qid && l.qid === v.qid) || Plan.cleNom(l.nom) === Plan.cleNom(v.nom))) return;
       /* Le même site vu le même jour (le Sphinx et les pyramides de Gizeh, à quelques centaines de mètres) : une seule
@@ -1453,7 +1618,7 @@ const Plan = {
       /* Un musée seul n'est pas une journée d'excursion : il se visite dans sa ville (le Rijksmuseum depuis La Haye,
          c'est Amsterdam). */
       if(Plan.catDe(v.desc) === 'musee' || Plan.catDe(v.nom) === 'musee') return;
-      env.push({ nom: v.nom, page: null, qid: v.qid, sl: v.sl, lat: v.lat, lon: v.lon, texte: `${v.desc ? Plan.maj(v.desc) + ', à' : 'À'} ${Math.round(d)} km.`, img: v.img, site: true });
+      env.push({ nom: v.nom, page: null, qid: v.qid, sl: v.sl, nwv: v.nwv || undefined, lat: v.lat, lon: v.lon, texte: `${v.desc ? Plan.maj(v.desc) + ', à' : 'À'} ${Math.round(d)} km.`, img: v.img, site: true });
     });
     /* Région ou île : les villes du guide et les lieux célèbres d'à côté sont classés ensemble par attrait
        (Alberobello avant Andria), une destination lointaine (plus de 50 km : une heure de route) reculant. Les excursions dont l'attrait
@@ -1461,15 +1626,31 @@ const Plan = {
     /* Pour une ville ou un village, le nombre de Wikipédia dit surtout sa taille (une ville-dortoir en a beaucoup) :
        il compte moitié moins, les guides Wikivoyage comptent plein. */
     if(etendu){
+      /* (Une ville voisine des guides aussi : Chersónissos, station balnéaire, ne passe pas devant Cnossos. Un lac ou un
+         massif a lui aussi des articles partout pour sa géographie : même règle.) */
       const attraitExc = e => {
         const a = Plan.attrait(e);
-        const loc = (e.region && e.ville) || (e.site && Plan.natureLieu(e.texte) === 'localite');
+        const nat = Plan.natureLieu(String(e.texte || '').split(/[.,;:(]/)[0]);
+        /* (Sans nature connue, une destination qui a au moins 3 guides Wikivoyage est une ville ; un site antique en a
+           rarement plus d'un.) */
+        const loc = (e.region && e.ville) || nat === 'localite' || (!nat && !e.site && (e.nwv || 0) >= 3)
+          || (!e.region && !e.site && /^(lacs?|etangs?|massifs?|chaines?) /.test(norm(e.texte || '')));
         return a != null && loc ? a - Plan.fame(e.sl) * 0.5 : a;
       };
-      const note = e => attraitExc(e) - (c.lat != null && e.lat != null ? Math.max(0, distKm(c.lat, c.lon, e.lat, e.lon) - 50) * 0.5 : 0);
+      /* Site naturel visité depuis une ville d'appui (un lac) : ce qui est sur place (à moins de la moitié de la
+         distance entre la ville d'appui et le milieu du site) est la raison du voyage (Bellagio et Varenna avant Lugano). */
+      const surPlace = Plan.natureSite(D) && D.lat != null && c.lat != null ? Math.max(5, distKm(c.lat, c.lon, D.lat, D.lon) * 0.5) : 0;
+      const dedans = e => surPlace && e.lat != null && distKm(D.lat, D.lon, e.lat, e.lon) < surPlace ? 20 : 0;
+      const note = e => attraitExc(e) + dedans(e) - (c.lat != null && e.lat != null ? Math.max(0, distKm(c.lat, c.lon, e.lat, e.lon) - 50) * 0.5 : 0);
       const places = [], connus = [];
       env.forEach((e, i) => { if(!e.coeur && Plan.attrait(e) != null){ places.push(i); connus.push(e); } });
       connus.sort((a, b) => note(b) - note(a)).forEach((e, k) => { env[places[k]] = e; });
+      /* Lac visité par ses villes : la plus intéressante de celles qui sont au bord (Bellagio) est la journée à ne pas
+         manquer, à la place du lac lui-même. */
+      if(eau && !env.some(e => e.coeur)){
+        const k = env.findIndex(e => dedans(e) && Plan.attrait(e) != null);
+        if(k >= 0){ const e = env.splice(k, 1)[0]; e.coeur = true; env.unshift(e); }
+      }
     }
     env.splice(30);
     return { centre: c, lieux, flaner, guide, restos: Plan.restos(guide, osm), sorties: Plan.sorties(guide, osm), cafes: Plan.cafes(osm), environs: env };

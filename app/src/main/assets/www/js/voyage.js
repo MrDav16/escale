@@ -26,8 +26,18 @@ function dureeTxt(min){
 /* ---------- Vols ---------- */
 /* Les villes dont le nom français diffère du nom de la liste des aéroports. */
 const NOMS_FR_AERO = { 'Lisbonne': 'LIS', 'Genève': 'GVA', 'Londres': 'LHR LGW STN LTN', 'Bruxelles': 'BRU CRL', 'Venise': 'VCE TSF', 'Milan': 'MXP LIN BGY', 'Naples': 'NAP', 'Florence': 'FLR', 'Barcelone': 'BCN', 'Séville': 'SVQ', 'Saragosse': 'ZAZ', 'Athènes': 'ATH', 'Varsovie': 'WAW', 'Cracovie': 'KRK', 'Vienne': 'VIE', 'Munich': 'MUC', 'Cologne': 'CGN', 'Francfort': 'FRA', 'Hambourg': 'HAM', 'Copenhague': 'CPH', 'Édimbourg': 'EDI', 'Bâle': 'BSL', 'Le Caire': 'CAI', 'Alger': 'ALG', 'Tunis': 'TUN', 'New York': 'JFK EWR', 'Montréal': 'YUL', 'Pointe-à-Pitre': 'PTP', 'Guadeloupe': 'PTP', 'Martinique': 'FDF', 'Fort-de-France': 'FDF', 'La Réunion': 'RUN', 'Saint-Denis de la Réunion': 'RUN', 'Tahiti': 'PPT', 'Malte': 'MLA', 'La Valette': 'MLA', 'Majorque': 'PMI', 'Tenerife': 'TFS TFN', 'Madère': 'FNC', 'Héraklion': 'HER', 'Crète': 'HER CHQ', 'Corfou': 'CFU', 'Santorin': 'JTR', 'Bucarest': 'OTP', 'Stockholm': 'ARN', 'Pékin': 'PEK PKX', 'Dubaï': 'DXB', 'Le Cap': 'CPT', 'Mexico': 'MEX', 'Moscou': 'SVO', 'Sicile': 'CTA PMO', 'Sardaigne': 'CAG OLB AHO', 'Corse': 'AJA BIA CLY FSC', 'Açores': 'PDL', 'Canaries': 'LPA TFS ACE FUE' };
-const REGIONS_AERO = ['Sicile', 'Sardaigne', 'Corse', 'Açores', 'Canaries', 'Crète', 'Guadeloupe', 'Martinique', 'Tahiti'];
 const Vols = {
+  /* Nom français d'un aéroport, sans liste de régions : un nom qui couvre des aéroports à plus de 100 km les uns des
+     autres (Sicile : Catane et Palerme) est une région, pas une ville ; entre deux noms pour le même aéroport
+     (Martinique, Fort-de-France), celui qui ressemble à sa ville passe devant. */
+  nomFr(a){
+    const codes = k => NOMS_FR_AERO[k].split(' ');
+    const etendue = k => { const l = codes(k).map(c => Vols.info(c)).filter(Boolean); return l.some(x => l.some(y => distKm(x.lat, x.lon, y.lat, y.lon) > 100)); };
+    const cles = Object.keys(NOMS_FR_AERO).filter(k => codes(k).includes(a.code) && !etendue(k));
+    const mots = s => norm(s || '').split(' ').filter(w => w.length >= 4);
+    const ressemble = k => mots(k).some(w => mots(a.ville).some(v => v.slice(0, 4) === w.slice(0, 4)));
+    return cles.find(ressemble) || cles[0] || null;
+  },
   depart(){ return (S.profil && S.profil.aeroport) || 'BOD'; },
   direct(){ return !S.profil || S.profil.direct !== false; },
   cle(){ return (S.profil && S.profil.serpapi) || ''; },
@@ -47,7 +57,7 @@ const Vols = {
   /* Nom court d'une ville d'aéroport : « Paris » et non « Paris (Roissy-en-France, Val-d'Oise) ». */
   ville(a){
     if(!a) return '';
-    const fr = Object.keys(NOMS_FR_AERO).find(k => !REGIONS_AERO.includes(k) && NOMS_FR_AERO[k].split(' ').includes(a.code));
+    const fr = a.code ? Vols.nomFr(a) : null;
     return fr || String(a.ville || a.nom || a.code).split(/\s*[,(]/)[0].trim();
   },
   chercherAeroport(txt){

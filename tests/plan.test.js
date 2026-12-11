@@ -790,6 +790,80 @@ test('excursions (reprise) : île ou région, une ville-dortoir (Wikipédia, peu
   assert.ok(noms.indexOf('Lac sacré') >= 0 && noms.indexOf('Lac sacré') < noms.indexOf('Ville-dortoir'), noms.join(', '));
 });
 
+test('excursions (tour 2) : jamais un événement, un accord, un sommet, une commune sans intérêt ni la destination elle-même', () => {
+  const X = appliPlan();
+  const P = X.Plan, v = (o, villeOk) => P.visiteExcursion(o, villeOk);
+  assert.equal(v({ nom: 'Jeux de 1924', desc: "Ire édition des Jeux olympiques d'hiver, à une ville du mont Blanc" }), false, 'un événement');
+  assert.equal(v({ nom: 'Accord de la ville', desc: 'traité signé en 1830' }), false, 'un accord');
+  assert.equal(v({ nom: 'Grand sommet', desc: 'plus haut sommet des Alpes' }), false, 'un sommet sans visite');
+  assert.equal(v({ nom: 'Massif', desc: 'massif montagneux du sud' }), false, 'un massif');
+  assert.equal(v({ nom: 'Volcan', desc: 'stratovolcan en Sicile' }), true, 'un volcan se visite');
+  assert.equal(v({ nom: 'Volcan 2', desc: 'volcan actif' }), true, 'un volcan se visite (2)');
+  assert.equal(v({ nom: 'Pont rêvé', desc: 'projet de pont suspendu' }), false, 'un projet');
+  assert.equal(v({ nom: 'Monstre du lac', desc: 'créature légendaire vivant dans le lac' }), false, 'une créature légendaire');
+  assert.equal(v({ nom: 'Parc national', desc: 'parc national de France' }), true);
+  assert.equal(v({ nom: 'Station', desc: 'station de ski en France' }), true, 'une station de ski reste une sortie');
+  assert.equal(v({ nom: 'Commune voisine', types: "municipalité d'Espagne|municipality of Spain" }, false), false, 'une commune à l\'écart qui ne dit rien');
+  assert.equal(v({ nom: 'Commune voisine', desc: 'commune espagnole' }), true, 'une ville voisine des guides reste possible');
+  assert.equal(v({ nom: 'Village du père Noël', types: '' }, false), true, 'le nom seul ne fait pas une commune');
+  assert.equal(v({ nom: 'Village du père Noël', desc: 'village du Père Noël', types: "amusement park|parc d'attractions" }, false), true, 'la fiche dit parc d\'attractions');
+  assert.equal(v({ nom: 'Île', desc: "île de l'océan Atlantique", types: 'island|commune d\'arrondissement' }, false), true);
+  /* Sources : la destination (même fiche) et une partie du pays sans description ne sont pas des excursions. */
+  const D = { name: 'Villemer', qid: 'Q1', lat: 45, lon: 7, country: 'Italie' };
+  const vois = [{ nom: 'Villemer bis', qid: 'Q1', desc: 'ville', lat: 45.2, lon: 7, sl: 80, nwv: 9, wv: 'Villemer bis' },
+    { nom: 'Italie nord-occidentale', qid: 'Q2', desc: '', lat: 45.3, lon: 7.2, sl: 34, nwv: 13 },
+    { nom: 'Mont géant', qid: 'Q3', desc: 'plus haut sommet des Alpes', lat: 45.3, lon: 7.3, sl: 128, nwv: 8 },
+    { nom: 'Belle ville', qid: 'Q4', desc: 'commune italienne', lat: 45.25, lon: 7.25, sl: 60, nwv: 6 }];
+  const sites = [{ nom: 'Jeux de 1924', qid: 'Q5', desc: "Ire édition des Jeux olympiques d'hiver", lat: 45.3, lon: 6.8, sl: 80 },
+    { nom: 'Etna', qid: 'Q6', desc: 'stratovolcan en Sicile', lat: 44.8, lon: 7.1, sl: 125 }];
+  const s = P.sources({ D, guide: null, near: [], osm: [], vois, sites });
+  const noms = s.environs.map(e => e.nom);
+  assert.equal(noms.filter(n => ['Villemer bis', 'Italie nord-occidentale', 'Mont géant', 'Jeux de 1924'].includes(n)).length, 0, noms.join(', '));
+  assert.ok(noms.includes('Belle ville') && noms.includes('Etna'), noms.join(', '));
+  assert.equal(X.Api.nomsVoisins('Charlie kirk is my idol', 'Lac Rose'), false, 'un libellé saboté n\'a rien de commun avec le titre');
+  assert.equal(X.Api.nomsVoisins('Notre-Dame de Paris', 'Cathédrale Notre-Dame de Paris'), true);
+});
+
+test('excursions (tour 2) : un lac se visite par ses villes ; en région, un site ne passe pas devant la ville la plus intéressante', () => {
+  const X = appliPlan();
+  /* Lac : la ville d'appui est au bout du lac (25 km du milieu), deux villes au bord, une grande ville hors du lac. */
+  const D = { name: 'Lac Long', qid: 'Q10', lat: 46.0, lon: 9.27, nature: 'nature', type: '🌊 Site naturel' };
+  const base = { nom: 'Portlac', page: 'Portlac', lat: 45.81, lon: 9.08 };
+  const g = X.Guide.parse(`Un lac.
+== Villes ==
+* {{Ville | nom=[[Portlac]] | latitude=45.81 | longitude=9.08}}
+* {{Ville | nom=[[Bourg du lac]] | latitude=45.99 | longitude=9.26}}
+* {{Ville | nom=[[Village du lac]] | latitude=46.01 | longitude=9.28}}
+`);
+  const dests = [{ nom: 'Bourg du lac', page: 'Bourg du lac', lat: 45.99, lon: 9.26, sl: 58, nwv: 6, ville: true },
+    { nom: 'Village du lac', page: 'Village du lac', lat: 46.01, lon: 9.28, sl: 58, nwv: 4, ville: true }];
+  const voisB = [{ nom: 'Grande ville', qid: 'Q11', desc: 'ville suisse', lat: 46.0, lon: 8.95, sl: 120, nwv: 13, wv: 'Grande ville' }];
+  const s = X.Plan.sources({ D, guide: g, near: [], osm: [], vois: [], voisB, base, nearB: [], osmB: [], sitesB: [], dests });
+  const noms = s.environs.map(e => e.nom);
+  assert.ok(!noms.includes('Lac Long'), 'le lac lui-même : ' + noms.join(', '));
+  assert.equal(s.environs[0].nom, 'Bourg du lac', noms.join(', '));
+  assert.ok(s.environs[0].coeur, 'la ville au bord du lac est la journée à ne pas manquer');
+  /* Région : un château connu (site) classé après la ville la plus intéressante ne prend pas sa place. */
+  const env = [{ nom: 'Village célèbre', lat: 40.82, lon: 17.23, sl: 82, nwv: 6, texte: 'Commune italienne' },
+    { nom: 'Ville moyenne', lat: 41.23, lon: 16.29, sl: 89, nwv: 5, region: true, ville: true },
+    { nom: 'Château célèbre', lat: 41.08, lon: 16.27, sl: 58, site: true }];
+  const prog = X.Plan.programme({ lieux: lieuxAutour(41.12, 16.87, 12), restos: [], sorties: [], cafes: [], jours: 4, profil: { rythme: 'cool' }, centre: { lat: 41.12, lon: 16.87 }, environs: env, debutH: 23.5, finH: 16 });
+  const ex = prog.filter(j => j.excursion).map(j => j.excursion.nom);
+  assert.equal(ex[0], 'Village célèbre', ex.join(', '));
+});
+
+test('vols (tour 2) : nom français d\'un aéroport sans liste de régions', () => {
+  const X = charger(['data.js', 'culture.js', 'api.js', 'plan.js', 'aeroports.js', 'voyage.js', 'repas.js'], ['Vols']);
+  const v = c => X.Vols.ville(X.Vols.info(c));
+  assert.equal(v('FDF'), 'Fort-de-France', 'la ville passe devant l\'île');
+  assert.equal(v('PTP'), 'Pointe-à-Pitre');
+  assert.equal(v('HER'), 'Héraklion');
+  assert.equal(v('LHR'), 'Londres', 'plusieurs aéroports proches : une ville');
+  assert.equal(v('LIS'), 'Lisbonne');
+  assert.notEqual(v('CTA'), 'Sicile', 'Catane et Palerme sont loin l\'un de l\'autre : la Sicile est une région');
+  assert.notEqual(v('OLB'), 'Sardaigne');
+});
+
 /* ---------- Idées de repas ---------- */
 function appliRepas(){
   const X = charger(['data.js', 'culture.js', 'api.js', 'plan.js', 'aeroports.js', 'voyage.js', 'repas.js'], ['window', 'Repas', 'Avis', 'nomLisible', 'Marques']);
@@ -1091,4 +1165,69 @@ test('réseau : banc d\'essai et voyage.js ne prennent plus une panne pour une l
   assert.ok(!/Api\.chercher\([^)]*\)[^;\n]*\.catch\(\(\) => \[\]\)/.test(v), 'voyage.js : Api.chercher(...).catch(() => [])');
   const b = fs.readFileSync(path.join(__dirname, 'voyageurs.js'), 'utf8');
   assert.ok(!/Api\.(guide|autour|pageGuide)\([^)]*\)\.catch\(\(\) =>/.test(b), 'voyageurs.js avale encore les pannes');
+});
+
+test('incontournables : bâtiment officiel, nature Wikidata mal nommée, ensemble aux nombreuses parties, « situé dans »', () => {
+  const X = appliPlan();
+  const P = X.Plan;
+  /* « Siège du Parlement » : un bâtiment officiel (vu de l'extérieur), pas un siège militaire ; il garde sa notoriété. */
+  assert.equal(P.natureLieu('Siège du Parlement du Royaume-Uni'), 'exterieur');
+  assert.equal(P.natureLieu('siège de Paris en 1870'), 'evenement');
+  const C = { lat: 51.5085, lon: -0.1257, nom: 'Londres', pays: 'Royaume-Uni' };
+  const g = { listings: [{ type: 'voir', nom: 'Palais de Buckingham', desc: 'Résidence de la reine.', lat: 51.501, lon: -0.1419, qid: 'Q42182', sites: 93, wdDesc: 'résidence officielle des souverains britanniques', path: ['Voir'] },
+    { type: 'voir', nom: 'Petit musée', desc: 'Un musée.', lat: 51.509, lon: -0.126, qid: 'Q1', sites: 5, path: ['Voir'] }], images: [], sections: [] };
+  const lb = P.lieux(g, [], C);
+  const bu = lb.find(x => /Buckingham/.test(x.nom));
+  assert.ok(bu.exterieur && bu.sites === 93, 'notoriété gardée');
+  assert.ok(bu.rang > lb.find(x => x.nom === 'Petit musée').rang, 'Buckingham passe devant un petit musée');
+  /* Une nature « objet du musée… » ne fait pas écarter un théâtre antique (16 Wikipédia). */
+  const t = P.lieux(null, [wpLieu('Ancient theatre of Taormina', 'Ancient Greek theatre in Sicily, Italy', 16, 37.8523, 15.2921, { lang: 'en', nomFr: 'théâtre de Taormine', types: 'théâtre|théâtre grec|parc archéologique|objet du musée d\'archéologie industrielle' })], { lat: 37.8518, lon: 15.2856, nom: 'Taormine' });
+  assert.ok(t.some(x => x.nom === 'Théâtre de Taormine'), t.map(x => x.nom).join(' | '));
+  assert.ok(P.typeNonLieu('hôtel|bâtiment', 5), 'un hôtel reste écarté');
+  /* L'Alhambra et ses 8 parties : les parties peu connues sont vues pendant la visite. */
+  const A = { lat: 37.1773, lon: -3.5986 };
+  const parts = ['Alcazaba', 'Palais de Comares', 'Cour des Lions', 'Cour des Myrtes', 'Palais Partal', 'Fontaine aux Lions', 'Bain de Comares', 'Tour de la Captive']
+    .map((n, i) => wpLieu(n, 'palais', 3 + i, A.lat + 0.003 * Math.cos(i * Math.PI / 4), A.lon + 0.004 * Math.sin(i * Math.PI / 4), { parents: ['QALH'] }));
+  const alh = wpLieu('Alhambra', 'palais', 91, A.lat, A.lon, { qid: 'QALH' });
+  const la = P.lieux(null, [alh].concat(parts), { lat: 37.178, lon: -3.594, nom: 'Grenade' });
+  const a = la.find(x => x.nom === 'Alhambra');
+  assert.equal(a.inclus.length, 8, la.map(x => x.nom).join(' | '));
+  assert.ok(!la.some(x => x.nom === 'Cour des Lions'));
+  assert.ok(/…\.$/.test(a.desc), 'au plus 6 noms cités');
+  /* Couvent bâti « dans » le Coricancha (P276, rangé avec « partie de ») : une seule visite. */
+  const cori = wpLieu('Coricancha', 'temple inca', 29, -13.5201, -71.9757, { qid: 'QCOR', types: 'site archéologique' });
+  const conv = wpLieu('Couvent Santo Domingo', 'couvent', 4, -13.5204, -71.9753, { parents: ['QCOR'] });
+  const lc = P.lieux(null, [cori, conv], { lat: -13.516, lon: -71.978, nom: 'Cuzco' });
+  assert.equal(lc.length, 1, lc.map(x => x.nom).join(' | '));
+});
+
+test('incontournables : nom français de Wikidata à la place d\'un nom étranger qui dit ce qu\'est le lieu', () => {
+  const P = appliPlan().Plan;
+  assert.equal(P.nomGuide({ nom: 'Iglesia de San Jerónimo', nomFr: 'église Saint-Jérôme de Grenade' }, 'Grenade'), 'Église Saint-Jérôme de Grenade');
+  assert.equal(P.nomGuide({ nom: 'St Paul\'s Cathedral', nomFr: 'cathédrale Saint-Paul de Londres' }, 'Londres'), 'Cathédrale Saint-Paul');
+  assert.equal(P.nomGuide({ nom: 'Puerta de Elvira', nomFr: 'porte d\'Elvira' }, 'Grenade'), 'Porte d\'Elvira');
+  assert.equal(P.nomGuide({ nom: 'Santa Maria della Vittoria', nomFr: 'église Santa Maria Della Vittoria de Rome' }, 'Rome'), 'Santa Maria della Vittoria');
+  assert.equal(P.nomGuide({ nom: 'Tower Bridge', nomFr: 'Tower Bridge' }, 'Londres'), 'Tower Bridge');
+  assert.equal(P.nomGuide({ nom: 'Museum Jorge Rando' }, 'Malaga'), 'Musée Jorge Rando');
+  assert.equal(P.nomGuide({ nom: 'Natural History Museum' }, 'Londres'), 'Natural History Museum', 'pas de franglais');
+  assert.equal(P.franciser('Palace Pier'), 'Palace Pier');
+});
+
+test('incontournables : surface d\'un grand site, journées formées autour des lieux les plus connus', () => {
+  const X = appliPlan();
+  const P = X.Plan;
+  assert.equal(P.duree({ nom: 'Site X', cat: 'monument', sites: 8, types: 'site archéologique', surf: 800000 }), 150, 'un site de 80 ha');
+  assert.equal(P.duree({ nom: 'Parc Y', cat: 'nature', sites: 30, surf: 1400000 }), 90, 'un grand parc');
+  assert.equal(P.duree({ nom: 'Parc Z', cat: 'nature', sites: 30 }), 45);
+  /* Trois quartiers à 2-4 km l'un de l'autre, plus un quartier excentré : 3 jours, l'abbaye n'est pas oubliée. */
+  const L = (nom, sites, lat, lon, cat = 'monument') => ({ id: 'x' + nom, nom, sites, lat, lon, cat, rang: 150 + Math.min(45, sites / 2), src: 'guide' });
+  const lieux = [
+    L('Big Ben', 87, 51.5007, -0.1246), L('Abbaye', 86, 51.4994, -0.1273), L('Grande roue', 77, 51.5033, -0.1196), L('Place T', 72, 51.508, -0.128, 'quartier'), L('Galerie N', 70, 51.5089, -0.1283, 'musee'),
+    L('Tour', 86, 51.5081, -0.0759), L('Pont T', 85, 51.5055, -0.0754), L('Cathédrale P', 72, 51.5138, -0.0984), L('Gratte-ciel', 60, 51.5045, -0.0865), L('Monument M', 30, 51.5101, -0.0860),
+    L('Grand musée', 107, 51.5194, -0.127, 'musee'), L('Bibliothèque B', 76, 51.5299, -0.1277), L('Quartier C', 34, 51.539, -0.1426, 'quartier'), L('Gare K', 46, 51.5308, -0.1238),
+    L('Musée V', 60, 51.4966, -0.1722, 'musee'), L('Salle R', 50, 51.5009, -0.1774), L('Musée S', 47, 51.4978, -0.1745, 'musee'), L('Jardins K', 35, 51.5068, -0.1795, 'nature')
+  ];
+  const prog = P.programme({ lieux, restos: [], sorties: [], cafes: [], jours: 3, profil: { rythme: 'equilibre' }, seed: 1, centre: { lat: 51.5085, lon: -0.1257 } });
+  const vus = prog.flatMap(j => j.matin ? j.matin.concat(j.aprem).map(p => p.nom) : []);
+  ['Big Ben', 'Abbaye', 'Tour', 'Grand musée'].forEach(n => assert.ok(vus.includes(n), n + ' manque : ' + vus.join(', ')));
 });

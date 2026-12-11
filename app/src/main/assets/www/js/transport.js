@@ -19,8 +19,8 @@ const Transport = (() => {
     transitous: true,       /* voir les conditions ci-dessus */
     tfl: true,
     /* CONTACT DU USER-AGENT (demandé par Transitous) : l'adresse publique du dépôt, par ex. sa page « Issues ».
-       À REMPLIR quand le dépôt existera (une seule ligne, voir README.md) ; app/build.gradle.kts la relit d'ici. */
-    contact: 'contact-a-remplir.invalid',
+       app/build.gradle.kts la relit d'ici (voir README.md). */
+    contact: 'https://github.com/MrDav16/escale/issues',
     parJour: 30,            /* calculs Transitous (/plan) au plus par téléphone et par jour */
     piedSeul: 15,           /* marche réelle jusqu'à 15 min : à pied, sans chercher de transports */
     delai: 9000

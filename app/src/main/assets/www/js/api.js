@@ -741,6 +741,7 @@ const Api = {
         if(l.lat == null){ if(!pres(x.lat, x.lon)){ l.qid = ''; return; } l.lat = x.lat; l.lon = x.lon; l.posWd = true; }
         if(x.t) l.types = x.t;
         if(x.p && x.p.length) l.parents = x.p;
+        if(x.s) l.surf = x.s;
       });
       const vf2 = vf.filter(l => l.qid);
       const n = await Api.notoriete(vf2.map(l => l.qid));
@@ -790,7 +791,7 @@ const Api = {
       const n = await Api.notoriete(top.map(p => p.qid));
       top.forEach(p => { p.sites = n[p.qid] || 0; const f = (n._fr && n._fr[p.qid]) || (n._frwp && n._frwp[p.qid]); if(f) p.nomFr = f; });
       const nat = await Api.natures(top.map(p => p.qid)).catch(() => ({}));
-      top.forEach(p => { const x = nat[p.qid]; if(x){ if(x.t) p.types = x.t; if(x.p && x.p.length) p.parents = x.p; } });
+      top.forEach(p => { const x = nat[p.qid]; if(x){ if(x.t) p.types = x.t; if(x.p && x.p.length) p.parents = x.p; if(x.s) p.surf = x.s; } });
       return top;
     }, o);
     return (l || []).filter(p => !p.qid || !qids.has(p.qid));
@@ -846,7 +847,7 @@ const Api = {
       });
       /* Natures Wikidata (musée d'art, rue, parc d'attractions…) et ensembles dont le lieu fait partie. */
       const nat = await Api.natures(top.map(p => p.qid)).catch(() => ({}));
-      top.forEach(p => { const x = nat[p.qid]; if(x){ if(x.t) p.types = x.t; if(x.p && x.p.length) p.parents = x.p; } });
+      top.forEach(p => { const x = nat[p.qid]; if(x){ if(x.t) p.types = x.t; if(x.p && x.p.length) p.parents = x.p; if(x.s) p.surf = x.s; } });
       if(n._partiel || (typeof enRate !== 'undefined' && enRate)) top._partiel = true;
       return top;
     }, o);
@@ -854,6 +855,16 @@ const Api = {
 
   /* Notoriété : pour chaque élément Wikidata, le nombre de Wikipédia (langues) qui ont un article dessus.
      Fourvière ou Kiyomizu-dera en ont des dizaines, une petite église de quartier 2 ou 3. */
+  /* Deux noms du même lieu ont-ils un mot en commun (3 lettres au moins, ou un nombre) ? Un nom sans mot de cette
+     taille (« Ō ») n'est pas jugé. */
+  nomsVoisins(a, b){
+    const mots = s => norm(String(s || '').replace(/\s*\(.*\)$/, '')).split(' ').filter(w => w.length >= 3 || /\d/.test(w));
+    const ma = mots(a), mb = mots(b);
+    if(!ma.length || !mb.length) return true;
+    /* (Un mot qui commence pareil compte : « Colosseo » et « Colisée » non, « Notre-Dame » et « Notre » oui.) */
+    return ma.some(w => mb.some(v => v === w || (w.length >= 4 && v.length >= 4 && (v.startsWith(w.slice(0, 4)) || w.startsWith(v.slice(0, 4))))));
+  },
+
   async notoriete(qids){
     const ids = [...new Set((qids || []).filter(q => /^Q\d+$/.test(q || '')))];
     const out = {};
@@ -875,6 +886,9 @@ const Api = {
           if(e.descriptions && e.descriptions.fr && e.descriptions.fr.value) desc[q] = e.descriptions.fr.value;
           if(e.labels && e.labels.fr && e.labels.fr.value) fr[q] = e.labels.fr.value;
           if(e.sitelinks && e.sitelinks.frwiki && e.sitelinks.frwiki.title) frwp[q] = e.sitelinks.frwiki.title;
+          /* Libellé saboté (une phrase à la place du nom du lac Rose) : s'il n'a aucun mot en commun avec le titre de
+             l'article de Wikipédia en français, c'est le titre qui sert de nom. */
+          if(fr[q] && frwp[q] && !Api.nomsVoisins(fr[q], frwp[q])) fr[q] = frwp[q].replace(/\s*\(.*\)$/, '');
         });
       } catch(e){ Object.defineProperty(out, '_partiel', { value: true }); }
     }
@@ -892,12 +906,15 @@ const Api = {
       const lot = ids.slice(i, i + 120);
       let h = 0; for(const c of lot.join('')) h = (h * 31 + c.charCodeAt(0)) >>> 0;
       try {
-        const r = await cached('nat1.' + lot.length + '.' + h.toString(36), 24 * 30, async () => {
-          const q = `SELECT ?item (SAMPLE(?c) AS ?coord) (GROUP_CONCAT(DISTINCT ?tl; separator="|") AS ?types) (GROUP_CONCAT(DISTINCT ?par; separator="|") AS ?parents) WHERE {
+        /* nat2 : « situé dans » (P276 : le couvent Santo Domingo est bâti dans le Coricancha) compte comme « partie de »,
+           et la surface (P2046, en m²) dit la taille d'un grand site. */
+        const r = await cached('nat2.' + lot.length + '.' + h.toString(36), 24 * 30, async () => {
+          const q = `SELECT ?item (SAMPLE(?c) AS ?coord) (GROUP_CONCAT(DISTINCT ?tl; separator="|") AS ?types) (GROUP_CONCAT(DISTINCT ?par; separator="|") AS ?parents) (MAX(?s) AS ?surf) WHERE {
   VALUES ?item { ${lot.map(x => 'wd:' + x).join(' ')} }
   OPTIONAL { ?item wdt:P625 ?c }
   OPTIONAL { ?item wdt:P31 ?t. ?t rdfs:label ?tl FILTER(lang(?tl) = "fr" || lang(?tl) = "en") }
-  OPTIONAL { ?item wdt:P361 ?par }
+  OPTIONAL { ?item wdt:P361|wdt:P276 ?par }
+  OPTIONAL { ?item p:P2046/psn:P2046/wikibase:quantityAmount ?s }
 } GROUP BY ?item`;
           const u = 'https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(q);
           let j;
@@ -908,6 +925,7 @@ const Api = {
             const id = b.item.value.split('/').pop();
             const c = b.coord && /Point\(([-\d.eE]+) ([-\d.eE]+)\)/.exec(b.coord.value);
             m[id] = { t: b.types ? b.types.value : '', p: b.parents && b.parents.value ? b.parents.value.split('|').map(x => x.split('/').pop()) : [], lat: c ? +c[2] : null, lon: c ? +c[1] : null };
+            if(b.surf && +b.surf.value > 0) m[id].s = +b.surf.value;
           });
           return m;
         });
@@ -997,11 +1015,18 @@ const Api = {
      une île ou une région que les guides présentent mal (Skye : 2 villes) garde de quoi remplir ses journées.
      Classés par notoriété (nombre de Wikipédia). Source : Wikidata. */
   async sitesCelebres(lat, lon, rayon = 60){
-    const l = await cached('sites1.' + lat.toFixed(2) + '.' + lon.toFixed(2) + '.' + rayon, 24 * 30, async () => {
+    /* Les lieux habités (ceux qui ont une population : communes, villages) sont écartés dès la demande : ils viennent
+       des guides (Api.voisins), et en Italie ou en Espagne leurs centaines d'articles créés par des robots prenaient
+       toute la place (l'Etna et Médina Azahara n'arrivaient plus). */
+    /* nwv : nombre de guides Wikivoyage qui ont une page sur le site (l'Etna en a beaucoup) : il compte comme pour
+       les villes voisines, sinon une grande ville passerait toujours devant le site le plus connu. */
+    const l = await cached('sites3.' + lat.toFixed(2) + '.' + lon.toFixed(2) + '.' + rayon, 24 * 30, async () => {
       const q = `SELECT ?item (SAMPLE(?sl0) AS ?sl) (SAMPLE(?nom0) AS ?nom) (SAMPLE(?desc0) AS ?desc)
-  (SAMPLE(?lat0) AS ?lat) (SAMPLE(?lon0) AS ?lon) (SAMPLE(?img0) AS ?img) (MAX(?surface0) AS ?surface) WHERE {
+  (SAMPLE(?lat0) AS ?lat) (SAMPLE(?lon0) AS ?lon) (SAMPLE(?img0) AS ?img) (MAX(?surface0) AS ?surface) (COUNT(DISTINCT ?wv0) AS ?nwv) WHERE {
   SERVICE wikibase:around { ?item wdt:P625 ?loc. bd:serviceParam wikibase:center "Point(${lon} ${lat})"^^geo:wktLiteral; wikibase:radius "${rayon}". }
   ?item wikibase:sitelinks ?sl0. FILTER(?sl0 >= 12)
+  FILTER NOT EXISTS { ?item wdt:P1082 ?pop0 }
+  OPTIONAL { ?wv0 schema:about ?item; schema:isPartOf/wikibase:wikiGroup "wikivoyage". }
   ?item rdfs:label ?nom0 FILTER(lang(?nom0) = "fr")
   OPTIONAL { ?item schema:description ?desc0 FILTER(lang(?desc0) = "fr") }
   OPTIONAL { ?item wdt:P18 ?img0 }
@@ -1016,7 +1041,7 @@ const Api = {
       } else j = await getJSON(u, 45000);
       return (j.results.bindings || []).map(b => ({
         qid: b.item.value.split('/').pop(), nom: b.nom ? b.nom.value : '', desc: b.desc ? b.desc.value : '',
-        lat: +b.lat.value, lon: +b.lon.value, sl: +b.sl.value,
+        lat: +b.lat.value, lon: +b.lon.value, sl: +b.sl.value, nwv: b.nwv ? +b.nwv.value : 0,
         img: b.img ? commons(decodeURIComponent(b.img.value.split('/').pop()), 600) : null, surface: b.surface ? +b.surface.value : 0
       }));
     });
@@ -1025,8 +1050,9 @@ const Api = {
       if(!v.nom || vus.has(v.qid)) return false;
       vus.add(v.qid);
       v.d = distKm(lat, lon, v.lat, v.lon);
-      if(v.d < 4 || v.surface > 1500) return false;
       const d = norm(v.desc);
+      /* (Une grande surface dit une région ; un volcan, un massif ou un parc peuvent être grands et se visiter : l'Etna.) */
+      if(v.d < 4 || (v.surface > 1500 && !/(^| )(volcans?|stratovolcan|parcs? (national|naturel|regional)|parc|reserves?|lacs?|loch|deserts?|canyons?|glaciers?)( |$)/.test(d))) return false;
       /* Seulement ce qui se visite : un site, un monument, un lieu naturel, un village ; pas une division
          administrative, une langue, une bataille, une gare, un club… ni une ville (celles-là viennent des guides). */
       if(NON_DEST.test(d) || tropVaste(v.desc) || /(^| )(region|province|pays|continent|subdivision|arrondissement|quartier|division administrative|zone geographique|circonscription|paroisse civile|council|comte|district|aeroport|gare|ligne|autoroute|route|pont routier|club|ecole|universite|hopital|cimetiere|bataille|navire|epave|personne|famille|clan)( |$)/.test(d)) return false;
@@ -1034,7 +1060,7 @@ const Api = {
       if(nat && ['region', 'pays', 'quartier', 'ville', 'capitale'].includes(nat[0])) return false;
       /* … et il faut que la description dise ce qu'on y voit (pas un vol, un stade, une époque géologique, une épidémie). */
       return (nat && ['site', 'parc', 'nature', 'ile', 'village'].includes(nat[0]))
-        || /(^| )(chateau|falaise|phare|cascade|grotte|musee|jardin|tour|eglise|cathedrale|basilique|abbaye|ruines|fort|palais|plage|lac|loch|mont|montagne|pic|sommet|col|volcan|canyon|gorges?|reserve|baie|cap|pointe|vallee|fjord|glacier|temple|mosquee|souterraine|formation rocheuse|rocher|recif|monolithe|dolmen|menhir|cercle de pierres|broch|pont|aqueduc|amphitheatre|theatre antique|ile|ilot|archipel|pyramides?|necropoles?|sites? archeologiques?|complexes? (funeraire|monumental|religieux|archeologique)s?|tombeaux?|mausolees?|sphinx|sanctuaires?|monasteres?|citadelles?|forteresses?)( |$)/.test(d);
+        || /(^| )(chateau|falaise|phare|cascade|grotte|musee|jardin|tour|eglise|cathedrale|basilique|abbaye|ruines|fort|palais|plage|lac|loch|mont|montagne|pic|sommet|col|volcan|stratovolcan|canyon|gorges?|reserve|baie|cap|pointe|vallee|fjord|glacier|temple|mosquee|souterraine|formation rocheuse|rocher|recif|monolithe|dolmen|menhir|cercle de pierres|broch|pont|aqueduc|amphitheatre|theatre antique|ile|ilot|archipel|pyramides?|necropoles?|sites? archeologiques?|complexes? (funeraire|monumental|religieux|archeologique)s?|tombeaux?|mausolees?|sphinx|sanctuaires?|monasteres?|citadelles?|forteresses?)( |$)/.test(d);
     }).slice(0, 20);
   },
 

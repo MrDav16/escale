@@ -64,23 +64,17 @@ Deux dossiers privés ne sont pas publiés : `cles/` et `signature/`. Mets les t
   `signature/escale.jks` (alias `escale`), puis `signature/signature.properties` avec la ligne
   `motdepasse=...`. Ne publie jamais ces fichiers.
 
-## Transitous : le contact à remplir, la limite à suivre
+## Transitous : le contact, la limite à suivre
 
-**Une seule ligne à changer** quand le dépôt public existera : dans
-`app/src/main/assets/www/js/transport.js`, remplace
+Le contact est une seule ligne de `app/src/main/assets/www/js/transport.js` :
 
-    contact: 'contact-a-remplir.invalid',
+    contact: 'https://github.com/MrDav16/escale/issues',
 
-par l'adresse publique du dépôt, par exemple sa page « Issues » :
-
-    contact: 'https://codeberg.org/TONPSEUDO/escale/issues',
-
-Puis recompile. `app/build.gradle.kts` relit cette ligne et `MainActivity.java` l'ajoute à
+Si tu la changes, recompile. `app/build.gradle.kts` relit cette ligne et `MainActivity.java` l'ajoute à
 l'identité de la WebView (une WebView ne laisse pas `fetch` changer le `User-Agent`). Chaque
 requête part donc avec `... EscaleApp/<version> (fr.escale.voyage; <contact>)`, comme
-Transitous le demande (nom, version, contact). Tant que la valeur d'attente est là, c'est
-seulement pour les essais : ne publie pas l'appli avant de l'avoir remplacée. Si la ligne est
-vide, l'appli n'appelle plus Transitous.
+Transitous le demande (nom, version, contact). Si la ligne est vide, l'appli n'appelle
+plus Transitous.
 
 Transitous demande aussi de rester léger : au-delà de **720 calculs d'itinéraire (`/plan`) par
 jour pour toute l'appli**, il faut les prévenir sur leur salon Matrix
@@ -107,4 +101,4 @@ sur Matrix avant d'aller plus loin ; baisse `config.parJour` si besoin.
 
 ## Contact
 
-Questions, erreurs, demandes des fournisseurs de données : la page « Issues » du dépôt.
+Questions, erreurs, demandes des fournisseurs de données : https://github.com/MrDav16/escale/issues
