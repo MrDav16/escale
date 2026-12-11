@@ -1,0 +1,40 @@
+ESCALE — ton agent de voyage de poche (version 1.2)
+« Pars léger, Escale prépare le reste. »
+=====================================
+
+Installer sur le téléphone
+--------------------------
+1. Copie « Escale.apk » sur le téléphone (câble, Google Drive, e-mail…).
+2. Ouvre le fichier sur le téléphone et accepte « Installer des applis inconnues » si Android le demande.
+3. Ouvre Escale : 3 petites questions (ton rythme, tes envies, avec qui tu pars) et c'est parti.
+
+Ce que fait l'appli
+-------------------
+- Explorer : cherche n'importe quelle ville ou village, choisis la durée (1 jour, 2 jours, week-end, semaine, 10 jours),
+  « Surprends-moi » tire une destination au sort, « Je suis déjà sur place » utilise ta position.
+- Fiche destination : « Y aller » avec le meilleur aéroport et le trajet jusqu'à la destination, météo des 16 prochains jours, climat mois par mois (pluie, soleil, meilleurs mois),
+  programme jour par jour à l'heure (chaque visite avec son heure, sa photo, son type ; arrivée et départ calés sur les vols ; déjeuner, pause, dîner, plan B s'il pleut, temps de marche),
+  lieux à voir, quartiers et ruelles, plats typiques, restos et sorties avec avis du guide,
+  infos pratiques (urgences, prises, pourboire, papiers), carte.
+- Repas : pour chaque midi et chaque soir, des idées d'adresses recommandées tout près ; tu choisis le jour même
+  (une envie, un pique-nique, une adresse qu'on t'a conseillée, ou « je verrai sur place »).
+- Voyages : enregistre un voyage avec ses dates → compte à rebours, valise à cocher, budget, notes ; les voyages terminés restent dans « Déjà faits ».
+- Outils : convertisseur de devises, partage de l'addition, phrases utiles avec prononciation (et lecture à voix haute),
+  numéros d'urgence, check-list avant de partir, décalage horaire.
+
+Bon à savoir
+------------
+- Il faut internet pour découvrir une destination ; ensuite elle reste en mémoire quelques jours.
+- Les avis viennent des guides Wikivoyage ; le bouton « Notes et avis » ouvre les notes en direct sur Google Maps.
+- Sources gratuites : Wikivoyage, Wikipédia, Wikidata, Open-Meteo, OpenStreetMap, ExchangeRate-API.
+
+Publier sur Google Play
+-----------------------
+Tout est dans le dossier « GooglePlay » : le fichier Escale-1.2.aab, les textes de la fiche, l'icône, la bannière,
+les 8 captures et le guide pas à pas (GUIDE-PUBLICATION.md).
+
+IMPORTANT : garde le dossier « signature » (clé escale.jks + mot de passe). Sans lui, impossible de publier
+une mise à jour qui s'installe par-dessus l'appli existante. Ne le partage avec personne.
+
+Garde aussi le dossier « cles » : geoapify.txt contient la clé gratuite Geoapify (restaurants autour des repas),
+intégrée à l'appli au moment de la compilation. Ne la partage pas non plus.

@@ -1,0 +1,2143 @@
+[
+ {
+  "q": "Paris",
+  "attendu": "FR (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Paris (FR, 🏛️ Capitale)",
+   "Paris (US, 🏘️ Ville)",
+   "Paris (US, 🏘️ Ville)",
+   "Paris (US, 🏘️ Ville)"
+  ],
+  "guide": "Paris",
+  "lieux": 164,
+  "visites": [
+   5,
+   5,
+   5
+  ],
+  "premierJour": [
+   "Arc de Triomphe",
+   "Tour Eiffel",
+   "Musée d'Orsay",
+   "Jardin des Tuileries"
+  ]
+ },
+ {
+  "q": "Rome",
+  "attendu": "IT (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Rome (IT, 🏛️ Capitale)",
+   "Rome (US, 🏘️ Ville)",
+   "Rome (US, 🏘️ Ville)",
+   "Rome (US, 🏡 Village)"
+  ],
+  "guide": "Rome",
+  "lieux": 104,
+  "visites": [
+   7,
+   7,
+   4
+  ],
+  "premierJour": [
+   "Colisée",
+   "Domus aurea",
+   "Saint-Clément-du-Latran",
+   "Basilique San Martino ai Monti"
+  ]
+ },
+ {
+  "q": "Londres",
+  "attendu": "GB (±20 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Londres (GB, 🏛️ Capitale)",
+   "Londres (AR, 🏡 Village)",
+   "Londres (MX, 🏡 Village)",
+   "Londres (MX, 🏡 Village)"
+  ],
+  "guide": "Londres",
+  "lieux": 108,
+  "visites": [
+   6,
+   6,
+   4
+  ],
+  "premierJour": [
+   "British museum",
+   "Carnaby Street",
+   "National Gallery",
+   "Trafalgar Square"
+  ]
+ },
+ {
+  "q": "Barcelone",
+  "attendu": "ES (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Barcelone (ES, 🏙️ Grande ville)",
+   "Barceloneta (PR, 🏘️ Ville)",
+   "Barcelona (PH, 🏡 Village)",
+   "Barceloneta Zona Urbana (PR, 🏡 Village)"
+  ],
+  "guide": "Barcelone",
+  "lieux": 43,
+  "visites": [
+   7,
+   6,
+   6
+  ],
+  "premierJour": [
+   "Parc Güell",
+   "Sagrada Família",
+   "Casa Milà",
+   "Casa Batlló"
+  ]
+ },
+ {
+  "q": "Lisbonne",
+  "attendu": "PT (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Lisbonne (PT, 🏛️ Capitale)",
+   "Lisbonne (BE, 🏡 Village)"
+  ],
+  "guide": "Lisbonne",
+  "lieux": 41,
+  "visites": [
+   7,
+   7,
+   4
+  ],
+  "premierJour": [
+   "Praça do Comércio",
+   "Elevador de Santa Justa",
+   "Chiado",
+   "Castelo de São Jorge"
+  ]
+ },
+ {
+  "q": "Venise",
+  "attendu": "IT (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Venise (IT, 🏘️ Ville)",
+   "Venise (FR, 🏡 Village)",
+   "Veniše (SI, 🏡 Village)",
+   "Venise (FR, 🏡 Village)"
+  ],
+  "guide": "Venise",
+  "lieux": 51,
+  "visites": [
+   7,
+   7,
+   5
+  ],
+  "premierJour": [
+   "Basilique San Giorgio Maggiore",
+   "Palais des Doges",
+   "Basilique Saint-Marc",
+   "Campanile San Marco"
+  ]
+ },
+ {
+  "q": "Florence",
+  "attendu": "IT (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Florence (IT, 🏙️ Grande ville)",
+   "Florence (US, 🏘️ Ville)",
+   "Florence (US, 🏘️ Ville)",
+   "Florence (US, 🏘️ Ville)"
+  ],
+  "guide": "Florence",
+  "lieux": 65,
+  "visites": [
+   5,
+   5,
+   5
+  ],
+  "premierJour": [
+   "Ponte Vecchio",
+   "Loggia dei Lanzi",
+   "Palazzo Vecchio",
+   "Piazza della Signoria"
+  ]
+ },
+ {
+  "q": "Naples",
+  "attendu": "IT (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Naples (IT, 🏙️ Grande ville)",
+   "Naples (US, 🏘️ Ville)",
+   "Naples (US, 🏡 Village)",
+   "Naples (US, 🏡 Village)"
+  ],
+  "guide": "Naples",
+  "lieux": 42,
+  "visites": [
+   7,
+   7,
+   5
+  ],
+  "premierJour": [
+   "Musée archéologique national de Naples",
+   "Chapelle Sansevero",
+   "Basilique San Domenico Maggiore",
+   "Monastères et basilique Santa Chiara"
+  ]
+ },
+ {
+  "q": "Séville",
+  "attendu": "ES (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Séville (ES, 🏙️ Grande ville)",
+   "Seville (US, 🏡 Village)",
+   "Seville (US, 🏡 Village)",
+   "Seville (US, 🏡 Village)"
+  ],
+  "guide": "Séville",
+  "lieux": 45,
+  "visites": [
+   7,
+   7,
+   7
+  ],
+  "premierJour": [
+   "arènes",
+   "La Cathédrale Notre-Dame-du-Siège",
+   "La Giralda",
+   "Alcazar de Séville"
+  ]
+ },
+ {
+  "q": "Édimbourg",
+  "attendu": "GB (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Édimbourg (GB, 🏙️ Grande ville)",
+   "Édimbourg des Sept Mers (SH, 🏘️ Ville)"
+  ],
+  "guide": "Édimbourg",
+  "lieux": 32,
+  "visites": [
+   6,
+   7,
+   4
+  ],
+  "premierJour": [
+   "Arthur's Seat",
+   "Palais de Holyrood",
+   "Parlement Écossais",
+   "Calton Hill"
+  ]
+ },
+ {
+  "q": "Cracovie",
+  "attendu": "PL (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Cracovie (PL, 🏙️ Grande ville)"
+  ],
+  "guide": "Cracovie",
+  "lieux": 104,
+  "visites": [
+   7,
+   7,
+   4
+  ],
+  "premierJour": [
+   "Wawel",
+   "Cathédrale du Wawel",
+   "Château du Wawel",
+   "Statue d'Adam Mickiewicz"
+  ]
+ },
+ {
+  "q": "Copenhague",
+  "attendu": "DK (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Copenhague (DK, 🏛️ Capitale)"
+  ],
+  "guide": "Copenhague",
+  "lieux": 24,
+  "visites": [
+   7,
+   6,
+   5
+  ],
+  "premierJour": [
+   "Collection Hirschsprung",
+   "Musée national d'art",
+   "Jardin botanique",
+   "Château de Rosenborg"
+  ]
+ },
+ {
+  "q": "Prague",
+  "attendu": "CZ (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Prague (CZ, 🏛️ Capitale)",
+   "Prague (US, 🏡 Village)",
+   "Prague (US, 🏡 Village)",
+   "Prague (US, 🏡 Village)"
+  ],
+  "guide": "Prague",
+  "lieux": 40,
+  "visites": [
+   7,
+   7,
+   5
+  ],
+  "premierJour": [
+   "Musée de la poste",
+   "Obecní dům",
+   "Musée Mucha",
+   "Place de la Vieille Ville"
+  ]
+ },
+ {
+  "q": "Vienne",
+  "attendu": "AT (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Vienne (AT, 🏛️ Capitale)",
+   "Vienne (FR, 🏘️ Ville)",
+   "Vienne (FR, 🏡 Village)",
+   "Vienne-le-Château (FR, 🏡 Village)"
+  ],
+  "guide": "Vienne (Autriche)",
+  "lieux": 70,
+  "visites": [
+   4,
+   4,
+   3
+  ],
+  "premierJour": [
+   "Musée d'histoire de l'art",
+   "Hofburg",
+   "Crypte des capucins",
+   "Stephansdom"
+  ]
+ },
+ {
+  "q": "Athènes",
+  "attendu": "GR (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Athènes (GR, 🏛️ Capitale)"
+  ],
+  "guide": "Athènes",
+  "lieux": 36,
+  "visites": [
+   5,
+   5,
+   5
+  ],
+  "premierJour": [
+   "Temple de Zeus",
+   "Théâtre de Dionysos",
+   "Parthénon",
+   "Acropole"
+  ]
+ },
+ {
+  "q": "Bruges",
+  "attendu": "BE (±10 km)",
+  "pb": [
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Bruges (BE, 🏙️ Grande ville)",
+   "Bruges (FR, 🏘️ Ville)",
+   "Bruges-Capbis-Mifaget (FR, 🏡 Village)",
+   "Sola (CD, 🏡 Village)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Porto",
+  "attendu": "PT (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Porto (PT, 🏙️ Grande ville)",
+   "Porto Novo (BJ, 🏛️ Capitale)",
+   "Porto (IT, 🏡 Village)",
+   "Porto (BR, 🏘️ Ville)"
+  ],
+  "guide": "Porto",
+  "lieux": 55,
+  "visites": [
+   7,
+   7,
+   5
+  ],
+  "premierJour": [
+   "Casa da Musica",
+   "Musée Soares dos Reis",
+   "Librairie Lello et Irmao",
+   "Église et Tour des Clercs"
+  ]
+ },
+ {
+  "q": "Amsterdam",
+  "attendu": "NL (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Amsterdam (NL, 🏛️ Capitale)",
+   "Amsterdam (US, 🏘️ Ville)",
+   "Amsterdam (US, 🏡 Village)",
+   "Amsterdam (US, 🏡 Village)"
+  ],
+  "guide": "Amsterdam",
+  "lieux": 33,
+  "visites": [
+   7,
+   5,
+   7
+  ],
+  "premierJour": [
+   "Keizersgracht",
+   "Béguinage d'Amsterdam",
+   "Le palais royal",
+   "Le monument national"
+  ]
+ },
+ {
+  "q": "Berlin",
+  "attendu": "DE (±20 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Berlin (DE, 🏛️ Capitale)",
+   "Berlin (US, 🏘️ Ville)",
+   "Berlin (US, 🏘️ Ville)",
+   "Berlin (US, 🏘️ Ville)"
+  ],
+  "guide": "Berlin",
+  "lieux": 78,
+  "visites": [
+   6,
+   7,
+   6
+  ],
+  "premierJour": [
+   "le Mémorial aux Juifs assassinés d'Europe",
+   "La Porte de Brandebourg",
+   "Unter den Linden",
+   "Le Reichstag"
+  ]
+ },
+ {
+  "q": "Budapest",
+  "attendu": "HU (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Budapest (HU, 🏛️ Capitale)",
+   "Budapest (US, 🏡 Village)",
+   "Budapest (US, 🏡 Village)"
+  ],
+  "guide": "Budapest",
+  "lieux": 25,
+  "visites": [
+   7,
+   7,
+   7
+  ],
+  "premierJour": [
+   "Statue de la Liberté",
+   "Erzsébet híd",
+   "Palais de Budavár",
+   "Palais Sándor"
+  ]
+ },
+ {
+  "q": "seville",
+  "attendu": "ES (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Séville (ES, 🏙️ Grande ville)",
+   "Seville (US, 🏡 Village)",
+   "Seville (US, 🏡 Village)",
+   "Seville (US, 🏡 Village)"
+  ],
+  "guide": "Séville",
+  "lieux": 45,
+  "visites": [
+   7,
+   7,
+   7
+  ],
+  "premierJour": [
+   "arènes",
+   "La Cathédrale Notre-Dame-du-Siège",
+   "La Giralda",
+   "Alcazar de Séville"
+  ]
+ },
+ {
+  "q": "edimbourg",
+  "attendu": "GB (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Édimbourg (GB, 🏙️ Grande ville)",
+   "Édimbourg des Sept Mers (SH, 🏘️ Ville)"
+  ],
+  "guide": "Édimbourg",
+  "lieux": 32,
+  "visites": [
+   6,
+   7,
+   4
+  ],
+  "premierJour": [
+   "Arthur's Seat",
+   "Palais de Holyrood",
+   "Parlement Écossais",
+   "Calton Hill"
+  ]
+ },
+ {
+  "q": "athenes",
+  "attendu": "GR (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Athènes (GR, 🏛️ Capitale)"
+  ],
+  "guide": "Athènes",
+  "lieux": 36,
+  "visites": [
+   5,
+   5,
+   5
+  ],
+  "premierJour": [
+   "Temple de Zeus",
+   "Théâtre de Dionysos",
+   "Parthénon",
+   "Acropole"
+  ]
+ },
+ {
+  "q": "cesky krumlov",
+  "attendu": "CZ (±8 km)",
+  "pb": [],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Český Krumlov (CZ, 🏘️ Ville)"
+  ],
+  "guide": null,
+  "lieux": 6,
+  "visites": [
+   5,
+   0,
+   0
+  ],
+  "premierJour": [
+   "Synagogue de Český Krumlov",
+   "Église Saint-Guy de Český Krumlov",
+   "Flâner dans Český Krumlov",
+   "Château de Český Krumlov"
+  ]
+ },
+ {
+  "q": "obidos",
+  "attendu": "PT (±8 km)",
+  "pb": [],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Óbidos (PT, 🏘️ Ville)",
+   "Óbidos (BR, 🏘️ Ville)",
+   "Óbidos (PT, 🏡 Village)",
+   "Óbidos Vila Natal (PT)"
+  ],
+  "guide": null,
+  "lieux": 3,
+  "visites": [
+   3,
+   0,
+   0
+  ],
+  "premierJour": [
+   "Château d'Óbidos",
+   "Flâner dans Óbidos",
+   "Aqueduc d'Óbidos"
+  ]
+ },
+ {
+  "q": "tromso",
+  "attendu": "NO (±15 km)",
+  "pb": [
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Romssasuolu (NO, 🏝️ Île)",
+   "Tromsø (NO, 🏘️ Ville · sur l'île de Romssasuolu)",
+   "Tromsøya (NO, 🏝️ Île)",
+   "Tromsøya (SJ, 🏝️ Île)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "malaga",
+  "attendu": "ES (±15 km)",
+  "pb": [],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Málaga (ES, 🏙️ Grande ville)",
+   "Málaga (CO, 🏘️ Ville)",
+   "Malaga (PH, 🏡 Village)",
+   "Malaga (US, 🏡 Village)"
+  ],
+  "guide": null,
+  "lieux": 19,
+  "visites": [
+   7,
+   7,
+   2
+  ],
+  "premierJour": [
+   "Arènes de Malaga",
+   "Château du Gibralfaro",
+   "Alcazaba",
+   "Musée Picasso"
+  ]
+ },
+ {
+  "q": "cordoue",
+  "attendu": "ES (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Cordoue (ES, 🏙️ Grande ville)"
+  ],
+  "guide": "Cordoue",
+  "lieux": 43,
+  "visites": [
+   7,
+   7,
+   7
+  ],
+  "premierJour": [
+   "Alcazar des rois chrétiens de Cordoue",
+   "Bains califaux de Cordoue",
+   "Synagogue de Cordoue",
+   "Porte d'Almodóvar"
+  ]
+ },
+ {
+  "q": "geneve",
+  "attendu": "CH (±10 km)",
+  "pb": [
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Genève (CH, 🏙️ Grande ville)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "reykjavik",
+  "attendu": "IS (±15 km)",
+  "pb": [
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Reykjavik (IS, 🏛️ Capitale)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "  PARIS  ",
+  "attendu": "FR (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Paris (FR, 🏛️ Capitale)",
+   "Paris (US, 🏘️ Ville)",
+   "Paris (US, 🏘️ Ville)",
+   "Paris (US, 🏘️ Ville)"
+  ],
+  "guide": "Paris",
+  "lieux": 164,
+  "visites": [
+   5,
+   5,
+   5
+  ],
+  "premierJour": [
+   "Arc de Triomphe",
+   "Tour Eiffel",
+   "Musée d'Orsay",
+   "Jardin des Tuileries"
+  ]
+ },
+ {
+  "q": "new york",
+  "attendu": "US (±25 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "New York (US, 🏙️ Grande ville)",
+   "New York (GB, 🏡 Village)",
+   "New York (GB, 🏡 Village)",
+   "New York (JM, 🏡 Village)"
+  ],
+  "guide": "New York",
+  "lieux": 35,
+  "visites": [
+   6,
+   4,
+   3
+  ],
+  "premierJour": [
+   "MoMA",
+   "Rockefeller Center",
+   "Helmsley Building",
+   "Grand Central Terminal"
+  ]
+ },
+ {
+  "q": "saint malo",
+  "attendu": "FR (±8 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Saint-Malo (FR, 🏘️ Ville)",
+   "Saint-Malô (FR, 🏡 Village)",
+   "Saint-Malo-de-Guersac (FR, 🏡 Village)",
+   "Saint-Malô-du-Bois (FR, 🏡 Village)"
+  ],
+  "guide": "Saint-Malo",
+  "lieux": 46,
+  "visites": [
+   7,
+   7,
+   6
+  ],
+  "premierJour": [
+   "Le Petit Bé",
+   "Tombe de Chateaubriand",
+   "Cathédrale Saint-Vincent",
+   "Le château"
+  ]
+ },
+ {
+  "q": "mont saint michel",
+  "attendu": "FR (±8 km)",
+  "pb": [
+   "le bon lieu n'est que n°2 (1er : Mont-Saint-Michel, Canada)",
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Mont-Saint-Michel (CA, 🏡 Village)",
+   "Le Mont-Saint-Michel (FR, 🏝️ Île)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "etretat",
+  "attendu": "FR (±6 km)",
+  "pb": [
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Étretat (FR, 🏡 Village)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "dubai",
+  "attendu": "AE (±30 km)",
+  "pb": [
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Dubaï (AE, 🏙️ Grande ville)",
+   "Dubai (IN, 🏡 Village)",
+   "Dubai (IN, 🏡 Village)",
+   "Dubai (IN, 🏡 Village)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Venice",
+  "attendu": "IT (±15 km)",
+  "pb": [
+   "le bon lieu n'est pas proposé (1er : Venice, États-Unis)",
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Venice (US, 🏘️ Ville)",
+   "Venice (US, 🏡 Village)",
+   "Venice (US, 🏡 Village)",
+   "Venice (US, 🏡 Village)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Roma",
+  "attendu": "IT (±15 km)",
+  "pb": [
+   "le bon lieu n'est pas proposé (1er : Roma, Roumanie)",
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Roma (RO, 🏘️ Ville)",
+   "Roma (SE, 🏡 Village)",
+   "Roma (LS, 🏘️ Ville)",
+   "Roma (US, 🏘️ Ville)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Firenze",
+  "attendu": "IT (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Florence (IT, 🏘️ Ville)"
+  ],
+  "guide": "Florence",
+  "lieux": 65,
+  "visites": [
+   5,
+   5,
+   5
+  ],
+  "premierJour": [
+   "Ponte Vecchio",
+   "Loggia dei Lanzi",
+   "Palazzo Vecchio",
+   "Piazza della Signoria"
+  ]
+ },
+ {
+  "q": "Lisboa",
+  "attendu": "PT (±15 km)",
+  "pb": [
+   "le bon lieu n'est pas proposé (1er : Lisboa, Mozambique)",
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Lisboa (MZ, 🏡 Village)",
+   "Lisboa (MZ, 🏡 Village)",
+   "Lisboa (MZ, 🏡 Village)",
+   "Lisboa (MZ, 🏡 Village)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Praha",
+  "attendu": "CZ (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Prague (CZ, 🏛️ Capitale)",
+   "Praha (SK, 🏡 Village)",
+   "Praha (US, 🏡 Village)",
+   "Praha Klanovice (CZ, 🏡 Village)"
+  ],
+  "guide": "Prague",
+  "lieux": 40,
+  "visites": [
+   7,
+   7,
+   5
+  ],
+  "premierJour": [
+   "Musée de la poste",
+   "Obecní dům",
+   "Musée Mucha",
+   "Place de la Vieille Ville"
+  ]
+ },
+ {
+  "q": "Wien",
+  "attendu": "AT (±15 km)",
+  "pb": [
+   "le bon lieu n'est pas proposé (1er : Wien, États-Unis)",
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Wien (US, 🏡 Village)",
+   "Wien (US, 🏡 Village)",
+   "Wieniawa (PL, 🏡 Village)",
+   "Wiene (NL, 🏡 Village)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "München",
+  "attendu": "DE (±15 km)",
+  "pb": [
+   "le bon lieu n'est que n°3 (1er : München, Allemagne)",
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "München (DE, 🏡 Village)",
+   "München (DE, 🏡 Village)",
+   "Munich (DE, 🏙️ Grande ville)",
+   "Münchendorf (AT, 🏡 Village)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Munich",
+  "attendu": "DE (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Munich (DE, 🏙️ Grande ville)",
+   "Munich (US, 🏡 Village)",
+   "Munich (GD, 🏡 Village)",
+   "Münichsthal (AT, 🏡 Village)"
+  ],
+  "guide": "Munich",
+  "lieux": 20,
+  "visites": [
+   6,
+   5,
+   4
+  ],
+  "premierJour": [
+   "Englischer Garten",
+   "Le Maximilianeum",
+   "Deutsches Museum",
+   "La place Marienplatz"
+  ]
+ },
+ {
+  "q": "Napoli",
+  "attendu": "IT (±15 km)",
+  "pb": [
+   "le bon lieu n'est pas proposé (1er : Napoli, Gambie)",
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Napoli (GM, 🏡 Village)",
+   "Napoli (US, 🏡 Village)",
+   "Nāpoli (IN, 🏡 Village)",
+   "Napoli-Nola (IT, 🏡 Village)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Athens",
+  "attendu": "GR (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Athènes (GR, 🏛️ Capitale)",
+   "Athens (US, 🏙️ Grande ville)",
+   "Athens (US, 🏘️ Ville)",
+   "Athens (US, 🏘️ Ville)"
+  ],
+  "guide": "Athènes",
+  "lieux": 36,
+  "visites": [
+   5,
+   5,
+   5
+  ],
+  "premierJour": [
+   "Temple de Zeus",
+   "Théâtre de Dionysos",
+   "Parthénon",
+   "Acropole"
+  ]
+ },
+ {
+  "q": "Brussels",
+  "attendu": "BE (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Bruxelles (BE, 🏛️ Capitale)",
+   "Brussels (US, 🏡 Village)",
+   "Brussels (CA, 🏡 Village)",
+   "Brussels (US, 🏡 Village)"
+  ],
+  "guide": "Bruxelles",
+  "lieux": 114,
+  "visites": [
+   7,
+   5,
+   6
+  ],
+  "premierJour": [
+   "Porte de Hal",
+   "Cité Hellemans",
+   "Place du Jeu de Balle",
+   "Maison de Pieter Brueghel l'Ancien"
+  ]
+ },
+ {
+  "q": "Copenhagen",
+  "attendu": "DK (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Copenhague (DK, 🏛️ Capitale)",
+   "Copenhagen (US, 🏡 Village)",
+   "Copenhagen (ZA, 🏡 Village)",
+   "Copenhagen (US, 🏡 Village)"
+  ],
+  "guide": "Copenhague",
+  "lieux": 24,
+  "visites": [
+   7,
+   6,
+   5
+  ],
+  "premierJour": [
+   "Collection Hirschsprung",
+   "Musée national d'art",
+   "Jardin botanique",
+   "Château de Rosenborg"
+  ]
+ },
+ {
+  "q": "Krakow",
+  "attendu": "PL (±15 km)",
+  "pb": [
+   "le bon lieu n'est que n°5 (1er : Krakow, États-Unis)",
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Krakow (US, 🏡 Village)",
+   "Krakow (DE, 🏡 Village)",
+   "Krąków (PL, 🏡 Village)",
+   "Krakow am See (DE, 🏡 Village)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Seville",
+  "attendu": "ES (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Séville (ES, 🏙️ Grande ville)",
+   "Seville (US, 🏡 Village)",
+   "Seville (US, 🏡 Village)",
+   "Seville (US, 🏡 Village)"
+  ],
+  "guide": "Séville",
+  "lieux": 45,
+  "visites": [
+   7,
+   7,
+   7
+  ],
+  "premierJour": [
+   "arènes",
+   "La Cathédrale Notre-Dame-du-Siège",
+   "La Giralda",
+   "Alcazar de Séville"
+  ]
+ },
+ {
+  "q": "Edinburgh",
+  "attendu": "GB (±15 km)",
+  "pb": [
+   "le bon lieu n'est que n°4 (1er : Edinburgh, États-Unis)"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Edinburgh (US, 🏡 Village)",
+   "Edinburgh (GY, 🏡 Village)",
+   "Edinburgh (US, 🏡 Village)",
+   "Édimbourg (GB, 🏙️ Grande ville)"
+  ],
+  "guide": null,
+  "lieux": 4,
+  "visites": [
+   2,
+   0,
+   0
+  ],
+  "premierJour": [
+   "Pleasant View Village, Indiana",
+   "Flâner dans Edinburgh"
+  ]
+ },
+ {
+  "q": "Warsaw",
+  "attendu": "PL (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Varsovie (PL, 🏛️ Capitale)",
+   "Warsaw (US, 🏘️ Ville)",
+   "Warsaw (US, 🏘️ Ville)",
+   "Warsaw (US, 🏘️ Ville)"
+  ],
+  "guide": "Varsovie",
+  "lieux": 29,
+  "visites": [
+   6,
+   6,
+   7
+  ],
+  "premierJour": [
+   "Musée de l'Insurrection",
+   "Le palais des arts et de la culture",
+   "Institut français de Varsovie",
+   "Avenue du nouveau monde"
+  ]
+ },
+ {
+  "q": "Sevilla",
+  "attendu": "ES (±15 km)",
+  "pb": [
+   "le bon lieu n'est que n°6 (1er : Sevilla, Colombie)",
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Sevilla (CO, 🏘️ Ville)",
+   "Sevilla (PH, 🏡 Village)",
+   "Sevilla (EC, 🏡 Village)",
+   "Sevilla (MX, 🏡 Village)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Milano",
+  "attendu": "IT (±15 km)",
+  "pb": [
+   "le bon lieu n'est pas proposé (1er : Milano, Espagne)",
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Milano (ES, 🏡 Village)",
+   "Milano (IT, 🏡 Village)",
+   "Milano (US, 🏡 Village)",
+   "Milano (PE, 🏡 Village)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Dubrovnik",
+  "attendu": "HR (±10 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Dubrovnik (HR, 🏘️ Ville)",
+   "Dubrovniki (BY, 🏡 Village)"
+  ],
+  "guide": "Dubrovnik",
+  "lieux": 24,
+  "visites": [
+   6,
+   2,
+   0
+  ],
+  "premierJour": [
+   "Église Saint-Sauveur de Dubrovnik",
+   "Stradun",
+   "Flâner dans Dubrovnik",
+   "Palais Sponza"
+  ]
+ },
+ {
+  "q": "Santorini",
+  "attendu": "GR (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Santorin (GR, 🏝️ Île)"
+  ],
+  "guide": "Santorin",
+  "lieux": 18,
+  "visites": [
+   5,
+   4,
+   2
+  ],
+  "premierJour": [
+   "Fira",
+   "South Aegean Volcanic Arc",
+   "Santorini",
+   "Museum of Prehistoric Thera"
+  ]
+ },
+ {
+  "q": "Barcelonne",
+  "attendu": "ES (±15 km)",
+  "pb": [
+   "le bon lieu n'est pas proposé (1er : Barcelonne, France)",
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Barcelonne (FR, 🏡 Village)",
+   "Barcelonne-du-Gers (FR, 🏡 Village)",
+   "Barcelonnette (FR, 🏡 Village)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Lisbone",
+  "attendu": "PT (±15 km)",
+  "pb": [
+   "la recherche plante : API cirrussearch-too-busy-error https://fr.wikipedia.org/w/api.php"
+  ],
+  "note": []
+ },
+ {
+  "q": "Amsterdan",
+  "attendu": "NL (±15 km)",
+  "pb": [
+   "le bon lieu n'est pas proposé (1er : Îles Saint-Paul et Amsterdam, )",
+   "presque rien à visiter (2 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Îles Saint-Paul et Amsterdam (TF, 🏝️ Île)"
+  ],
+  "guide": null,
+  "lieux": 2,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Edinbourg",
+  "attendu": "GB (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Édimbourg (GB, 🏛️ Capitale)"
+  ],
+  "guide": "Édimbourg",
+  "lieux": 32,
+  "visites": [
+   7,
+   7,
+   3
+  ],
+  "premierJour": [
+   "Arthur's Seat",
+   "Palais de Holyrood",
+   "Parlement Écossais",
+   "Calton Hill"
+  ]
+ },
+ {
+  "q": "Budapeste",
+  "attendu": "HU (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Budapest (HU, 🏛️ Capitale)"
+  ],
+  "guide": "Budapest",
+  "lieux": 39,
+  "visites": [
+   7,
+   7,
+   7
+  ],
+  "premierJour": [
+   "Porte Ferdinand",
+   "Cour des lions",
+   "Fontaine Matthias Fountain",
+   "Statue d'un dresseur de cheval"
+  ]
+ },
+ {
+  "q": "Venisse",
+  "attendu": "IT (±15 km)",
+  "pb": [
+   "la recherche plante : API busy-429 https://fr.wikipedia.org/w/api.php"
+  ],
+  "note": []
+ },
+ {
+  "q": "Florance",
+  "attendu": "IT (±15 km)",
+  "pb": [
+   "la recherche plante : API busy-429 https://fr.wikipedia.org/w/api.php"
+  ],
+  "note": []
+ },
+ {
+  "q": "Marakech",
+  "attendu": "MA (±15 km)",
+  "pb": [
+   "la recherche plante : API busy-429 https://fr.wikipedia.org/w/api.php"
+  ],
+  "note": []
+ },
+ {
+  "q": "Santorinn",
+  "attendu": "GR (±15 km)",
+  "pb": [
+   "la recherche plante : API busy-429 https://fr.wikipedia.org/w/api.php"
+  ],
+  "note": []
+ },
+ {
+  "q": "Dubrovnick",
+  "attendu": "HR (±10 km)",
+  "pb": [
+   "aucun résultat"
+  ],
+  "note": [],
+  "propose": []
+ },
+ {
+  "q": "Copenhage",
+  "attendu": "DK (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Copenhague (DK, 🏛️ Capitale)",
+   "Copenhagen (US, 🏡 Village)",
+   "Copenhagen (ZA, 🏡 Village)",
+   "Copenhagen (US, 🏡 Village)"
+  ],
+  "guide": "Copenhague",
+  "lieux": 24,
+  "visites": [
+   7,
+   6,
+   5
+  ],
+  "premierJour": [
+   "Collection Hirschsprung",
+   "Musée national d'art",
+   "Jardin botanique",
+   "Château de Rosenborg"
+  ]
+ },
+ {
+  "q": "Pragues",
+  "attendu": "CZ (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Prague (CZ, 🏛️ Capitale)"
+  ],
+  "guide": "Prague",
+  "lieux": 40,
+  "visites": [
+   7,
+   7,
+   5
+  ],
+  "premierJour": [
+   "Musée de la poste",
+   "Obecní dům",
+   "Musée Mucha",
+   "Place de la Vieille Ville"
+  ]
+ },
+ {
+  "q": "barce",
+  "attendu": "ES (±15 km)",
+  "pb": [
+   "le bon lieu n'est que n°2 (1er : Barce, Pologne)",
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Barce (PL, 🏡 Village)",
+   "Barcelone (ES, 🏙️ Grande ville)",
+   "Barce (US, 🏡 Village)",
+   "Barcelona (VE, 🏙️ Grande ville)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "lisb",
+  "attendu": "PT (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Lisbonne (PT, 🏛️ Capitale)",
+   "Lisburn (GB, 🏘️ Ville)",
+   "Lisbon (US, 🏘️ Ville)",
+   "Lisbon (US, 🏘️ Ville)"
+  ],
+  "guide": "Lisbonne",
+  "lieux": 41,
+  "visites": [
+   7,
+   7,
+   4
+  ],
+  "premierJour": [
+   "Praça do Comércio",
+   "Elevador de Santa Justa",
+   "Chiado",
+   "Castelo de São Jorge"
+  ]
+ },
+ {
+  "q": "amste",
+  "attendu": "NL (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Amsterdam (NL, 🏛️ Capitale)",
+   "Amstetten (AT, 🏘️ Ville)",
+   "Amstelveen (NL, 🏘️ Ville)",
+   "Amstetten (DE, 🏡 Village)"
+  ],
+  "guide": "Amsterdam",
+  "lieux": 33,
+  "visites": [
+   7,
+   5,
+   7
+  ],
+  "premierJour": [
+   "Keizersgracht",
+   "Béguinage d'Amsterdam",
+   "Le palais royal",
+   "Le monument national"
+  ]
+ },
+ {
+  "q": "flore",
+  "attendu": "IT (±15 km)",
+  "pb": [
+   "le bon lieu n'est que n°3 (1er : Flore, Royaume-Uni)",
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Flore (GB, 🏡 Village)",
+   "Florès (ID, 🏝️ Île)",
+   "Florence (IT, 🏙️ Grande ville)",
+   "Flore (GF, 🏡 Village)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "santor",
+  "attendu": "GR (±15 km)",
+  "pb": [
+   "le bon lieu n'est pas proposé (1er : Santor, Philippines)",
+   "1er jour vide"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Santor (PH, 🏡 Village)",
+   "Santor (PH, 🏡 Village)",
+   "Santor (PH, 🏡 Village)",
+   "Santor (PH, 🏡 Village)"
+  ],
+  "guide": null,
+  "lieux": 3,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "dubro",
+  "attendu": "HR (±10 km)",
+  "pb": [
+   "le bon lieu n'est que n°2 (1er : Dubro, Allemagne)",
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Dubro (DE, 🏡 Village)",
+   "Dubrovnik (HR, 🏘️ Ville)",
+   "Dubrowna (BY, 🏘️ Ville)",
+   "Dubrovka (RU, 🏘️ Ville)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "edimb",
+  "attendu": "GB (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Édimbourg (GB, 🏙️ Grande ville)",
+   "Édimbourg des Sept Mers (SH, 🏘️ Ville)",
+   "Edimburgo (PE, 🏡 Village)",
+   "Edimburgo (MX, 🏡 Village)"
+  ],
+  "guide": "Édimbourg",
+  "lieux": 32,
+  "visites": [
+   6,
+   7,
+   4
+  ],
+  "premierJour": [
+   "Arthur's Seat",
+   "Palais de Holyrood",
+   "Parlement Écossais",
+   "Calton Hill"
+  ]
+ },
+ {
+  "q": "Santorin",
+  "attendu": "GR (±15 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Santorin (GR, 🏝️ Île)"
+  ],
+  "guide": "Santorin",
+  "lieux": 18,
+  "visites": [
+   5,
+   4,
+   2
+  ],
+  "premierJour": [
+   "Fira",
+   "South Aegean Volcanic Arc",
+   "Santorini",
+   "Museum of Prehistoric Thera"
+  ]
+ },
+ {
+  "q": "Capri",
+  "attendu": "IT (±6 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Capri (IT, 🏝️ Île)",
+   "Ville de Capri (IT, 🏘️ Ville · sur l'île de Capri)",
+   "Capri (NO, 🏝️ Île)",
+   "Capri (HN, 🏡 Village)"
+  ],
+  "guide": "Capri",
+  "lieux": 22,
+  "visites": [
+   7,
+   7,
+   7
+  ],
+  "premierJour": [
+   "Punta Carena Lighthouse",
+   "Capri Philosophical Park",
+   "Grotta Verde",
+   "Monte Solaro"
+  ]
+ },
+ {
+  "q": "Majorque",
+  "attendu": "ES (±60 km)",
+  "pb": [
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [],
+  "propose": [
+   "Majorque (ES, 🏝️ Île)"
+  ],
+  "guide": "Majorque",
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Ibiza",
+  "attendu": "ES (±25 km)",
+  "pb": [
+   "1er jour vide"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Ibiza (ES, 🏝️ Île)",
+   "Ibiza (ES, 🏘️ Ville · sur l'île de Ibiza)",
+   "Ibiza (RW, 🏡 Village)",
+   "Ibiza Nueva (ES, 🏡 Village · sur l'île de Ibiza)"
+  ],
+  "guide": null,
+  "lieux": 3,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Mykonos",
+  "attendu": "GR (±10 km)",
+  "pb": [],
+  "note": [],
+  "propose": [
+   "Myconos (GR, 🏝️ Île)",
+   "Myconos (GR, 🏘️ Ville · sur l'île de Myconos)"
+  ],
+  "guide": "Mykonos",
+  "lieux": 8,
+  "visites": [
+   4,
+   2,
+   0
+  ],
+  "premierJour": [
+   "Nouveau port de Mykonos",
+   "Musée archéologique de Mykonos",
+   "Église de la Panagía Paraportianí",
+   "Musée maritime de la mer Égée"
+  ]
+ },
+ {
+  "q": "Malte",
+  "attendu": "MT (±20 km)",
+  "pb": [
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Malte (MT)",
+   "Malte (IT, 🏡 Village)",
+   "Maltepe (TR, 🏙️ Grande ville)",
+   "Malters (CH, 🏘️ Ville)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Crète",
+  "attendu": "GR (±130 km)",
+  "pb": [
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Crète (GR, 🏝️ Île)",
+   "Crete (US, 🏘️ Ville)",
+   "Crete (US, 🏘️ Ville)",
+   "Crete (IT, 🏡 Village)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Sicile",
+  "attendu": "IT (±150 km)",
+  "pb": [
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Sicile (IT, 🏝️ Île)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Corse",
+  "attendu": "FR (±100 km)",
+  "pb": [],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Corse (FR, 🏝️ Île)",
+   "Corse (GB, 🏡 Village)",
+   "Corse (GB, 🏡 Village)",
+   "Corse (GB, 🏡 Village)"
+  ],
+  "guide": null,
+  "lieux": 14,
+  "visites": [
+   3,
+   0,
+   0
+  ],
+  "premierJour": [
+   "Grand lac d'Oro",
+   "Petit lac d'Oro",
+   "Flâner dans Corse"
+  ]
+ },
+ {
+  "q": "Sardaigne",
+  "attendu": "IT (±120 km)",
+  "pb": [
+   "presque rien à visiter (2 lieux) au point choisi"
+  ],
+  "note": [],
+  "propose": [
+   "Sardaigne (IT, 🏝️ Île)"
+  ],
+  "guide": "Sardaigne",
+  "lieux": 2,
+  "visites": [
+   2,
+   0,
+   0
+  ],
+  "premierJour": [
+   "Flâner dans Sardaigne",
+   "Sardinia"
+  ]
+ },
+ {
+  "q": "Madère",
+  "attendu": "PT (±40 km)",
+  "pb": [
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Madère (PT, 🏝️ Île)",
+   "Madère (PT, 🏝️ Île)",
+   "Madere (ID, 🏡 Village)",
+   "Madere Dua (ID, 🏡 Village)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Islande",
+  "attendu": "IS (±300 km)",
+  "pb": [
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Islande (IS)",
+   "Islande (IS, 🏝️ Île)",
+   "Islandet (SE, 🏝️ Île)",
+   "Islandeady (IE, 🏡 Village)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Bali",
+  "attendu": "ID (±60 km)",
+  "pb": [
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Bali (ID, 🏝️ Île)",
+   "Bāli (IN, 🏙️ Grande ville)",
+   "Bali (CN, 🏘️ Ville)",
+   "Bali (CM, 🏘️ Ville)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Île de Ré",
+  "attendu": "FR (±15 km)",
+  "pb": [
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Île de Ré (FR, 🏝️ Île)",
+   "Île de Reichenau (DE, 🏝️ Île)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Belle-Île-en-Mer",
+  "attendu": "FR (±15 km)",
+  "pb": [],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Belle-Île-en-Mer (FR, 🏝️ Île)"
+  ],
+  "guide": null,
+  "lieux": 19,
+  "visites": [
+   5,
+   2,
+   0
+  ],
+  "premierJour": [
+   "Château le Petit Pavillon Fouquet",
+   "Église Saint-Gérand du Palais",
+   "Enceinte du Palais",
+   "Flâner dans Belle-Île-en-Mer"
+  ]
+ },
+ {
+  "q": "Ténérife",
+  "attendu": "ES (±40 km)",
+  "pb": [
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [],
+  "propose": [
+   "Ténérife (ES, 🏝️ Île)",
+   "Tenerife (CO, 🏘️ Ville)",
+   "Tenerife (CO, 🏡 Village)",
+   "Tenerife (CO, 🏡 Village)"
+  ],
+  "guide": "Tenerife",
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Côte amalfitaine",
+  "attendu": "IT (±25 km)",
+  "pb": [
+   "la recherche plante : API busy-429 https://fr.wikipedia.org/w/api.php"
+  ],
+  "note": []
+ },
+ {
+  "q": "Cinque Terre",
+  "attendu": "IT (±15 km)",
+  "pb": [
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Cinque Terre (IT, 🌊 Site naturel)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ },
+ {
+  "q": "Toscane",
+  "attendu": "IT (±120 km)",
+  "pb": [
+   "le bon lieu n'est pas proposé (1er : Toscanella, Italie)",
+   "presque rien à visiter (1 lieux) au point choisi"
+  ],
+  "note": [
+   "pas de guide Wikivoyage"
+  ],
+  "propose": [
+   "Toscanella (IT, 🏡 Village)",
+   "Toscanei (IT, 🏡 Village)",
+   "Toscanello (IT, 🏡 Village)"
+  ],
+  "guide": null,
+  "lieux": 1,
+  "visites": [
+   0,
+   0,
+   0
+  ],
+  "premierJour": []
+ }
+]

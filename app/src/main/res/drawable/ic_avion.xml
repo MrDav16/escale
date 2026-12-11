@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Avion en papier qui s'envole, avec sa traînée en pointillés. -->
+    <path android:fillColor="#FFFFFF" android:pathData="M33,55 L76,37 L52,61 Z" />
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.82" android:pathData="M52,61 L76,37 L63,74 Z" />
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.6" android:pathData="M52,61 L55,71 L59,66 Z" />
+    <path android:strokeColor="#FFFFFF" android:strokeAlpha="0.75" android:strokeWidth="3" android:strokeLineCap="round"
+        android:pathData="M30,72 Q36,70 40,66 M45,74 Q47,73 48,71" />
+</vector>

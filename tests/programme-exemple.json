@@ -1,0 +1,501 @@
+{
+ "Porto": {
+  "destination": {
+   "nom": "Porto",
+   "pays": "Portugal",
+   "options": {
+    "textes": {
+     "arrivee": "✈️ <b>Atterrissage à 11:20 · Porto</b><br>🚌 navette, bus ou train, ~40 min → dans le centre vers <b>12 h 55</b>.",
+     "depart": "✈️ <b>Vol retour à 18:30</b><br>Quitte le centre vers <b>15 h 50</b> : 🚌 navette, bus ou train ~40 min, puis 2 h à l'aéroport."
+    },
+    "arrivee": true,
+    "debutH": 12.90065273765427,
+    "depart": true,
+    "finH": 15.832680595679065,
+    "forcees": []
+   }
+  },
+  "jours": [
+   {
+    "n": 1,
+    "titre": "Autour de : Gare de São Bento",
+    "demi": "arrivee",
+    "debut": null,
+    "matin": [],
+    "apres_midi": [
+     {
+      "nom": "Palácio do Freixo",
+      "categorie": "monument",
+      "description": "Monument national à Porto, Portugal",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Pal%C3%A1cio_do_Freixo_-_Fachada_nocturna.jpg/500px-Pal%C3%A1cio_do_Freixo_-_Fachada_nocturna.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "duree_min": 45,
+      "lat": 41.142524,
+      "lon": -8.574792,
+      "conseils": []
+     },
+     {
+      "nom": "Pont du Freixo",
+      "categorie": "monument",
+      "description": "Pont situé au Portugal",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/A_Montante_%284381115427%29.jpg/500px-A_Montante_%284381115427%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "duree_min": 30,
+      "lat": 41.142333,
+      "lon": -8.580944,
+      "conseils": []
+     },
+     {
+      "nom": "Pont Maria Pia",
+      "categorie": "monument",
+      "description": "",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Ponte_Maria_Pia_-_Porto.JPG/500px-Ponte_Maria_Pia_-_Porto.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "duree_min": 30,
+      "lat": 41.139722,
+      "lon": -8.597222,
+      "conseils": []
+     },
+     {
+      "nom": "Gare de São Bento",
+      "categorie": "monument",
+      "description": "Dans la salle des pas perdus, des panneaux \"d'azulejos\" retraçant des scènes de la vie populaire ou les grandes périodes de l'histoire portugaise.",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Exterior_of_S%C3%A3o_Bento_train_station_01.jpg/500px-Exterior_of_S%C3%A3o_Bento_train_station_01.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "duree_min": 30,
+      "lat": 41.1455,
+      "lon": -8.6105,
+      "conseils": [],
+      "prix": ""
+     },
+     {
+      "nom": "Marché de Bolhão",
+      "categorie": "marche",
+      "description": "Classé lieu d'intérêt public en 2006, ce marché des produits frais est abrité dans un bâtiment néo-classique très imposant.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Santo_Ildefonso-Mercado_do_Bolhao-a.jpg?width=500",
+      "duree_min": 45,
+      "lat": 41.149403,
+      "lon": -8.607111,
+      "conseils": [],
+      "prix": ""
+     },
+     {
+      "nom": "Église de Bonfim",
+      "categorie": "monument",
+      "description": "Bâtiment de Porto, Portugal",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Igreja_Bonfim_by_Henrique_Matos_01.jpg/500px-Igreja_Bonfim_by_Henrique_Matos_01.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "duree_min": 20,
+      "lat": 41.15166667,
+      "lon": -8.59305556,
+      "conseils": []
+     }
+    ],
+    "trajets_min": [
+     9,
+     15,
+     22,
+     9,
+     21
+    ],
+    "km_a_pied": 6.4,
+    "idees_midi": [
+     {
+      "nom": "Adega São Pedro",
+      "cuisine": "regional, portuguese",
+      "minutes": 5,
+      "raisons": [
+       "🏠 Cuisine du pays"
+      ]
+     }
+    ],
+    "idees_soir": [
+     {
+      "nom": "Capa Negra I",
+      "cuisine": "regional, portuguese",
+      "minutes": 2,
+      "raisons": [
+       "🏠 Cuisine du pays"
+      ]
+     },
+     {
+      "nom": "Tasca do Nuno",
+      "cuisine": "",
+      "minutes": 24,
+      "raisons": [
+       "🏠 Typique",
+       "💶 Petit budget"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "titre": "Autour de : Librairie Lello et Irmao",
+    "demi": null,
+    "debut": 9.5,
+    "matin": [
+     {
+      "nom": "Casa da Musica",
+      "categorie": "monument",
+      "description": "Bâtiment plus qu'original en sorte de Rubik's cube de verre et de pierre posé de biais. Des visites guidées sont organisées toutes les heures (uniquement en portugais et en anglais). Elle possède également la meilleure acoustique au monde.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa_da_musica.JPG?width=500",
+      "duree_min": 30,
+      "lat": 41.158891,
+      "lon": -8.630685,
+      "conseils": [],
+      "prix": ""
+     },
+     {
+      "nom": "Musée Soares dos Reis",
+      "categorie": "musee",
+      "description": "Abrité depuis 1940 dans le palais des Carrancas, construit dès la fin du 18e siècle par une riche famille du Porto, le musée propose des collections de céramique, sculptures, peintures et meubles",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Carrancas_Porto.jpg/500px-Carrancas_Porto.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "duree_min": 60,
+      "lat": 41.147668,
+      "lon": -8.621561,
+      "conseils": [],
+      "prix": ""
+     },
+     {
+      "nom": "Librairie Lello et Irmao",
+      "categorie": "monument",
+      "description": "L'intérieur de cette librairie est digne d'un monument historique. Magnifique escalier central en bois sculpté, plafonds ouvragés et verrière au plafond. Librairie généraliste. Majorité des ouvrages en portugais, mais une solide sélection en plusieurs langues (dont français). Souvent bondé (pour vous faire conseiller, allez voir ailleurs…), tickets à acheter à la boutique à côté ou en ligne. Consi",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Portogallo_2007_(1550296578).jpg?width=500",
+      "duree_min": 30,
+      "lat": 41.146944,
+      "lon": -8.614722,
+      "conseils": [
+       {
+        "e": "⚠️",
+        "t": "Avis mitigé des voyageurs : n'y va que si ça te tente vraiment.",
+        "neg": true
+       }
+      ],
+      "prix": "5 € (en ligne) 6 € (sur place) (déductible d'un achat)"
+     },
+     {
+      "nom": "Église et Tour des Clercs",
+      "categorie": "monument",
+      "description": "Il s'agit de la plus haute tour du Portugal. Au sommet, on jouit d'une vue unique sur la ville.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Torre_de_los_Cl%C3%A9rigos%2C_Oporto%2C_Portugal%2C_2019-06-02%2C_DD_04.jpg?width=500",
+      "duree_min": 20,
+      "lat": 41.145789,
+      "lon": -8.614161,
+      "conseils": [],
+      "prix": ""
+     }
+    ],
+    "apres_midi": [
+     {
+      "nom": "Cathédrale de Porto",
+      "categorie": "monument",
+      "description": "",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Porto_July_2014-32a.jpg?width=500",
+      "duree_min": 40,
+      "lat": 41.1428,
+      "lon": -8.6112,
+      "conseils": [],
+      "prix": ""
+     },
+     {
+      "nom": "Pont D. Luís",
+      "categorie": "monument",
+      "description": "Magnifique pont métallique réalisé par Théophile Seyrig un ingénieur belge, et ancien collaborateur d'Eiffel pour la construction du pont voisin de D. Maria Pia.",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Puente_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_02.JPG/500px-Puente_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_02.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "duree_min": 30,
+      "lat": 41.13981,
+      "lon": -8.609363,
+      "conseils": [],
+      "prix": ""
+     },
+     {
+      "nom": "Palais de la Bourse",
+      "categorie": "monument",
+      "description": "Un des monuments les plus visités à Porto. Un lieu symbolisant tous les styles (renaissance, baroque, mauresque,...) et regroupant plusieurs techniques décoratives. Le joyau de l'édifice reste le Salon Arabe, richement décoré du sol au plafond.",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Pal%C3%A1cio_da_Bolsa_no_Porto_22.jpg/500px-Exterior_of_Pal%C3%A1cio_da_Bolsa_no_Porto_22.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "duree_min": 45,
+      "lat": 41.141393,
+      "lon": -8.615801,
+      "conseils": [],
+      "prix": ""
+     }
+    ],
+    "trajets_min": [
+     15,
+     10,
+     2,
+     7,
+     6,
+     10
+    ],
+    "km_a_pied": 4.6,
+    "idees_midi": [
+     {
+      "nom": "Café Âncora d'Ouro",
+      "minutes": 4,
+      "raisons": [
+       "📖 Conseillé par le guide",
+       "💶 Petit budget"
+      ]
+     },
+     {
+      "nom": "Tasquinha do Canto",
+      "cuisine": "regional",
+      "minutes": 3,
+      "raisons": [
+       "🏠 Typique",
+       "💶 Petit budget"
+      ]
+     }
+    ],
+    "idees_soir": [
+     {
+      "nom": "O Muro",
+      "minutes": 4,
+      "raisons": [
+       "📖 Conseillé par le guide",
+       "💶 Petit budget"
+      ]
+     },
+     {
+      "nom": "Taberna dos Fernandes",
+      "cuisine": "regional",
+      "minutes": 3,
+      "raisons": [
+       "🏠 Typique"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "titre": "Rua de Miguel Bombarda",
+    "demi": "depart",
+    "debut": 9.5,
+    "matin": [
+     {
+      "nom": "Église Monument de São Francisco",
+      "categorie": "monument",
+      "description": "L'église, en style gothique, est la plus importante de la Ville. Son intérieur doré du 17e siècle, est l'une des réalisations baroques les plus remarquables. Dans la nef, superbe arbre de Jessé en bois sculpté, l'un des plus beaux du monde.",
+      "photo": null,
+      "duree_min": 20,
+      "lat": 41.141015,
+      "lon": -8.615706,
+      "conseils": [],
+      "prix": ""
+     },
+     {
+      "nom": "Musée de la ville de Porto",
+      "categorie": "musee",
+      "description": "",
+      "photo": null,
+      "duree_min": 60,
+      "lat": 41.140824,
+      "lon": -8.614462,
+      "conseils": [],
+      "prix": ""
+     },
+     {
+      "nom": "Casa-Museu Guerra Junqueiro",
+      "categorie": "musee",
+      "description": "",
+      "photo": null,
+      "duree_min": 60,
+      "lat": 41.142553,
+      "lon": -8.610606,
+      "conseils": [],
+      "prix": ""
+     },
+     {
+      "nom": "Église de la Trinité de Porto",
+      "categorie": "monument",
+      "description": "Église de Porto, Portugal",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Exterior_of_Igreja_da_Trindade_%28Porto%29_66.jpg/500px-Exterior_of_Igreja_da_Trindade_%28Porto%29_66.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "duree_min": 20,
+      "lat": 41.15109,
+      "lon": -8.610341,
+      "conseils": []
+     }
+    ],
+    "apres_midi": [
+     {
+      "nom": "Rua de Miguel Bombarda",
+      "categorie": "quartier",
+      "description": "La rue des galeries d'art, des librairies, des magasins de mode alternative et des meubles rétro. La rue dispose également de restaurants qui attirent les artistes et les amoureux de l'art.",
+      "photo": null,
+      "duree_min": 60,
+      "lat": 41.1499,
+      "lon": -8.6187,
+      "conseils": [],
+      "prix": ""
+     }
+    ],
+    "trajets_min": [
+     2,
+     7,
+     16,
+     12
+    ],
+    "km_a_pied": 2.8,
+    "idees_midi": [
+     {
+      "nom": "Tasquinha Dos Sabores",
+      "cuisine": "",
+      "minutes": 6,
+      "raisons": [
+       "🏠 Typique",
+       "💶 Petit budget"
+      ]
+     },
+     {
+      "nom": "Cervejaria Brasão Aliados",
+      "cuisine": "portuguese, regional",
+      "minutes": 4,
+      "raisons": [
+       "🏠 Typique"
+      ]
+     }
+    ],
+    "idees_soir": [
+     {
+      "nom": "Taberna dos Esquecidos",
+      "cuisine": "",
+      "minutes": 4,
+      "raisons": [
+       "🏠 Typique"
+      ]
+     },
+     {
+      "nom": "Al Forno da Baixa",
+      "cuisine": "regional",
+      "minutes": 11,
+      "raisons": [
+       "🏠 Typique",
+       "💶 Petit budget"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "Taormine": {
+  "destination": {
+   "nom": "Taormine",
+   "pays": "Italie",
+   "options": {
+    "textes": {
+     "arrivee": "✈️ <b>Atterrissage à 10:00 · Catania</b><br>🚌 navette, bus ou train, ~1 h 49 → dans le centre vers <b>12 h 45</b>.",
+     "depart": "✈️ <b>Vol retour à 18:00</b><br>Quitte le centre vers <b>14 h 10</b> : 🚌 navette, bus ou train ~1 h 49, puis 2 h à l'aéroport."
+    },
+    "arrivee": true,
+    "debutH": 12.71508956416472,
+    "depart": true,
+    "finH": 14.184910435835281,
+    "forcees": []
+   }
+  },
+  "jours": [
+   {
+    "n": 1,
+    "titre": "Arrivée et installation",
+    "demi": "arrivee",
+    "excursion": null
+   },
+   {
+    "n": 2,
+    "titre": "Flâner dans Taormine",
+    "demi": null,
+    "debut": 9.5,
+    "matin": [
+     {
+      "nom": "Isola Bella",
+      "categorie": "monument",
+      "description": "Island in Sicily, Italy",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/IsolaBellaView.jpg/500px-IsolaBellaView.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "duree_min": 30,
+      "lat": 37.85027778,
+      "lon": 15.30083333,
+      "conseils": []
+     },
+     {
+      "nom": "Ancient theatre of Taormina",
+      "categorie": "monument",
+      "description": "Ancient Greek theatre in Sicily, Italy",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Ancient_Greek-Roman_theatre_%28Taormina%29_15.jpg/500px-Ancient_Greek-Roman_theatre_%28Taormina%29_15.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "duree_min": 30,
+      "lat": 37.85222222,
+      "lon": 15.29222222,
+      "conseils": []
+     },
+     {
+      "nom": "Palazzo Corvaja",
+      "categorie": "monument",
+      "description": "Medieval palace in Taormina, Sicily",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Palazzo_Corvaja.jpg/500px-Palazzo_Corvaja.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "duree_min": 45,
+      "lat": 37.85385556,
+      "lon": 15.28841667,
+      "conseils": []
+     },
+     {
+      "nom": "Flâner dans Taormine",
+      "categorie": "quartier",
+      "description": "Ici, le plus beau, c'est le lieu lui-même : prends le temps de t'y promener, sans plan.",
+      "photo": null,
+      "duree_min": 60,
+      "lat": 37.85179,
+      "lon": 15.28565,
+      "conseils": []
+     }
+    ],
+    "apres_midi": [],
+    "trajets_min": [
+     14,
+     7,
+     6
+    ],
+    "km_a_pied": 2,
+    "idees_midi": [
+     {
+      "nom": "Antica Rosticceria da Cristina",
+      "cuisine": "italian",
+      "minutes": 5,
+      "raisons": [
+       "🏠 Typique",
+       "💶 Petit budget",
+       "☀️ Terrasse"
+      ]
+     },
+     {
+      "nom": "Taverna Al Paladino",
+      "cuisine": "",
+      "minutes": 3,
+      "raisons": [
+       "🏠 Typique"
+      ]
+     }
+    ],
+    "idees_soir": [
+     {
+      "nom": "Bistrot Du Monde",
+      "cuisine": "",
+      "minutes": 3,
+      "raisons": [
+       "🏠 Typique"
+      ]
+     },
+     {
+      "nom": "Osteria da Rita",
+      "cuisine": "regional",
+      "minutes": 4,
+      "raisons": [
+       "🏠 Typique"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "titre": "Départ",
+    "demi": "depart",
+    "excursion": null
+   }
+  ]
+ }
+}

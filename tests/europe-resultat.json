@@ -1,0 +1,144 @@
+[
+ {
+  "nom": "Porto",
+  "trouve": "Porto (PT) 🏙️ Grande ville",
+  "guide": "Porto",
+  "photo": "1920px-Porto_(36337379133).jpg?utm_sourc",
+  "lieux": 49,
+  "excursions": 5,
+  "prog": "4/4/4",
+  "top3": "Librairie Lello et Irm · Casa da Musica · Cathédrale de Porto"
+ },
+ {
+  "nom": "Valletta",
+  "trouve": "Valletta (IT) 🏡 Village",
+  "errNear": "Error: API busy-429 https://fr.wikipedia.org/w/api.php",
+  "guide": "—",
+  "photo": "AUCUNE",
+  "lieux": 0,
+  "excursions": 10,
+  "prog": "0E/0E/0E",
+  "top3": ""
+ },
+ {
+  "nom": "Taormine",
+  "pb": "Error: API busy-429 https://fr.wikipedia.org/w/api.php"
+ },
+ {
+  "nom": "Giethoorn",
+  "trouve": "Giethoorn (NL) 🏡 Village",
+  "guide": "—",
+  "photo": "AUCUNE",
+  "lieux": 0,
+  "excursions": 1,
+  "prog": "0E/0/0",
+  "top3": ""
+ },
+ {
+  "nom": "Mykonos",
+  "trouve": "Myconos (GR) 🏝️ Île",
+  "guide": "—",
+  "photo": "AUCUNE",
+  "lieux": 6,
+  "excursions": 4,
+  "prog": "3/0E/0E",
+  "top3": "Monastère de la Panagí · Musée archéologique de · Musée maritime de la m"
+ },
+ {
+  "nom": "Kotor",
+  "trouve": "Kotor (ME) 🏘️ Ville",
+  "errNear": "Error: API busy-429 https://fr.wikipedia.org/w/api.php",
+  "guide": "—",
+  "photo": "AUCUNE",
+  "lieux": 0,
+  "excursions": 2,
+  "prog": "0E/0E/0",
+  "top3": ""
+ },
+ {
+  "nom": "Tallinn",
+  "trouve": "Tallinn (EE) 🏛️ Capitale",
+  "guide": "Tallinn",
+  "photo": "1920px-Tallinn_cityview.jpg?utm_source=f",
+  "lieux": 39,
+  "excursions": 0,
+  "prog": "4/4/3",
+  "top3": "Coline de Toompea · Château de Toompea · Plage Pirita"
+ },
+ {
+  "nom": "Bruges",
+  "trouve": "Bruges (BE) 🏙️ Grande ville",
+  "errNear": "Error: API busy-429 https://fr.wikipedia.org/w/api.php",
+  "guide": "—",
+  "photo": "AUCUNE",
+  "lieux": 0,
+  "excursions": 13,
+  "prog": "0E/0E/0E",
+  "top3": ""
+ },
+ {
+  "nom": "Split",
+  "trouve": "Split (HR) 🏙️ Grande ville",
+  "errNear": "Error: API busy-429 https://fr.wikipedia.org/w/api.php",
+  "guide": "—",
+  "photo": "AUCUNE",
+  "lieux": 0,
+  "excursions": 1,
+  "prog": "0E/0/0",
+  "top3": ""
+ },
+ {
+  "nom": "Positano",
+  "trouve": "Positano (IT) 🏡 Village",
+  "guide": "Campanie",
+  "photo": "1920px-SalernoViewFromMontestella.jpg?ut",
+  "lieux": 2,
+  "excursions": 9,
+  "prog": "2/0E/0E",
+  "top3": "Palais de Quisisana · Cathédrale de Castella"
+ },
+ {
+  "nom": "Salzbourg",
+  "trouve": "Salzbourg (AT) 🏙️ Grande ville",
+  "errNear": "Error: API busy-429 https://fr.wikipedia.org/w/api.php",
+  "guide": "Salzbourg",
+  "errGuide": "Error: API busy-429 https://fr.wikivoyage.org/w/api.php",
+  "photo": "1920px-Salzburg_Altstadt_vom_Mönchsberg.",
+  "lieux": 0,
+  "excursions": 2,
+  "prog": "0E/0E/0",
+  "top3": ""
+ },
+ {
+  "nom": "Tromsø",
+  "trouve": "Tromsø (NO) 🏘️ Ville · sur l'île de Romssasuolu",
+  "errNear": "Error: API busy-429 https://fr.wikipedia.org/w/api.php",
+  "guide": "—",
+  "photo": "AUCUNE",
+  "lieux": 0,
+  "excursions": 0,
+  "prog": "0/0/0",
+  "top3": ""
+ },
+ {
+  "nom": "Naples",
+  "trouve": "Naples (IT) 🏙️ Grande ville",
+  "guide": "Naples",
+  "photo": "1920px-Napoli_-_Maschio_Angioino_-_20220",
+  "lieux": 36,
+  "excursions": 8,
+  "prog": "4/4/4",
+  "top3": "Chapelle Sansevero · Monastères et basiliqu · Basilique San Domenico"
+ },
+ {
+  "nom": "Lisbonne",
+  "trouve": "Lisbonne (PT) 🏛️ Capitale",
+  "errNear": "Error: API busy-429 https://fr.wikipedia.org/w/api.php",
+  "guide": "—",
+  "photo": "AUCUNE",
+  "lieux": 0,
+  "excursions": 5,
+  "prog": "0E/0E/0E",
+  "top3": ""
+ }
+]

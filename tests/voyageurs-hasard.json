@@ -1,0 +1,340 @@
+[
+ {
+  "n": 1,
+  "voyage": "Allemagne:*",
+  "jours": 1,
+  "rythme": "equilibre",
+  "vols": "13:45 → 19:15",
+  "pb": [
+   "recherche « Allemagne » : le 1er résultat est Allemagne (Allemagne), à 66 km du lieu voulu (le bon n'est pas proposé)"
+  ],
+  "note": []
+ },
+ {
+  "n": 2,
+  "voyage": "Îles Anglo-Normandes:*",
+  "jours": 6,
+  "rythme": "cool",
+  "vols": "14:15 → 18:45",
+  "pb": [],
+  "note": [
+   "Îles Anglo-Normandes (Îles Anglo-Normandes) : 1 lieux, 0 restos localisés, 6 j, sur place 16h43, quitte le centre 15h11",
+   "Îles Anglo-Normandes : restaurants autour des repas indisponibles (OpenStreetMap)",
+   "Îles Anglo-Normandes J1 (soir) soir : lien « restaurants dans le coin » (serveurs OpenStreetMap indisponibles)",
+   "Îles Anglo-Normandes J6 (depart) : jour libre (Départ)"
+  ],
+  "programme Îles Anglo-Normandes": [
+   "J1 1 visites, fin 17h43",
+   "J2 excursion Normandie",
+   "J3 excursion Bretagne",
+   "J4 excursion Portsmouth",
+   "J5 excursion Southampton",
+   "J6 Départ"
+  ]
+ },
+ {
+  "n": 3,
+  "voyage": "Canada:*",
+  "jours": 3,
+  "rythme": "intense",
+  "vols": "16:30 → 08:45",
+  "pb": [
+   "recherche « Canada » : le 1er résultat est Canada (Canada), à 733 km du lieu voulu (le bon n'est pas proposé)"
+  ],
+  "note": []
+ },
+ {
+  "n": 4,
+  "voyage": "Iffendic:*",
+  "jours": 1,
+  "rythme": "equilibre",
+  "vols": "07:30 → 19:30",
+  "pb": [],
+  "note": [
+   "Iffendic (Iffendic) : 30 lieux, 2 restos localisés, 1 j, sur place 9h26, quitte le centre 16h28"
+  ],
+  "repas": 1,
+  "typiques": 1,
+  "programme Iffendic": [
+   "J1 4 visites, fin 14h12"
+  ]
+ },
+ {
+  "n": 5,
+  "voyage": "Kirghizistan:*",
+  "jours": 6,
+  "rythme": "intense",
+  "vols": "13:30 → 13:30",
+  "pb": [
+   "recherche « Kirghizistan » : le 1er résultat est Kirghizistan (Kirghizistan), à 61 km du lieu voulu (le bon n'est pas proposé)"
+  ],
+  "note": []
+ },
+ {
+  "n": 6,
+  "voyage": "Northland:*",
+  "jours": 8,
+  "rythme": "cool",
+  "vols": "15:00 → 09:15",
+  "pb": [
+   "recherche « Northland » : le 1er résultat est Northland (États-Unis), à 13248 km du lieu voulu (le bon n'est pas proposé)"
+  ],
+  "note": []
+ },
+ {
+  "n": 7,
+  "voyage": "Nunavik:*",
+  "jours": 8,
+  "rythme": "intense",
+  "vols": "13:00 → 18:00",
+  "pb": [
+   "recherche « Nunavik » : le 1er résultat est Nunavik (Canada), à 75 km du lieu voulu (le bon n'est pas proposé)"
+  ],
+  "note": []
+ },
+ {
+  "n": 8,
+  "voyage": "Saint-Brevin-les-Pins:*",
+  "jours": 1,
+  "rythme": "equilibre",
+  "vols": "19:45 → 10:45",
+  "pb": [],
+  "note": [
+   "Saint-Brevin-les-Pins (Saint-Brevin-les-Pins) : 1 lieux, 13 restos localisés, 1 j, sur place 22h20, quitte le centre 7h04"
+  ],
+  "programme Saint-Brevin-les-Pins": [
+   "J1 Arrivée et installation"
+  ]
+ },
+ {
+  "n": 9,
+  "voyage": "Takamatsu:*",
+  "jours": 6,
+  "rythme": "intense",
+  "vols": "19:15 → 15:45",
+  "pb": [],
+  "note": [
+   "Takamatsu (Takamatsu) : 17 lieux, 11 restos localisés, 6 j, sur place 20h51, quitte le centre 13h03",
+   "Takamatsu J5 : journée légère (3.6 h) : la destination n'a plus d'autres lieux connus",
+   "Takamatsu J5 midi : pique-nique proposé (rien près de « Nouvel aquarium de Yashima »)"
+  ],
+  "repas": 3,
+  "typiques": 2,
+  "programme Takamatsu": [
+   "J1 Arrivée le soir",
+   "J2 6 visites, fin 16h18",
+   "J3 excursion Kotohira",
+   "J4 excursion Marugame",
+   "J5 4 visites, fin 13h23",
+   "J6 1 visites, fin 9h30"
+  ]
+ },
+ {
+  "n": 10,
+  "voyage": "Breteil:*",
+  "jours": 3,
+  "rythme": "cool",
+  "vols": "12:00 → 20:00",
+  "pb": [
+   "Breteil J1 (soir) soir : aucune idée de restaurant près de « Flâner dans Breteil »"
+  ],
+  "note": [
+   "Breteil (sans guide) : 1 lieux, 1 restos localisés, 3 j, sur place 13h39, quitte le centre 17h15",
+   "Breteil J3 (depart) : jour libre (Départ)"
+  ],
+  "repas": 1,
+  "typiques": 1,
+  "programme Breteil": [
+   "J1 1 visites, fin 15h54",
+   "J2 excursion Saint-Malo",
+   "J3 Départ"
+  ]
+ },
+ {
+  "n": 11,
+  "voyage": "Chamonix:*",
+  "jours": 8,
+  "rythme": "cool",
+  "vols": "21:00 → 19:30",
+  "pb": [],
+  "note": [
+   "Chamonix-Mont-Blanc (Chamonix) : 6 lieux, 61 restos localisés, 8 j, sur place 24h26, quitte le centre 14h58",
+   "Chamonix-Mont-Blanc J2 : journée légère (2.5 h) : la destination n'a plus d'autres lieux connus"
+  ],
+  "repas": 2,
+  "typiques": 2,
+  "programme Chamonix-Mont-Blanc": [
+   "J1 Arrivée le soir",
+   "J2 3 visites, fin 13h29",
+   "J3 excursion Saint-Gervais-les-Bains",
+   "J4 excursion mont Blanc",
+   "J5 excursion Courmayeur",
+   "J6 excursion Annecy",
+   "J7 excursion Sion",
+   "J8 Départ"
+  ]
+ },
+ {
+  "n": 12,
+  "voyage": "Israël:*",
+  "jours": 8,
+  "rythme": "cool",
+  "vols": "18:30 → 15:00",
+  "pb": [
+   "recherche « Israël » : le 1er résultat est Israël (Israël), à 60 km du lieu voulu (le bon n'est pas proposé)"
+  ],
+  "note": []
+ },
+ {
+  "n": 13,
+  "voyage": "Rome:*",
+  "jours": 1,
+  "rythme": "intense",
+  "vols": "15:15 → 16:15",
+  "pb": [],
+  "note": [
+   "Rome (Rome) : 104 lieux, 115 restos localisés, 1 j, sur place 16h49, quitte le centre 13h35",
+   "Rome J1 (court) : jour libre (Arrivée et installation)"
+  ],
+  "programme Rome": [
+   "J1 Arrivée et installation"
+  ]
+ },
+ {
+  "n": 14,
+  "voyage": "Tasmanie:*",
+  "jours": 8,
+  "rythme": "cool",
+  "vols": "14:00 → 11:30",
+  "pb": [],
+  "note": [
+   "Tasmanie (sans guide) : 1 lieux, 0 restos localisés, 8 j, sur place 17h34, quitte le centre 6h50",
+   "Tasmanie J2 : jour libre (Journée libre)",
+   "Tasmanie J3 : jour libre (Journée libre)",
+   "Tasmanie J4 : jour libre (Journée libre)",
+   "Tasmanie J5 : jour libre (Journée libre)",
+   "Tasmanie J6 : jour libre (Journée libre)",
+   "Tasmanie J7 : jour libre (Journée libre)"
+  ],
+  "programme Tasmanie": [
+   "J1 Arrivée le soir",
+   "J2 Journée libre",
+   "J3 Journée libre",
+   "J4 Journée libre",
+   "J5 Journée libre",
+   "J6 Journée libre",
+   "J7 Journée libre",
+   "J8 Départ"
+  ]
+ },
+ {
+  "n": 15,
+  "voyage": "Turin:*+Chamonix:*",
+  "jours": 6,
+  "rythme": "cool",
+  "vols": "08:00 → 20:00",
+  "pb": [],
+  "note": [
+   "Turin (Turin) : 39 lieux, 104 restos localisés, 3 j, sur place 9h39",
+   "Chamonix-Mont-Blanc (Chamonix) : 6 lieux, 61 restos localisés, 3 j, sur place 11h26, quitte le centre 15h28",
+   "Chamonix-Mont-Blanc J1 (arrivee) : jour libre (Arrivée et installation)",
+   "Chamonix-Mont-Blanc J2 : journée légère (2.5 h) : la destination n'a plus d'autres lieux connus",
+   "Chamonix-Mont-Blanc J3 (depart) : jour libre (Départ)"
+  ],
+  "repas": 8,
+  "typiques": 8,
+  "programme Turin": [
+   "J1 4 visites, fin 16h43",
+   "J2 5 visites, fin 16h48",
+   "J3 5 visites, fin 16h23"
+  ],
+  "programme Chamonix-Mont-Blanc": [
+   "J1 Arrivée et installation",
+   "J2 3 visites, fin 13h29",
+   "J3 Départ"
+  ]
+ },
+ {
+  "n": 16,
+  "voyage": "Takayama:*",
+  "jours": 4,
+  "rythme": "intense",
+  "vols": "07:30 → 18:00",
+  "pb": [],
+  "note": [
+   "Takayama (sans guide) : 1 lieux, 42 restos localisés, 4 j, sur place 11h21, quitte le centre 13h03",
+   "Takayama J1 (arrivee) soir : 1re idée à 20 min à pied (Tefukin (crêperie))",
+   "Takayama J4 (depart-court) : jour libre (Départ)"
+  ],
+  "repas": 2,
+  "typiques": 1,
+  "programme Takayama": [
+   "J1 1 visites, fin 13h36",
+   "J2 excursion Toyama",
+   "J3 excursion Alpes japonaises",
+   "J4 Départ"
+  ]
+ },
+ {
+  "n": 17,
+  "voyage": "Auckland:*",
+  "jours": 8,
+  "rythme": "cool",
+  "vols": "21:00 → 18:00",
+  "pb": [],
+  "note": [
+   "Auckland (sans guide) : 1 lieux, 111 restos localisés, 8 j, sur place 22h46, quitte le centre 15h08",
+   "Auckland J3 : jour libre (Journée libre)",
+   "Auckland J4 : jour libre (Journée libre)",
+   "Auckland J5 : jour libre (Journée libre)",
+   "Auckland J6 : jour libre (Journée libre)",
+   "Auckland J7 : jour libre (Journée libre)"
+  ],
+  "repas": 1,
+  "typiques": 1,
+  "programme Auckland": [
+   "J1 Arrivée le soir",
+   "J2 excursion Rangitoto",
+   "J3 Journée libre",
+   "J4 Journée libre",
+   "J5 Journée libre",
+   "J6 Journée libre",
+   "J7 Journée libre",
+   "J8 1 visites, fin 13h15"
+  ]
+ },
+ {
+  "n": 18,
+  "voyage": "Brunei:*",
+  "jours": 6,
+  "rythme": "intense",
+  "vols": "17:30 → 14:00",
+  "pb": [],
+  "note": [
+   "Brunei (Brunei) : 1 lieux, 0 restos localisés, 6 j, sur place 20h33, quitte le centre 9h51",
+   "Brunei J2 : jour libre (Journée libre)",
+   "Brunei J3 : jour libre (Journée libre)",
+   "Brunei J4 : jour libre (Journée libre)",
+   "Brunei J5 : jour libre (Journée libre)"
+  ],
+  "programme Brunei": [
+   "J1 Arrivée le soir",
+   "J2 Journée libre",
+   "J3 Journée libre",
+   "J4 Journée libre",
+   "J5 Journée libre",
+   "J6 Départ"
+  ]
+ },
+ {
+  "n": 19,
+  "voyage": "Champagne-Ardenne:*",
+  "jours": 7,
+  "rythme": "cool",
+  "vols": "17:45 → 19:15",
+  "pb": [
+   "recherche « Champagne-Ardenne » : le 1er résultat est Grand Est (France), à 243 km du lieu voulu (le bon n'est pas proposé)"
+  ],
+  "note": []
+ }
+]

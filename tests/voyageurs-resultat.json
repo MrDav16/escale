@@ -1,0 +1,983 @@
+[
+ {
+  "n": 1,
+  "voyage": "Rome:IT",
+  "jours": 4,
+  "rythme": "equilibre",
+  "vols": "11:20 → 18:30",
+  "pb": [],
+  "note": [
+   "Rome (Rome) : 104 lieux, 115 restos localisés, 4 j, sur place 12h54, quitte le centre 15h50"
+  ],
+  "repas": 7,
+  "typiques": 7,
+  "programme Rome": [
+   "J1 4 visites, fin 18h31",
+   "J2 7 visites, fin 16h51",
+   "J3 7 visites, fin 16h24",
+   "J4 4 visites, fin 15h09"
+  ]
+ },
+ {
+  "n": 2,
+  "voyage": "Paris:FR",
+  "jours": 3,
+  "rythme": "intense",
+  "vols": "08:10 → 21:00",
+  "pb": [],
+  "note": [
+   "Paris (Paris) : 164 lieux, 194 restos localisés, 3 j, sur place 9h47, quitte le centre 18h17"
+  ],
+  "repas": 5,
+  "typiques": 5,
+  "programme Paris": [
+   "J1 6 visites, fin 19h31",
+   "J2 7 visites, fin 18h47",
+   "J3 5 visites, fin 17h45"
+  ]
+ },
+ {
+  "n": 3,
+  "voyage": "Barcelone:ES",
+  "jours": 5,
+  "rythme": "cool",
+  "vols": "14:45 → 12:00",
+  "pb": [],
+  "note": [
+   "Barcelone (Barcelone) : 43 lieux, 148 restos localisés, 5 j, sur place 16h18, quitte le centre 9h21"
+  ],
+  "repas": 7,
+  "typiques": 7,
+  "programme Barcelone": [
+   "J1 2 visites, fin 17h50",
+   "J2 5 visites, fin 15h09",
+   "J3 5 visites, fin 17h02",
+   "J4 4 visites, fin 16h34",
+   "J5 Départ"
+  ]
+ },
+ {
+  "n": 4,
+  "voyage": "Londres:GB",
+  "jours": 4,
+  "rythme": "equilibre",
+  "vols": "09:30 → 19:40",
+  "pb": [],
+  "note": [
+   "Londres (Londres) : 108 lieux, 103 restos localisés, 4 j, sur place 11h26, quitte le centre 16h38"
+  ],
+  "repas": 7,
+  "typiques": 5,
+  "programme Londres": [
+   "J1 4 visites, fin 18h15",
+   "J2 6 visites, fin 18h01",
+   "J3 6 visites, fin 17h27",
+   "J4 4 visites, fin 16h09"
+  ]
+ },
+ {
+  "n": 5,
+  "voyage": "Amsterdam:NL",
+  "jours": 3,
+  "rythme": "equilibre",
+  "vols": "16:20 → 17:00",
+  "pb": [],
+  "note": [
+   "Amsterdam (Amsterdam) : 33 lieux, 117 restos localisés, 3 j, sur place 17h51, quitte le centre 14h23"
+  ],
+  "repas": 3,
+  "typiques": 3,
+  "programme Amsterdam": [
+   "J1 Arrivée le soir",
+   "J2 7 visites, fin 17h47",
+   "J3 2 visites, fin 13h55"
+  ]
+ },
+ {
+  "n": 6,
+  "voyage": "Berlin:DE",
+  "jours": 4,
+  "rythme": "intense",
+  "vols": "10:05 → 20:10",
+  "pb": [],
+  "note": [
+   "Berlin (Berlin) : 78 lieux, 104 restos localisés, 4 j, sur place 11h52, quitte le centre 17h17"
+  ],
+  "repas": 7,
+  "typiques": 7,
+  "programme Berlin": [
+   "J1 7 visites, fin 18h58",
+   "J2 7 visites, fin 18h55",
+   "J3 7 visites, fin 19h15",
+   "J4 5 visites, fin 16h56"
+  ]
+ },
+ {
+  "n": 7,
+  "voyage": "Prague:CZ",
+  "jours": 3,
+  "rythme": "equilibre",
+  "vols": "12:40 → 15:30",
+  "pb": [],
+  "note": [
+   "Prague (Vieille Ville et Josefov) : 30 lieux, 146 restos localisés, 3 j, sur place 14h12, quitte le centre 12h52"
+  ],
+  "repas": 4,
+  "typiques": 4,
+  "programme Prague": [
+   "J1 4 visites, fin 18h33",
+   "J2 7 visites, fin 16h49",
+   "J3 3 visites, fin 12h49"
+  ]
+ },
+ {
+  "n": 8,
+  "voyage": "Vienne:AT",
+  "jours": 3,
+  "rythme": "cool",
+  "vols": "11:00 → 19:00",
+  "pb": [],
+  "note": [
+   "Vienne (Vienne (Autriche)) : 70 lieux, 134 restos localisés, 3 j, sur place 12h46, quitte le centre 16h08"
+  ],
+  "repas": 5,
+  "typiques": 5,
+  "programme Vienne": [
+   "J1 4 visites, fin 17h39",
+   "J2 5 visites, fin 17h16",
+   "J3 2 visites, fin 14h46"
+  ]
+ },
+ {
+  "n": 9,
+  "voyage": "Budapest:HU",
+  "jours": 4,
+  "rythme": "equilibre",
+  "vols": "21:30 → 09:40",
+  "pb": [],
+  "note": [
+   "Budapest (Belbuda) : 36 lieux, 135 restos localisés, 4 j, sur place 23h16, quitte le centre 6h48",
+   "Budapest J2 soir : 1re idée à 16 min à pied (Nagyi palacsintázója)"
+  ],
+  "repas": 4,
+  "typiques": 3,
+  "programme Budapest": [
+   "J1 Arrivée le soir",
+   "J2 7 visites, fin 16h30",
+   "J3 7 visites, fin 16h04",
+   "J4 Départ"
+  ]
+ },
+ {
+  "n": 10,
+  "voyage": "Athènes:GR",
+  "jours": 4,
+  "rythme": "intense",
+  "vols": "07:50 → 22:00",
+  "pb": [],
+  "note": [
+   "Athènes (Athènes) : 36 lieux, 27 restos localisés, 4 j, sur place 9h39, quitte le centre 19h05",
+   "Athènes J1 : 8/8 visites sans photo",
+   "Athènes J2 : 8/8 visites sans photo",
+   "Athènes J3 : 8/8 visites sans photo",
+   "Athènes J4 (depart-tard) : 6/6 visites sans photo"
+  ],
+  "repas": 7,
+  "typiques": 5,
+  "programme Athènes": [
+   "J1 8 visites, fin 19h25",
+   "J2 8 visites, fin 17h51",
+   "J3 8 visites, fin 16h00",
+   "J4 6 visites, fin 13h35"
+  ]
+ },
+ {
+  "n": 11,
+  "voyage": "Lisbonne:PT",
+  "jours": 3,
+  "rythme": "equilibre",
+  "vols": "11:20 → 18:30",
+  "pb": [],
+  "note": [
+   "Lisbonne (Lisbonne) : 41 lieux, 183 restos localisés, 3 j, sur place 12h42, quitte le centre 16h02",
+   "Lisbonne J3 (depart) : 4/6 visites sans photo"
+  ],
+  "repas": 5,
+  "typiques": 5,
+  "programme Lisbonne": [
+   "J1 3 visites, fin 18h16",
+   "J2 7 visites, fin 18h28",
+   "J3 6 visites, fin 15h47"
+  ]
+ },
+ {
+  "n": 12,
+  "voyage": "Madrid:ES",
+  "jours": 3,
+  "rythme": "equilibre",
+  "vols": "13:15 → 20:45",
+  "pb": [],
+  "note": [
+   "Madrid (Madrid) : 22 lieux, 145 restos localisés, 3 j, sur place 14h52, quitte le centre 18h02"
+  ],
+  "repas": 4,
+  "typiques": 4,
+  "programme Madrid": [
+   "J1 2 visites, fin 18h20",
+   "J2 7 visites, fin 18h01",
+   "J3 5 visites, fin 17h57"
+  ]
+ },
+ {
+  "n": 13,
+  "voyage": "Florence:IT",
+  "jours": 3,
+  "rythme": "cool",
+  "vols": "10:40 → 17:20",
+  "pb": [],
+  "note": [
+   "Florence (Florence) : 65 lieux, 99 restos localisés, 3 j, sur place 11h59, quitte le centre 14h55"
+  ],
+  "repas": 5,
+  "typiques": 5,
+  "programme Florence": [
+   "J1 2 visites, fin 17h28",
+   "J2 4 visites, fin 16h17",
+   "J3 2 visites, fin 13h35"
+  ]
+ },
+ {
+  "n": 14,
+  "voyage": "Venise:IT",
+  "jours": 2,
+  "rythme": "equilibre",
+  "vols": "09:15 → 20:30",
+  "pb": [],
+  "note": [
+   "Venise (Venise) : 51 lieux, 148 restos localisés, 2 j, sur place 10h39, quitte le centre 17h60"
+  ],
+  "repas": 3,
+  "typiques": 3,
+  "programme Venise": [
+   "J1 6 visites, fin 17h41",
+   "J2 6 visites, fin 17h14"
+  ]
+ },
+ {
+  "n": 15,
+  "voyage": "Dublin:IE",
+  "jours": 3,
+  "rythme": "equilibre",
+  "vols": "12:00 → 18:00",
+  "pb": [],
+  "note": [
+   "Dublin (Dublin) : 44 lieux, 102 restos localisés, 3 j, sur place 13h30, quitte le centre 15h24"
+  ],
+  "repas": 5,
+  "typiques": 3,
+  "programme Dublin": [
+   "J1 5 visites, fin 18h40",
+   "J2 5 visites, fin 17h35",
+   "J3 3 visites, fin 14h59"
+  ]
+ },
+ {
+  "n": 16,
+  "voyage": "Copenhague:DK",
+  "jours": 3,
+  "rythme": "intense",
+  "vols": "10:30 → 19:00",
+  "pb": [],
+  "note": [
+   "Copenhague (Copenhague) : 24 lieux, 69 restos localisés, 3 j, sur place 11h56, quitte le centre 16h28",
+   "Copenhague J1 (arrivee) midi : 1re idée à 18 min à pied (Dalle Valle)"
+  ],
+  "repas": 5,
+  "typiques": 5,
+  "programme Copenhague": [
+   "J1 5 visites, fin 18h26",
+   "J2 7 visites, fin 18h26",
+   "J3 4 visites, fin 13h25"
+  ]
+ },
+ {
+  "n": 17,
+  "voyage": "Stockholm:SE",
+  "jours": 4,
+  "rythme": "equilibre",
+  "vols": "15:10 → 16:40",
+  "pb": [],
+  "note": [
+   "Stockholm (Stockholm) : 27 lieux, 127 restos localisés, 4 j, sur place 17h32, quitte le centre 13h12"
+  ],
+  "repas": 5,
+  "typiques": 3,
+  "programme Stockholm": [
+   "J1 1 visites, fin 18h17",
+   "J2 5 visites, fin 17h35",
+   "J3 6 visites, fin 17h38",
+   "J4 2 visites, fin 11h46"
+  ]
+ },
+ {
+  "n": 18,
+  "voyage": "Cracovie:PL",
+  "jours": 3,
+  "rythme": "equilibre",
+  "vols": "11:50 → 13:30",
+  "pb": [],
+  "note": [
+   "Cracovie (Cracovie) : 104 lieux, 129 restos localisés, 3 j, sur place 13h21, quitte le centre 10h53",
+   "Cracovie J1 (arrivee) midi : 1re idée à 17 min à pied (Jadłodajnia Wczoraj i Dziś)"
+  ],
+  "repas": 4,
+  "typiques": 4,
+  "programme Cracovie": [
+   "J1 5 visites, fin 17h58",
+   "J2 7 visites, fin 17h33",
+   "J3 2 visites, fin 10h29"
+  ]
+ },
+ {
+  "n": 19,
+  "voyage": "Bruxelles:BE",
+  "jours": 2,
+  "rythme": "equilibre",
+  "vols": "09:00 → 21:15",
+  "pb": [],
+  "note": [
+   "Bruxelles (Bruxelles) : 114 lieux, 176 restos localisés, 2 j, sur place 10h31, quitte le centre 18h38"
+  ],
+  "repas": 3,
+  "typiques": 3,
+  "programme Bruxelles": [
+   "J1 4 visites, fin 17h46",
+   "J2 7 visites, fin 17h13"
+  ]
+ },
+ {
+  "n": 20,
+  "voyage": "Séville:ES",
+  "jours": 4,
+  "rythme": "cool",
+  "vols": "18:40 → 19:30",
+  "pb": [],
+  "note": [
+   "Séville (Séville) : 45 lieux, 80 restos localisés, 4 j, sur place 20h05, quitte le centre 16h59"
+  ],
+  "repas": 5,
+  "typiques": 5,
+  "programme Séville": [
+   "J1 Arrivée le soir",
+   "J2 5 visites, fin 16h13",
+   "J3 5 visites, fin 15h43",
+   "J4 5 visites, fin 15h06"
+  ]
+ },
+ {
+  "n": 21,
+  "voyage": "Naples:IT",
+  "jours": 3,
+  "rythme": "equilibre",
+  "vols": "11:20 → 18:30",
+  "pb": [],
+  "note": [
+   "Naples (Naples) : 42 lieux, 93 restos localisés, 3 j, sur place 12h37, quitte le centre 16h07"
+  ],
+  "repas": 5,
+  "typiques": 5,
+  "programme Naples": [
+   "J1 4 visites, fin 18h06",
+   "J2 7 visites, fin 16h40",
+   "J3 5 visites, fin 15h38"
+  ]
+ },
+ {
+  "n": 22,
+  "voyage": "Hallstatt:AT",
+  "jours": 2,
+  "rythme": "cool",
+  "vols": "10:00 → 18:00",
+  "pb": [],
+  "note": [
+   "Hallstatt (Hallstatt) : 16 lieux, 12 restos localisés, 2 j, sur place 12h58, quitte le centre 13h56",
+   "Hallstatt J1 (arrivee) midi : pique-nique proposé (rien près de « Hallstätter See »)"
+  ],
+  "repas": 2,
+  "typiques": 2,
+  "programme Hallstatt": [
+   "J1 3 visites, fin 17h19",
+   "J2 1 visites, fin 13h15"
+  ]
+ },
+ {
+  "n": 23,
+  "voyage": "Giethoorn:NL",
+  "jours": 2,
+  "rythme": "equilibre",
+  "vols": "11:00 → 19:00",
+  "pb": [],
+  "note": [
+   "Giethoorn (sans guide) : 1 lieux, 4 restos localisés, 2 j, sur place 13h57, quitte le centre 14h57",
+   "Giethoorn J1 (soir) soir : 1re idée à 17 min à pied (De Kruumte)",
+   "Giethoorn J2 (depart) : jour libre (Départ)"
+  ],
+  "repas": 2,
+  "typiques": 0,
+  "programme Giethoorn": [
+   "J1 1 visites, fin 16h12",
+   "J2 Départ"
+  ]
+ },
+ {
+  "n": 24,
+  "voyage": "Colmar:FR",
+  "jours": 3,
+  "rythme": "equilibre",
+  "vols": "10:30 → 17:00",
+  "pb": [],
+  "note": [
+   "Colmar (Colmar) : 54 lieux, 102 restos localisés, 3 j, sur place 13h28, quitte le centre 12h56"
+  ],
+  "repas": 4,
+  "typiques": 4,
+  "programme Colmar": [
+   "J1 5 visites, fin 17h44",
+   "J2 7 visites, fin 15h01",
+   "J3 2 visites, fin 12h19"
+  ]
+ },
+ {
+  "n": 25,
+  "voyage": "Bled:SI",
+  "jours": 3,
+  "rythme": "cool",
+  "vols": "12:15 → 16:00",
+  "pb": [],
+  "note": [
+   "Bled (sans guide) : 58 lieux, 29 restos localisés, 3 j, sur place 14h26, quitte le centre 12h43",
+   "Bled J1 (soir) midi : pique-nique proposé (rien près de « Doslovče »)",
+   "Bled J2 midi : pique-nique proposé (rien près de « Ribno »)"
+  ],
+  "repas": 2,
+  "typiques": 2,
+  "programme Bled": [
+   "J1 2 visites, fin 17h54",
+   "J2 5 visites, fin 17h37",
+   "J3 2 visites, fin 12h15"
+  ]
+ },
+ {
+  "n": 26,
+  "voyage": "Èze:FR",
+  "jours": 2,
+  "rythme": "equilibre",
+  "vols": "10:00 → 20:00",
+  "pb": [],
+  "note": [
+   "Mer-d'Eze (Èze) : 20 lieux, 13 restos localisés, 2 j, sur place 11h37, quitte le centre 17h17",
+   "Mer-d'Eze J2 (depart) : jour libre (Départ)"
+  ],
+  "repas": 2,
+  "typiques": 1,
+  "programme Mer-d'Eze": [
+   "J1 4 visites, fin 16h21",
+   "J2 Départ"
+  ]
+ },
+ {
+  "n": 27,
+  "voyage": "Český Krumlov:CZ",
+  "jours": 2,
+  "rythme": "equilibre",
+  "vols": "09:40 → 19:00",
+  "pb": [],
+  "note": [
+   "Český Krumlov (sans guide) : 6 lieux, 65 restos localisés, 2 j, sur place 11h24, quitte le centre 16h10",
+   "Český Krumlov J2 (depart) : jour libre (Départ)"
+  ],
+  "repas": 2,
+  "typiques": 2,
+  "programme Český Krumlov": [
+   "J1 5 visites, fin 17h04",
+   "J2 Départ"
+  ]
+ },
+ {
+  "n": 28,
+  "voyage": "Rothenburg ob der Tauber:DE",
+  "jours": 2,
+  "rythme": "cool",
+  "vols": "11:30 → 18:00",
+  "pb": [],
+  "note": [
+   "Rothenburg ob der Tauber (Rothenburg ob der Tauber) : 20 lieux, 40 restos localisés, 2 j, sur place 14h51, quitte le centre 13h33",
+   "Rothenburg ob der Tauber J2 (depart-court) : 3/3 visites sans photo"
+  ],
+  "repas": 2,
+  "typiques": 2,
+  "programme Rothenburg ob der Tauber": [
+   "J1 4 visites, fin 16h52",
+   "J2 3 visites, fin 13h30"
+  ]
+ },
+ {
+  "n": 29,
+  "voyage": "Positano:IT",
+  "jours": 3,
+  "rythme": "cool",
+  "vols": "13:00 → 17:30",
+  "pb": [],
+  "note": [
+   "Positano (sans guide) : 10 lieux, 33 restos localisés, 3 j, sur place 15h15, quitte le centre 14h09",
+   "Positano J1 (soir) : jour libre (Arrivée et installation)",
+   "Positano J2 : journée légère (1.9 h) : la destination n'a plus d'autres lieux connus",
+   "Positano J3 (depart) : jour libre (Départ)"
+  ],
+  "repas": 2,
+  "typiques": 2,
+  "programme Positano": [
+   "J1 Arrivée et installation",
+   "J2 2 visites, fin 13h15",
+   "J3 Départ"
+  ]
+ },
+ {
+  "n": 30,
+  "voyage": "Gordes:FR",
+  "jours": 2,
+  "rythme": "equilibre",
+  "vols": "11:00 → 19:30",
+  "pb": [],
+  "note": [
+   "Gordes (Gordes) : 20 lieux, 19 restos localisés, 2 j, sur place 13h55, quitte le centre 15h29",
+   "Gordes J1 (soir) midi : 1re idée à 17 min à pied (Les Bories)"
+  ],
+  "repas": 3,
+  "typiques": 3,
+  "programme Gordes": [
+   "J1 4 visites, fin 18h28",
+   "J2 3 visites, fin 13h15"
+  ]
+ },
+ {
+  "n": 31,
+  "voyage": "Óbidos:PT",
+  "jours": 2,
+  "rythme": "equilibre",
+  "vols": "10:20 → 20:00",
+  "pb": [],
+  "note": [
+   "Óbidos (sans guide) : 3 lieux, 27 restos localisés, 2 j, sur place 13h38, quitte le centre 15h36",
+   "Óbidos J2 (depart) : jour libre (Départ)"
+  ],
+  "repas": 2,
+  "typiques": 2,
+  "programme Óbidos": [
+   "J1 3 visites, fin 17h19",
+   "J2 Départ"
+  ]
+ },
+ {
+  "n": 32,
+  "voyage": "Capri:IT",
+  "jours": 2,
+  "rythme": "equilibre",
+  "vols": "09:50 → 19:15",
+  "pb": [],
+  "note": [
+   "Capri (Capri) : 22 lieux, 15 restos localisés, 2 j, sur place 12h49, quitte le centre 15h10"
+  ],
+  "repas": 3,
+  "typiques": 3,
+  "programme Capri": [
+   "J1 5 visites, fin 18h04",
+   "J2 6 visites, fin 15h07"
+  ]
+ },
+ {
+  "n": 33,
+  "voyage": "Santorin:GR",
+  "jours": 4,
+  "rythme": "cool",
+  "vols": "14:30 → 15:00",
+  "pb": [
+   "Santorin J3 : journée peu remplie (2.8 h de visites sur 6 h) alors qu'il reste 4 lieux"
+  ],
+  "note": [
+   "Santorin (Santorin) : 18 lieux, 5 restos localisés, 4 j, sur place 16h28, quitte le centre 11h56",
+   "Santorin J3 midi : 1re idée à 25 min à pied (Taverna Sellada)"
+  ],
+  "repas": 5,
+  "typiques": 4,
+  "programme Santorin": [
+   "J1 1 visites, fin 16h58",
+   "J2 4 visites, fin 16h39",
+   "J3 4 visites, fin 13h58",
+   "J4 1 visites, fin 11h00"
+  ]
+ },
+ {
+  "n": 34,
+  "voyage": "Majorque:ES",
+  "jours": 6,
+  "rythme": "equilibre",
+  "vols": "10:10 → 21:30",
+  "pb": [],
+  "note": [
+   "Majorque (Majorque) : 1 lieux, 0 restos localisés, 6 j, sur place 12h45, quitte le centre 17h49",
+   "Majorque : restaurants autour des repas indisponibles (OpenStreetMap)",
+   "Majorque J1 (arrivee) midi : lien « restaurants dans le coin » (serveurs OpenStreetMap indisponibles)",
+   "Majorque J1 (arrivee) soir : lien « restaurants dans le coin » (serveurs OpenStreetMap indisponibles)",
+   "Majorque J5 : jour libre (Journée libre)",
+   "Majorque J6 (depart) : jour libre (Départ)"
+  ],
+  "programme Majorque": [
+   "J1 1 visites, fin 15h15",
+   "J2 excursion Palma",
+   "J3 excursion Alcúdia",
+   "J4 excursion Pollença",
+   "J5 Journée libre",
+   "J6 Départ"
+  ]
+ },
+ {
+  "n": 35,
+  "voyage": "Funchal:PT",
+  "jours": 5,
+  "rythme": "equilibre",
+  "vols": "12:30 → 13:45",
+  "pb": [],
+  "note": [
+   "Funchal (Funchal) : 9 lieux, 10 restos localisés, 5 j, sur place 14h08, quitte le centre 11h01",
+   "Funchal J1 (soir) : jour libre (Arrivée et installation)",
+   "Funchal J4 : journée légère (2.4 h) : la destination n'a plus d'autres lieux connus",
+   "Funchal J5 (depart-court) : jour libre (Départ)"
+  ],
+  "repas": 4,
+  "typiques": 4,
+  "programme Funchal": [
+   "J1 Arrivée et installation",
+   "J2 5 visites, fin 15h18",
+   "J3 excursion Santana",
+   "J4 3 visites, fin 13h15",
+   "J5 Départ"
+  ]
+ },
+ {
+  "n": 36,
+  "voyage": "Ajaccio:FR",
+  "jours": 4,
+  "rythme": "cool",
+  "vols": "11:20 → 18:30",
+  "pb": [],
+  "note": [
+   "Ajaccio (Ajaccio) : 14 lieux, 90 restos localisés, 4 j, sur place 14h19, quitte le centre 14h25",
+   "Ajaccio J1 (soir) : jour libre (Arrivée et installation)",
+   "Ajaccio J4 (depart) : jour libre (Départ)"
+  ],
+  "repas": 4,
+  "typiques": 4,
+  "programme Ajaccio": [
+   "J1 Arrivée et installation",
+   "J2 5 visites, fin 15h53",
+   "J3 5 visites, fin 15h27",
+   "J4 Départ"
+  ]
+ },
+ {
+  "n": 37,
+  "voyage": "La Valette:MT",
+  "jours": 3,
+  "rythme": "equilibre",
+  "vols": "08:45 → 20:20",
+  "pb": [],
+  "note": [
+   "La Valette (La Valette) : 1 lieux, 126 restos localisés, 3 j, sur place 10h07, quitte le centre 17h52"
+  ],
+  "repas": 1,
+  "typiques": 1,
+  "programme La Valette": [
+   "J1 excursion Malte",
+   "J2 excursion Comino",
+   "J3 1 visites, fin 13h15"
+  ]
+ },
+ {
+  "n": 38,
+  "voyage": "Zermatt:CH",
+  "jours": 3,
+  "rythme": "intense",
+  "vols": "10:00 → 18:00",
+  "pb": [],
+  "note": [
+   "Zermatt (Zermatt) : 40 lieux, 66 restos localisés, 3 j, sur place 14h04, quitte le centre 12h50",
+   "Zermatt J1 (soir) : jour libre (Arrivée et installation)",
+   "Zermatt J2 : 7/8 visites sans photo",
+   "Zermatt J3 (depart-court) : jour libre (Départ)"
+  ],
+  "repas": 2,
+  "typiques": 2,
+  "programme Zermatt": [
+   "J1 Arrivée et installation",
+   "J2 8 visites, fin 16h06",
+   "J3 Départ"
+  ]
+ },
+ {
+  "n": 39,
+  "voyage": "Chamonix-Mont-Blanc:FR",
+  "jours": 3,
+  "rythme": "equilibre",
+  "vols": "09:30 → 19:00",
+  "pb": [],
+  "note": [
+   "Chamonix-Mont-Blanc (Chamonix) : 6 lieux, 61 restos localisés, 3 j, sur place 12h56, quitte le centre 14h28",
+   "Chamonix-Mont-Blanc J1 (arrivee) : jour libre (Arrivée et installation)",
+   "Chamonix-Mont-Blanc J2 : journée légère (2.5 h) : la destination n'a plus d'autres lieux connus",
+   "Chamonix-Mont-Blanc J3 (depart) : jour libre (Départ)"
+  ],
+  "repas": 2,
+  "typiques": 2,
+  "programme Chamonix-Mont-Blanc": [
+   "J1 Arrivée et installation",
+   "J2 3 visites, fin 13h15",
+   "J3 Départ"
+  ]
+ },
+ {
+  "n": 40,
+  "voyage": "Interlaken:CH",
+  "jours": 3,
+  "rythme": "equilibre",
+  "vols": "11:00 → 17:00",
+  "pb": [],
+  "note": [
+   "Interlaken (Interlaken) : 7 lieux, 70 restos localisés, 3 j, sur place 13h25, quitte le centre 13h29",
+   "Interlaken J1 (arrivee) : jour libre (Arrivée et installation)",
+   "Interlaken J2 : journée légère (3.6 h) : la destination n'a plus d'autres lieux connus",
+   "Interlaken J2 : 4/4 visites sans photo",
+   "Interlaken J2 midi : 1re idée à 20 min à pied (Alpenblick)",
+   "Interlaken J2 soir : 1re idée de cuisine étrangère (Steakhouse Steinbock · burger steak)",
+   "Interlaken J3 (depart-court) : jour libre (Départ)"
+  ],
+  "repas": 2,
+  "typiques": 1,
+  "programme Interlaken": [
+   "J1 Arrivée et installation",
+   "J2 4 visites, fin 14h22",
+   "J3 Départ"
+  ]
+ },
+ {
+  "n": 41,
+  "voyage": "Tromsø:NO",
+  "jours": 3,
+  "rythme": "equilibre",
+  "vols": "13:20 → 14:30",
+  "pb": [
+   "Tromsø J3 (depart-court) : départ du centre 12h07, 2.6 h libres mais seulement 42 min de visites"
+  ],
+  "note": [
+   "Tromsø (Tromsø) : 22 lieux, 62 restos localisés, 3 j, sur place 14h37, quitte le centre 12h07",
+   "Tromsø J1 (soir) : 4/4 visites sans photo",
+   "Tromsø J2 : 6/7 visites sans photo"
+  ],
+  "repas": 3,
+  "typiques": 3,
+  "programme Tromsø": [
+   "J1 4 visites, fin 18h17",
+   "J2 7 visites, fin 16h13",
+   "J3 1 visites, fin 10h00"
+  ]
+ },
+ {
+  "n": 42,
+  "voyage": "Dubrovnik:HR",
+  "jours": 4,
+  "rythme": "cool",
+  "vols": "15:40 → 11:10",
+  "pb": [
+   "Dubrovnik J3 : journée peu remplie (1.4 h de visites sur 6 h) alors qu'il reste 4 lieux"
+  ],
+  "note": [
+   "Dubrovnik (Dubrovnik) : 24 lieux, 98 restos localisés, 4 j, sur place 17h20, quitte le centre 8h24",
+   "Dubrovnik J1 (soir) : jour libre (Arrivée et installation)",
+   "Dubrovnik J3 midi : pique-nique proposé (rien près de « Pont Franjo-Tuđman »)"
+  ],
+  "repas": 3,
+  "typiques": 3,
+  "programme Dubrovnik": [
+   "J1 Arrivée et installation",
+   "J2 5 visites, fin 14h36",
+   "J3 2 visites, fin 13h15",
+   "J4 Départ"
+  ]
+ },
+ {
+  "n": 43,
+  "voyage": "Naples:IT+Capri:IT+Pompéi:IT",
+  "jours": 5,
+  "rythme": "equilibre",
+  "vols": "11:20 → 18:30",
+  "pb": [
+   "Pompei J1 (court) : arrivée 11h01, 6.2 h libres mais seulement 186 min de visites"
+  ],
+  "note": [
+   "Naples (Naples) : 42 lieux, 93 restos localisés, 2 j, sur place 12h37",
+   "Capri (Capri) : 22 lieux, 15 restos localisés, 2 j, sur place 11h05",
+   "Pompei (Pompéi) : 11 lieux, 31 restos localisés, 1 j, sur place 11h01, quitte le centre 15h28"
+  ],
+  "repas": 9,
+  "typiques": 8,
+  "programme Naples": [
+   "J1 4 visites, fin 18h24",
+   "J2 7 visites, fin 17h15"
+  ],
+  "programme Capri": [
+   "J1 7 visites, fin 17h44",
+   "J2 7 visites, fin 16h09"
+  ],
+  "programme Pompei": [
+   "J1 3 visites, fin 15h19"
+  ]
+ },
+ {
+  "n": 44,
+  "voyage": "Lisbonne:PT+Sintra:PT",
+  "jours": 4,
+  "rythme": "equilibre",
+  "vols": "10:00 → 20:00",
+  "pb": [],
+  "note": [
+   "Lisbonne (Lisbonne) : 41 lieux, 183 restos localisés, 2 j, sur place 11h22",
+   "Sintra (Sintra) : 23 lieux, 78 restos localisés, 2 j, sur place 10h43, quitte le centre 17h03"
+  ],
+  "repas": 7,
+  "typiques": 7,
+  "programme Lisbonne": [
+   "J1 5 visites, fin 18h44",
+   "J2 6 visites, fin 17h29"
+  ],
+  "programme Sintra": [
+   "J1 4 visites, fin 18h07",
+   "J2 6 visites, fin 16h24"
+  ]
+ },
+ {
+  "n": 45,
+  "voyage": "Venise:IT+Vérone:IT",
+  "jours": 4,
+  "rythme": "intense",
+  "vols": "09:30 → 21:00",
+  "pb": [],
+  "note": [
+   "Venise (Venise) : 51 lieux, 148 restos localisés, 2 j, sur place 10h54",
+   "Vérone (Vérone) : 35 lieux, 133 restos localisés, 2 j, sur place 11h21, quitte le centre 18h26"
+  ],
+  "repas": 7,
+  "typiques": 7,
+  "programme Venise": [
+   "J1 9 visites, fin 18h25",
+   "J2 8 visites, fin 18h26"
+  ],
+  "programme Vérone": [
+   "J1 8 visites, fin 18h26",
+   "J2 9 visites, fin 17h35"
+  ]
+ },
+ {
+  "n": 46,
+  "voyage": "Édimbourg:GB",
+  "jours": 3,
+  "rythme": "equilibre",
+  "vols": "10:50 → 19:20",
+  "pb": [],
+  "note": [
+   "Édimbourg (Édimbourg) : 32 lieux, 95 restos localisés, 3 j, sur place 12h21, quitte le centre 16h43"
+  ],
+  "repas": 5,
+  "typiques": 2,
+  "programme Édimbourg": [
+   "J1 5 visites, fin 17h51",
+   "J2 6 visites, fin 17h38",
+   "J3 3 visites, fin 16h04"
+  ]
+ },
+ {
+  "n": 47,
+  "voyage": "Porto:PT",
+  "jours": 4,
+  "rythme": "equilibre",
+  "vols": "11:20 → 18:30",
+  "pb": [],
+  "note": [
+   "Porto (Porto) : 55 lieux, 146 restos localisés, 4 j, sur place 12h54, quitte le centre 15h50",
+   "Porto J4 (depart) : 3/5 visites sans photo"
+  ],
+  "repas": 7,
+  "typiques": 7,
+  "programme Porto": [
+   "J1 6 visites, fin 18h04",
+   "J2 7 visites, fin 15h16",
+   "J3 7 visites, fin 16h35",
+   "J4 5 visites, fin 15h53"
+  ]
+ },
+ {
+  "n": 48,
+  "voyage": "Annecy:FR",
+  "jours": 2,
+  "rythme": "cool",
+  "vols": "10:00 → 19:00",
+  "pb": [],
+  "note": [
+   "Annecy (Annecy) : 54 lieux, 112 restos localisés, 2 j, sur place 12h22, quitte le centre 15h32",
+   "Annecy J1 (arrivee) midi : 1re idée à 16 min à pied (Bistrot Paquet)"
+  ],
+  "repas": 3,
+  "typiques": 3,
+  "programme Annecy": [
+   "J1 4 visites, fin 17h29",
+   "J2 4 visites, fin 14h50"
+  ]
+ },
+ {
+  "n": 49,
+  "voyage": "Kotor:ME",
+  "jours": 3,
+  "rythme": "equilibre",
+  "vols": "12:00 → 16:00",
+  "pb": [],
+  "note": [
+   "Kotor (sans guide) : 6 lieux, 44 restos localisés, 3 j, sur place 14h30, quitte le centre 12h24",
+   "Kotor J2 : journée légère (2.8 h) : la destination n'a plus d'autres lieux connus",
+   "Kotor J3 (depart-court) : jour libre (Départ)"
+  ],
+  "repas": 4,
+  "typiques": 3,
+  "programme Kotor": [
+   "J1 2 visites, fin 17h07",
+   "J2 3 visites, fin 13h15",
+   "J3 Départ"
+  ]
+ },
+ {
+  "n": 50,
+  "voyage": "Tallinn:EE",
+  "jours": 3,
+  "rythme": "equilibre",
+  "vols": "11:40 → 18:10",
+  "pb": [],
+  "note": [
+   "Tallinn (Tallinn) : 28 lieux, 117 restos localisés, 3 j, sur place 12h59, quitte le centre 15h45"
+  ],
+  "repas": 5,
+  "typiques": 4,
+  "programme Tallinn": [
+   "J1 5 visites, fin 18h08",
+   "J2 7 visites, fin 17h13",
+   "J3 6 visites, fin 15h09"
+  ]
+ }
+]

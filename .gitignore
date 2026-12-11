@@ -1,0 +1,33 @@
+# Fichiers privés : jamais publiés
+cles/
+signature/
+*.jks
+*.keystore
+*.p12
+*.pem
+signature.properties
+local.properties
+.env
+*.secret
+
+# Espace de publication Google Play (guide personnel, .aab, visuels de la fiche)
+GooglePlay/
+
+# Compilation
+build/
+app/build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+captures/
+*.apk
+*.aab
+
+# Gros fichiers de données et caches des essais
+dev/cache/
+dev/wikivoyage/
+node_modules/
+
+# Captures d'écran de travail
+/apercu-*.png

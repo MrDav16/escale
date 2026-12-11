@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; connect-src https:; font-src 'self' data:; object-src 'none'; base-uri 'none'">
+<meta name="color-scheme" content="light dark">
+<title>Escale</title>
+<link rel="stylesheet" href="lib/leaflet.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/transport.css">
+</head>
+<body>
+<div id="app"></div>
+<nav id="nav" aria-label="Navigation principale">
+  <button data-tab="explorer" class="on" aria-label="Explorer"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg><span>Explorer</span></button>
+  <button data-tab="voyages" aria-label="Mes voyages"><svg viewBox="0 0 24 24"><path d="M4 7h16v12H4z"/><path d="M9 7V5h6v2"/><path d="M4 12h16"/></svg><span>Voyages</span></button>
+  <button data-tab="outils" aria-label="Outils"><svg viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg><span>Outils</span></button>
+</nav>
+<div id="sheet" class="sheet" hidden><div class="sheet-bg"></div><div class="sheet-card"><div class="grip"></div><div class="sheet-body"></div></div></div>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<script src="js/data.js"></script>
+<script src="js/culture.js"></script>
+<script src="js/api.js"></script>
+<script src="js/plan.js"></script>
+<script src="js/aeroports.js"></script>
+<script src="js/voyage.js"></script>
+<script src="js/transport.js"></script>
+<script src="js/repas.js"></script>
+<script src="js/textes.js"></script>
+<script src="js/programme-jour.js"></script>
+<script src="js/base.js"></script>
+<script src="js/position.js"></script>
+<script src="js/ecran-explorer.js"></script>
+<script src="js/ecran-destination.js"></script>
+<script src="js/ecran-voyages.js"></script>
+<script src="js/outils.js"></script>
+<script src="js/demarrage.js"></script>
+</body>
+</html>
